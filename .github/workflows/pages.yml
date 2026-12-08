@@ -21,7 +21,7 @@ jobs:
       - name: Reassemble and verify bundle
         run: |
           cat pages-bundle-*.part > /tmp/bundle.zip
-          echo '790f5df01eb019d2e334b6dc60aeafbcc901a80953ff59d29d811a3d23285fb5  /tmp/bundle.zip' | sha256sum -c -
+          echo 'be1f6e7aa9e0ee56f265bc1ebed7a75c549a2ca8e8ffcae55ce7760ed2b5a191  /tmp/bundle.zip' | sha256sum -c -
           python3 -m zipfile -e /tmp/bundle.zip site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
