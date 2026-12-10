@@ -22,7 +22,7 @@ jobs:
         run: |
           cat pages-bundle-*.part > /tmp/bundle.zip
           echo 'be1f6e7aa9e0ee56f265bc1ebed7a75c549a2ca8e8ffcae55ce7760ed2b5a191  /tmp/bundle.zip' | sha256sum -c -
-          echo 'bb62b58d87586c8400b910596f27d07bfd7f0ed798ab8b5622a9dda5998ce0c9  site-update-20261210.zip' | sha256sum -c -
+          echo 'df8e89add7515ea106491f9650734a15e984c752da5e05dd07bd80cb6b72e8ab  site-update-20261210.zip' | sha256sum -c -
           python3 -m zipfile -e /tmp/bundle.zip site
           python3 -m zipfile -e site-update-20261210.zip site
       - uses: actions/configure-pages@v5
