@@ -25,10 +25,12 @@ jobs:
           echo 'df8e89add7515ea106491f9650734a15e984c752da5e05dd07bd80cb6b72e8ab  site-update-20261210.zip' | sha256sum -c -
           echo 'bcbe24292989ccb0b15d6fb0cc8f7e7c8a838c972ea1129a3556c0d2f48bbde7  site-update-20261212-final.zip' | sha256sum -c -
           echo '96d219b748991865534e84953031e65840f0636cd986f58bf38f95fb93e2076f  site-update-20261212-airlines.zip' | sha256sum -c -
+          echo 'b226b54a0334bf87d04109b89b76327c0495e1c2587059a27255037926ffca39  site-update-20261212-excavation-cables.zip' | sha256sum -c -
           python3 -m zipfile -e /tmp/bundle.zip site
           python3 -m zipfile -e site-update-20261210.zip site
           python3 -m zipfile -e site-update-20261212-final.zip site
           python3 -m zipfile -e site-update-20261212-airlines.zip site
+          python3 -m zipfile -e site-update-20261212-excavation-cables.zip site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
