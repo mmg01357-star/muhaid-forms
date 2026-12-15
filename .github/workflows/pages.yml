@@ -33,6 +33,7 @@ jobs:
           echo '4e496fa598b0cc4762d5f620bda481d08959feeb1036e6bf922229ec0d6b462b  site-update-20261215-excavation-activities-safety.zip' | sha256sum -c -
           echo 'e79cc38f3ecd794e1a9f2b841b69b67f5d4d2174d3b067b7b987a596e795365e  site-update-20261215-followup-fixes.zip' | sha256sum -c -
           echo '8f4d1771427f46d4974a0ec2a3a7e09375a447bf85854c919fad9c5e3eaa9739  site-update-20261215-approved-ui-orders.zip' | sha256sum -c -
+          echo 'ed93a0d6ed5f41919db4b3112ce047df3d59eeeb9280cae8c62d9806cc785da6  site-update-20261215-installed-pwa-ux.zip' | sha256sum -c -
           python3 -m zipfile -e /tmp/bundle.zip site
           python3 -m zipfile -e site-update-20261210.zip site
           python3 -m zipfile -e site-update-20261212-final.zip site
@@ -45,6 +46,7 @@ jobs:
           python3 -m zipfile -e site-update-20261215-excavation-activities-safety.zip site
           python3 -m zipfile -e site-update-20261215-followup-fixes.zip site
           python3 -m zipfile -e site-update-20261215-approved-ui-orders.zip site
+          python3 -m zipfile -e site-update-20261215-installed-pwa-ux.zip site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
