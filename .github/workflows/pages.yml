@@ -41,6 +41,7 @@ jobs:
           echo 'e230cfe8147715e8d30eeee173f3814d62e7d0fd518c177325f1f529c82e8f79  site-update-20261216-ops-daily-report.zip' | sha256sum -c -
           echo '6027f12b4279d772883fcc27603db5f82dde77ee6f9a72065adb0ea65a2eaa55  site-update-20261216-v1.0.55.zip' | sha256sum -c -
           echo '2d360c9eb6037f61802deca9869f2d4079f6ca70d8ebfd848854ae3dc98846ad  site-update-20261216-overhead-lines.zip' | sha256sum -c -
+          echo 'ba7694fe7af43127539b0f7a6c08097f51b0982017451a3ac78f11ed97e60b2f  site-update-20261216-v1.0.57.zip' | sha256sum -c -
           python3 -m zipfile -e /tmp/bundle.zip site
           python3 -m zipfile -e site-update-20261210.zip site
           python3 -m zipfile -e site-update-20261212-final.zip site
@@ -61,6 +62,7 @@ jobs:
           python3 -m zipfile -e site-update-20261216-ops-daily-report.zip site
           python3 -m zipfile -e site-update-20261216-v1.0.55.zip site
           python3 -m zipfile -e site-update-20261216-overhead-lines.zip site
+          python3 -m zipfile -e site-update-20261216-v1.0.57.zip site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
