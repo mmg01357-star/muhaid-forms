@@ -1,0 +1,370 @@
+{
+  "schema_version": 3,
+  "id": "stations-p05",
+  "name": "برنامج العمل الأسبوعي للمقاول (CONTRCTOR WEEKLY PROGRAM كما طبع بالإنجليزية)",
+  "page": 5,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "contractor_name",
+      "label_ar": "اسم المقاول (Contractor)",
+      "type": "text",
+      "box": [
+        94,
+        160,
+        327,
+        204
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "contractor_engineer",
+      "label_ar": "مهندس المقاول (Cont. Eng.)",
+      "type": "text",
+      "box": [
+        94,
+        235,
+        327,
+        312
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "from_date",
+      "label_ar": "من تاريخ (From)",
+      "type": "date",
+      "box": [
+        329,
+        207,
+        570,
+        248
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "to_date",
+      "label_ar": "إلى تاريخ (TO)",
+      "type": "date",
+      "box": [
+        329,
+        244,
+        570,
+        286
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "consultant_rep_name",
+      "label_ar": "اسم ممثل الاستشاري",
+      "type": "text",
+      "box": [
+        329,
+        789,
+        690,
+        844
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "consultant_rep_signature",
+      "label_ar": "التوقيع - ممثل الاستشاري",
+      "type": "signature",
+      "box": [
+        94,
+        789,
+        328,
+        844
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "criteria": [],
+  "tables": [
+    {
+      "id": "weekly_work_schedule",
+      "label": "البرنامج الأسبوعي للمقاول",
+      "columns": [
+        {
+          "id": "work_description",
+          "label": "وصف العمل (WORK DESCRIBTION)",
+          "box": [
+            94,
+            386,
+            254,
+            756
+          ],
+          "writable": true,
+          "auto_source": [
+            {
+              "form_id": "stations-p03",
+              "table_id": "daily_work_orders",
+              "column_id": "description",
+              "row_index": 1
+            }
+          ]
+        },
+        {
+          "id": "length",
+          "label": "الطول (LENGTH)",
+          "box": [
+            254,
+            386,
+            328,
+            756
+          ],
+          "writable": true
+        },
+        {
+          "id": "receive_date",
+          "label": "تاريخ التسليم للمقاول (RECEIVE DATE)",
+          "box": [
+            328,
+            386,
+            470,
+            756
+          ],
+          "writable": true,
+          "shared_key": "visitDate"
+        },
+        {
+          "id": "sub_no",
+          "label": "رقم المحطة (SUB NO.)",
+          "box": [
+            470,
+            386,
+            555,
+            756
+          ],
+          "writable": true,
+          "auto_source": [
+            {
+              "form_id": "stations-p04",
+              "table_id": "daily-work-orders",
+              "column_id": "sub-no",
+              "row_index": 1
+            },
+            {
+              "form_id": "stations-p03",
+              "table_id": "daily_work_orders",
+              "column_id": "substation_number",
+              "row_index": 1
+            }
+          ]
+        },
+        {
+          "id": "location",
+          "label": "الموقع (Location)",
+          "box": [
+            555,
+            386,
+            633,
+            756
+          ],
+          "writable": true,
+          "auto_source": [
+            {
+              "form_id": "stations-p04",
+              "table_id": "daily-work-orders",
+              "column_id": "location",
+              "row_index": 1
+            },
+            {
+              "form_id": "stations-p03",
+              "table_id": "daily_work_orders",
+              "column_id": "location",
+              "row_index": 1
+            }
+          ]
+        },
+        {
+          "id": "date",
+          "label": "التاريخ (Date)",
+          "box": [
+            633,
+            386,
+            691,
+            756
+          ],
+          "writable": true
+        },
+        {
+          "id": "day",
+          "label": "اليوم (Day)",
+          "box": [
+            691,
+            386,
+            746,
+            756
+          ],
+          "writable": true
+        },
+        {
+          "id": "work_order",
+          "label": "رقم أمر العمل (W.O #)",
+          "box": [
+            746,
+            386,
+            868,
+            756
+          ],
+          "writable": true,
+          "auto_source": [
+            {
+              "form_id": "stations-p04",
+              "table_id": "daily-work-orders",
+              "column_id": "work-order-no",
+              "row_index": 1
+            },
+            {
+              "form_id": "stations-p03",
+              "table_id": "daily_work_orders",
+              "column_id": "work_order_number",
+              "row_index": 1
+            }
+          ]
+        },
+        {
+          "id": "number",
+          "label": "الرقم (No.)",
+          "box": [
+            868,
+            386,
+            919,
+            756
+          ],
+          "writable": false
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            94,
+            386,
+            919,
+            438
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            94,
+            438,
+            919,
+            491
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            94,
+            491,
+            919,
+            544
+          ]
+        },
+        {
+          "index": 4,
+          "box": [
+            94,
+            544,
+            919,
+            597
+          ]
+        },
+        {
+          "index": 5,
+          "box": [
+            94,
+            597,
+            919,
+            650
+          ]
+        },
+        {
+          "index": 6,
+          "box": [
+            94,
+            650,
+            919,
+            702
+          ]
+        },
+        {
+          "index": 7,
+          "box": [
+            94,
+            702,
+            919,
+            756
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "consultant_representative",
+      "label": "ممثل الاستشاري",
+      "name_box": [
+        329,
+        789,
+        690,
+        844
+      ],
+      "signature_box": [
+        94,
+        789,
+        328,
+        844
+      ]
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_box": [
+        345,
+        875,
+        675,
+        925
+      ],
+      "name_writable": true,
+      "signature_writable": false
+    }
+  ],
+  "project_label": {
+    "text": "الرياض؛ إدارة كهرباء؛ دائرة التخطيط والإنشاءات - الشرق",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      421,
+      941,
+      591,
+      1042
+    ]
+  },
+  "unresolved": [],
+  "source_page_asset": "./templates/stations/page-5.pdf",
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/stations.md#final-stations-closeout-2026-12-07",
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/stations.md",
+    "fields": [],
+    "signatures": {},
+    "criteria": []
+  },
+  "verification": {
+    "status": "PENDING_SOURCE_EXPORT",
+    "peer_source": "overhead-lines/overhead-lines-p05.json",
+    "stamp_pixels_changed": 0
+  }
+}

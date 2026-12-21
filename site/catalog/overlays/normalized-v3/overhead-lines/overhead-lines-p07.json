@@ -1,0 +1,1542 @@
+{
+  "schema_version": 3,
+  "id": "overhead-lines-p07",
+  "name": "نموذج فحص الأعمال الهوائية (List O.H. Inspection)",
+  "page": 7,
+  "source_page_asset": "./templates/overhead-lines/page-7.pdf",
+  "coordinate_system": {
+    "width": 612.0,
+    "height": 792.0,
+    "origin": "top-left",
+    "units": "pdf_points",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "pole_schedule_notes",
+      "label_ar": "ملاحظات مطابقة التركيب حسب جدول الأعمدة",
+      "type": "textarea",
+      "box": [
+        460.08,
+        229.0,
+        556.0,
+        293.0
+      ],
+      "confidence": 0.95,
+      "entry_group": "مطابقة التركيب حسب جدول الأعمدة"
+    },
+    {
+      "id": "excavation_mv_notes",
+      "label_ar": "ملاحظات الحفريات — جهد متوسط (M.V)",
+      "type": "textarea",
+      "box": [
+        210.0,
+        272.0,
+        330.0,
+        293.5
+      ],
+      "confidence": 0.95,
+      "entry_group": "حفريات جهد متوسط"
+    },
+    {
+      "id": "excavation_lv_notes",
+      "label_ar": "ملاحظات الحفريات — جهد منخفض (L.V)",
+      "type": "textarea",
+      "box": [
+        24.24,
+        272.0,
+        208.0,
+        293.5
+      ],
+      "confidence": 0.95,
+      "entry_group": "حفريات جهد منخفض"
+    },
+    {
+      "id": "transformer_notes",
+      "label_ar": "ملاحظات المحولات والفيوزات ومانعات الصواعق",
+      "type": "textarea",
+      "box": [
+        210.0,
+        464.0,
+        330.0,
+        551.5
+      ],
+      "confidence": 0.95,
+      "entry_group": "المحولات والفيوزات ومانعات الصواعق"
+    },
+    {
+      "id": "tensioning_lv_notes",
+      "label_ar": "ملاحظات شد الموصلات — الجهد المنخفض",
+      "type": "textarea",
+      "box": [
+        332.4,
+        431.5,
+        457.5,
+        551.5
+      ],
+      "confidence": 0.95,
+      "entry_group": "شد الموصلات — جهد منخفض"
+    },
+    {
+      "id": "tensioning_mv_notes",
+      "label_ar": "ملاحظات شد الموصلات — الجهد المتوسط",
+      "type": "textarea",
+      "box": [
+        460.08,
+        474.5,
+        556.0,
+        551.5
+      ],
+      "confidence": 0.95,
+      "entry_group": "شد الموصلات — جهد متوسط"
+    },
+    {
+      "id": "final_appearance_notes",
+      "label_ar": "ملاحظات الشكل العام",
+      "type": "textarea",
+      "box": [
+        388.0,
+        659.0,
+        555.0,
+        707.0
+      ],
+      "confidence": 0.95,
+      "default_value": "لا يوجد ملاحظات",
+      "entry_group": "الاستلام النهائي"
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": "OH07-01",
+      "show_printed_index": false,
+      "source_section": "مطابقة التركيب حسب جدول الأعمدة",
+      "source_row_label": "poles",
+      "label": "مطابقة التركيب حسب جدول الأعمدة — الأعمدة",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            460.08,
+            162.48,
+            496.08,
+            171.6
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            498.48,
+            162.48,
+            524.4,
+            171.6
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "مطابقة التركيب حسب جدول الأعمدة"
+    },
+    {
+      "printed_index": "OH07-02",
+      "show_printed_index": false,
+      "source_section": "مطابقة التركيب حسب جدول الأعمدة",
+      "source_row_label": "conductors",
+      "label": "مطابقة التركيب حسب جدول الأعمدة — الموصلات",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            460.08,
+            174.0,
+            496.08,
+            216.72
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            498.48,
+            174.0,
+            524.4,
+            216.72
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "مطابقة التركيب حسب جدول الأعمدة"
+    },
+    {
+      "printed_index": "OH07-03",
+      "show_printed_index": false,
+      "source_section": "تجهيز الأعمدة (تركيب) (Dressing)",
+      "source_row_label": "X-arm",
+      "label": "تجهيز الأعمدة — الأذرعة",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            162.48,
+            355.92,
+            171.6
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            358.32,
+            162.48,
+            380.4,
+            171.6
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "تجهيز الأعمدة"
+    },
+    {
+      "printed_index": "OH07-04",
+      "show_printed_index": false,
+      "source_section": "تجهيز الأعمدة (تركيب) (Dressing)",
+      "source_row_label": "Brace",
+      "label": "تجهيز الأعمدة — العوارض",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            174.0,
+            355.92,
+            194.16
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            358.32,
+            174.0,
+            380.4,
+            194.16
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "تجهيز الأعمدة"
+    },
+    {
+      "printed_index": "OH07-05",
+      "show_printed_index": false,
+      "source_section": "تجهيز الأعمدة (تركيب) (Dressing)",
+      "source_row_label": "insulators",
+      "label": "تجهيز الأعمدة — العوازل",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            196.56,
+            355.92,
+            227.28
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            358.32,
+            196.56,
+            380.4,
+            227.28
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "تجهيز الأعمدة"
+    },
+    {
+      "printed_index": "OH07-06",
+      "show_printed_index": false,
+      "source_section": "تجهيز الأعمدة (تركيب) (Dressing)",
+      "source_row_label": "G.connection",
+      "label": "تجهيز الأعمدة — مربط أرضي",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            229.68,
+            355.92,
+            249.36
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            358.32,
+            229.68,
+            380.4,
+            249.36
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "تجهيز الأعمدة"
+    },
+    {
+      "printed_index": "OH07-07",
+      "show_printed_index": false,
+      "source_section": "تجهيز الأعمدة (تركيب) (Dressing)",
+      "source_row_label": "Washer",
+      "label": "تجهيز الأعمدة — ورد مفتوح",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            251.76,
+            355.92,
+            273.84
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            358.32,
+            251.76,
+            380.4,
+            273.84
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "تجهيز الأعمدة"
+    },
+    {
+      "printed_index": "OH07-08",
+      "show_printed_index": false,
+      "source_section": "تجهيز الأعمدة (تركيب) (Dressing)",
+      "source_row_label": "Pole cap",
+      "label": "تجهيز الأعمدة — غطاء العمود",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            276.24,
+            355.92,
+            294.0
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            358.32,
+            276.24,
+            380.4,
+            294.0
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "تجهيز الأعمدة"
+    },
+    {
+      "printed_index": "OH07-09",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد متوسط (M.V)",
+      "source_row_label": "Depth",
+      "label": "الحفريات — العمق",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            210.0,
+            162.48,
+            233.04,
+            171.6
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            235.44,
+            162.48,
+            266.64,
+            171.6
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-10",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد متوسط (M.V)",
+      "source_row_label": "Diameter",
+      "label": "الحفريات — القطر",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            210.0,
+            174.0,
+            233.04,
+            194.16
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            235.44,
+            174.0,
+            266.64,
+            194.16
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-11",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد متوسط (M.V)",
+      "source_row_label": "concrete",
+      "label": "الحفريات — الصبة",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            210.0,
+            196.56,
+            233.04,
+            216.72
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            235.44,
+            196.56,
+            266.64,
+            216.72
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-12",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد متوسط (M.V)",
+      "source_row_label": "Bear plate",
+      "label": "الحفريات — قاعدة العمود",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            210.0,
+            219.12,
+            233.04,
+            239.28
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            235.44,
+            219.12,
+            266.64,
+            239.28
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-13",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد متوسط (M.V)",
+      "source_row_label": "coup",
+      "label": "الحفريات — الحلية",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            210.0,
+            241.68,
+            233.04,
+            259.44
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            235.44,
+            241.68,
+            266.64,
+            259.44
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-14",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد منخفض (L.V)",
+      "source_row_label": "Depth",
+      "label": "الحفريات — العمق",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            162.48,
+            63.12,
+            171.6
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            65.52,
+            162.48,
+            109.68,
+            171.6
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد منخفض"
+    },
+    {
+      "printed_index": "OH07-15",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد منخفض (L.V)",
+      "source_row_label": "Diameter",
+      "label": "الحفريات — القطر",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            174.0,
+            63.12,
+            194.16
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            65.52,
+            174.0,
+            109.68,
+            194.16
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد منخفض"
+    },
+    {
+      "printed_index": "OH07-16",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد منخفض (L.V)",
+      "source_row_label": "concrete",
+      "label": "الحفريات — الصبة",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            196.56,
+            63.12,
+            216.72
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            65.52,
+            196.56,
+            109.68,
+            216.72
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد منخفض"
+    },
+    {
+      "printed_index": "OH07-17",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد منخفض (L.V)",
+      "source_row_label": "Bear plate",
+      "label": "الحفريات — قاعدة العمود",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            219.12,
+            63.12,
+            239.28
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            65.52,
+            219.12,
+            109.68,
+            239.28
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد منخفض"
+    },
+    {
+      "printed_index": "OH07-18",
+      "show_printed_index": false,
+      "source_section": "الحفريات (Excavation) — جهد منخفض (L.V)",
+      "source_row_label": "coup",
+      "label": "الحفريات — الحلية",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            241.68,
+            63.12,
+            259.44
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            65.52,
+            241.68,
+            109.68,
+            259.44
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "حفريات جهد منخفض"
+    },
+    {
+      "printed_index": "OH07-19",
+      "show_printed_index": false,
+      "source_section": "شد الموصلات (TESIONING OF CONDUCTORS) — موصلات جهد متوسط (M.V Conductor)",
+      "source_row_label": "Sag",
+      "label": "شد الموصلات — قياس الارتفاع",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            460.08,
+            377.52,
+            482.64,
+            386.64
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            485.04,
+            377.52,
+            506.64,
+            386.64
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "شد الموصلات — جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-20",
+      "show_printed_index": false,
+      "source_section": "شد الموصلات (TESIONING OF CONDUCTORS) — موصلات جهد متوسط (M.V Conductor)",
+      "source_row_label": "Roller",
+      "label": "شد الموصلات — رولات الشد",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            460.08,
+            389.04,
+            482.64,
+            398.16
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            485.04,
+            389.04,
+            506.64,
+            398.16
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "شد الموصلات — جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-21",
+      "show_printed_index": false,
+      "source_section": "شد الموصلات (TESIONING OF CONDUCTORS) — موصلات جهد متوسط (M.V Conductor)",
+      "source_row_label": "phase indicator",
+      "label": "شد الموصلات — محدد الفازات",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            460.08,
+            400.56,
+            482.64,
+            420.24
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            485.04,
+            400.56,
+            506.64,
+            420.24
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "شد الموصلات — جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-22",
+      "show_printed_index": false,
+      "source_section": "شد الموصلات (TESIONING OF CONDUCTORS) — موصلات جهد متوسط (M.V Conductor)",
+      "source_row_label": "stringing machine",
+      "label": "شد الموصلات — استخدام ماكينة",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            460.08,
+            422.64,
+            482.64,
+            450.0
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            485.04,
+            422.64,
+            506.64,
+            450.0
+          ]
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "ui_only": true,
+          "confidence": 0.96,
+          "export_boxes": [
+            [
+              460.08,
+              422.64,
+              506.64,
+              450.0
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 6
+        }
+      ],
+      "default_value": "not_applicable",
+      "display_group": "شد الموصلات — جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-23",
+      "show_printed_index": false,
+      "source_section": "شد الموصلات (TESIONING OF CONDUCTORS) — موصلات جهد متوسط (M.V Conductor)",
+      "source_row_label": "strain clamp",
+      "label": "شد الموصلات — تربيط",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            460.08,
+            452.4,
+            482.64,
+            461.52
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            485.04,
+            452.4,
+            506.64,
+            461.52
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "شد الموصلات — جهد متوسط"
+    },
+    {
+      "printed_index": "OH07-24",
+      "show_printed_index": false,
+      "source_section": "شد الموصلات (TESIONING OF CONDUCTORS) — موصلات جهد منخفض (Conductor L.V)",
+      "source_row_label": "tension",
+      "label": "شد الموصلات — الشد",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            377.52,
+            359.76,
+            386.64
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            362.16,
+            377.52,
+            383.76,
+            386.64
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "شد الموصلات — جهد منخفض"
+    },
+    {
+      "printed_index": "OH07-25",
+      "show_printed_index": false,
+      "source_section": "المحولات (TR) + الفيوزات (F.C.O) + مانعات الصواعق (L.A)",
+      "source_row_label": "TR Condition",
+      "label": "المحولات — سلامة المحول",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            210.0,
+            377.52,
+            232.56,
+            398.16
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            234.96,
+            377.52,
+            256.56,
+            398.16
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "المحولات والفيوزات ومانعات الصواعق"
+    },
+    {
+      "printed_index": "OH07-26",
+      "show_printed_index": false,
+      "source_section": "المحولات (TR) + الفيوزات (F.C.O) + مانعات الصواعق (L.A)",
+      "source_row_label": "L.A",
+      "label": "مانعات الصواعق — وضعية مانعة الصواعق",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            210.0,
+            400.56,
+            232.56,
+            420.24
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            234.96,
+            400.56,
+            256.56,
+            420.24
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "المحولات والفيوزات ومانعات الصواعق"
+    },
+    {
+      "printed_index": "OH07-27",
+      "show_printed_index": false,
+      "source_section": "المحولات (TR) + الفيوزات (F.C.O) + مانعات الصواعق (L.A)",
+      "source_row_label": "Guys",
+      "label": "المحولات — الشدادات",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            210.0,
+            422.64,
+            232.56,
+            433.2
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            234.96,
+            422.64,
+            256.56,
+            433.2
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "المحولات والفيوزات ومانعات الصواعق"
+    },
+    {
+      "printed_index": "OH07-28",
+      "show_printed_index": false,
+      "source_section": "المحولات (TR) + الفيوزات (F.C.O) + مانعات الصواعق (L.A)",
+      "source_row_label": "LBS",
+      "label": "المحولات — عمود سكينة",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            210.0,
+            435.6,
+            232.56,
+            450.0
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            234.96,
+            435.6,
+            256.56,
+            450.0
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "المحولات والفيوزات ومانعات الصواعق"
+    },
+    {
+      "printed_index": "OH07-29",
+      "show_printed_index": false,
+      "source_section": "التأريض (GROUNDING)",
+      "source_row_label": "connector",
+      "label": "التأريض — مرابط نقاط التأريض",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            377.52,
+            57.84,
+            398.16
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            60.24,
+            377.52,
+            94.32,
+            398.16
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "التأريض"
+    },
+    {
+      "printed_index": "OH07-30",
+      "show_printed_index": false,
+      "source_section": "التأريض (GROUNDING)",
+      "source_row_label": "copper wire",
+      "label": "التأريض — نوعية سلك التأريض",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            400.56,
+            57.84,
+            420.24
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            60.24,
+            400.56,
+            94.32,
+            420.24
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "التأريض"
+    },
+    {
+      "printed_index": "OH07-31",
+      "show_printed_index": false,
+      "source_section": "التأريض (GROUNDING)",
+      "source_row_label": "Drilling of E.R",
+      "label": "التأريض — حفريات التأريض",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            422.64,
+            57.84,
+            450.0
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            60.24,
+            422.64,
+            94.32,
+            450.0
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "التأريض"
+    },
+    {
+      "printed_index": "OH07-32",
+      "show_printed_index": false,
+      "source_section": "التأريض (GROUNDING)",
+      "source_row_label": "H.V grounding",
+      "label": "التأريض — تأريض عالي",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            452.4,
+            57.84,
+            473.04
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            60.24,
+            452.4,
+            94.32,
+            473.04
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "التأريض"
+    },
+    {
+      "printed_index": "OH07-33",
+      "show_printed_index": false,
+      "source_section": "التأريض (GROUNDING)",
+      "source_row_label": "Meas.of Resis.",
+      "label": "التأريض — قياس التأريض",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            475.44,
+            57.84,
+            496.08
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            60.24,
+            475.44,
+            94.32,
+            496.08
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "التأريض"
+    },
+    {
+      "printed_index": "OH07-34",
+      "show_printed_index": false,
+      "source_section": "التأريض (GROUNDING)",
+      "source_row_label": "M.V.Grounding",
+      "label": "التأريض — تأريض منخفض",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            498.48,
+            57.84,
+            519.12
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            60.24,
+            498.48,
+            94.32,
+            519.12
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "التأريض"
+    },
+    {
+      "printed_index": "OH07-35",
+      "show_printed_index": false,
+      "source_section": "التأريض (GROUNDING)",
+      "source_row_label": "G.Rod",
+      "label": "التأريض — قضيب التأريض",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            24.24,
+            521.52,
+            57.84,
+            552.24
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            60.24,
+            521.52,
+            94.32,
+            552.24
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "التأريض"
+    },
+    {
+      "printed_index": "OH07-36",
+      "show_printed_index": false,
+      "source_section": "الاستلام النهائي (ACCEPTANCE FINAL)",
+      "source_row_label": "Scrap Mat.",
+      "label": "الاستلام النهائي — المخلفات",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            600.24,
+            357.84,
+            610.8
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            360.24,
+            600.24,
+            386.64,
+            610.8
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "الاستلام النهائي"
+    },
+    {
+      "printed_index": "OH07-37",
+      "show_printed_index": false,
+      "source_section": "الاستلام النهائي (ACCEPTANCE FINAL)",
+      "source_row_label": "Anti-Climbing",
+      "label": "الاستلام النهائي — مانع التسلق للمحولات",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            613.2,
+            357.84,
+            622.32
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            360.24,
+            613.2,
+            386.64,
+            622.32
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "الاستلام النهائي"
+    },
+    {
+      "printed_index": "OH07-38",
+      "show_printed_index": false,
+      "source_section": "الاستلام النهائي (ACCEPTANCE FINAL)",
+      "source_row_label": "Danger Sign",
+      "label": "الاستلام النهائي — لوحات التحذير",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            624.72,
+            357.84,
+            633.36
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            360.24,
+            624.72,
+            386.64,
+            633.36
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "الاستلام النهائي"
+    },
+    {
+      "printed_index": "OH07-39",
+      "show_printed_index": false,
+      "source_section": "الاستلام النهائي (ACCEPTANCE FINAL)",
+      "source_row_label": "Pole Numbers",
+      "label": "الاستلام النهائي — الترقيم",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            635.76,
+            357.84,
+            644.88
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            360.24,
+            635.76,
+            386.64,
+            644.88
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "الاستلام النهائي"
+    },
+    {
+      "printed_index": "OH07-40",
+      "show_printed_index": false,
+      "source_section": "الاستلام النهائي (ACCEPTANCE FINAL)",
+      "source_row_label": "Over all",
+      "label": "الاستلام النهائي — الشكل العام",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            332.4,
+            647.28,
+            357.84,
+            707.76
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            360.24,
+            647.28,
+            386.64,
+            707.76
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "الاستلام النهائي"
+    }
+  ],
+  "tables": [],
+  "signatures": [
+    {
+      "id": "consultant_representative",
+      "label": "اسم مهندس الاستشاري والتوقيع",
+      "name_box": [
+        212,
+        570,
+        327,
+        582
+      ],
+      "name_writable": true,
+      "signature_box": [
+        212,
+        584,
+        327,
+        596
+      ],
+      "signature_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_box": [
+        30,
+        606,
+        117,
+        620
+      ],
+      "signature_box": [
+        28,
+        667,
+        190,
+        684
+      ],
+      "name_writable": true,
+      "signature_writable": true
+    }
+  ],
+  "project_label": {
+    "text": "دائرة التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      221.28,
+      634.56,
+      324.0,
+      695.04
+    ]
+  },
+  "verification_status": "complete_visual_calibration",
+  "unresolved": [],
+  "calibration_note": "تمت معايرة 40 صفًا وخانات الملاحظات، واسم/توقيع الاستشاري. اسم PDC في المستطيل العلوي الأول، وتوقيعه على السطر المنقط أسفل تسمية «التوقيع». رأس الرياض/الإدارة والختم مطبوعان وثابتان؛ PDC اختياري.",
+  "criteria_layout": "grouped-grid",
+  "criteria_help": "يظهر «لا ينطبق» في مساحة الإجابة المشتركة للبند عند اختياره؛ لا توجد خانة N/A مطبوعة مستقلة في الأصل.",
+  "pdc_source_guides": {
+    "name": {
+      "box": [
+        30,
+        606,
+        117,
+        620
+      ],
+      "guide_box": [
+        30,
+        625,
+        117,
+        630
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    },
+    "signature": {
+      "box": [
+        28,
+        667,
+        190,
+        684
+      ],
+      "guide_box": [
+        28.44,
+        669.88,
+        187.38,
+        682.77
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    }
+  }
+}

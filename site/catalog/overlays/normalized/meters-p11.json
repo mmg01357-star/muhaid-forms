@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "meters-p11",
+  "name": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+  "page": 11,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "project_division",
+      "label_ar": "دائرة: التخطيط والإنشاءات - الشرق",
+      "type": "project_label",
+      "box": [238, 176, 428, 213],
+      "shared_key": "project_label",
+      "confidence": 0.82
+    },
+    {
+      "id": "project_department",
+      "label_ar": "إدارة: الرياض",
+      "type": "project_label",
+      "box": [708, 176, 833, 213],
+      "shared_key": "project_label",
+      "confidence": 0.82
+    },
+    {
+      "id": "order_name",
+      "label_ar": "رقم أمر العمل / Order name",
+      "type": "text",
+      "box": [95, 215, 397, 251],
+      "confidence": 0.94
+    },
+    {
+      "id": "contractor_name",
+      "label_ar": "اسم المقاول / Contractor name",
+      "type": "text",
+      "box": [520, 215, 795, 251],
+      "confidence": 0.94
+    }
+  ],
+  "criteria": [
+    {"printed_index":"1","label":"EXCAVATION DONE AS PER SPECIFICATIONS / تمت الحفريات وفق المواصفات الفنية.","options":[{"value":"no","label":"لا (No)","box":[476,314,520,362]},{"value":"yes","label":"نعم (Yes)","box":[520,314,566,362]}]},
+    {"printed_index":"2","label":"WORKSITE SECURED PROPERLY / تم تسوير الموقع بحواجز الحماية حسب مواصفات الشركة.","options":[{"value":"no","label":"لا (No)","box":[476,362,520,409]},{"value":"yes","label":"نعم (Yes)","box":[520,362,566,409]}]},
+    {"printed_index":"3","label":"CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE / توجد لوحة معدنية موضحاً عليها شعار الشركة واسم المقاول وصورة من فسح العمل.","options":[{"value":"no","label":"لا (No)","box":[476,409,520,473]},{"value":"yes","label":"نعم (Yes)","box":[520,409,566,473]}]},
+    {"printed_index":"4","label":"BACKFILL MATERIAL AVAILABLE AT SITE / توجد مواد الدفان المطلوبة في الموقع.","options":[{"value":"no","label":"لا (No)","box":[476,473,520,520]},{"value":"yes","label":"نعم (Yes)","box":[520,473,566,520]}]},
+    {"printed_index":"5","label":"HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE / تم إزالة مخلفات الحفر من الموقع.","options":[{"value":"no","label":"لا (No)","box":[476,520,520,567]},{"value":"yes","label":"نعم (Yes)","box":[520,520,566,567]}]},
+    {"printed_index":"9","label":"JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT) / جاهزية حفرة الوصلات مع وجود الخيمة (رش الماء وعمق الحفر أسفل الكابل 25 سم)","options":[{"value":"no","label":"لا (No)","box":[476,567,520,651]},{"value":"yes","label":"نعم (Yes)","box":[520,567,566,651]}]},
+    {"printed_index":"7","label":"LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES,GLOVES, ETC) / التزام عمالة المقاول بأدوات السلامة الشخصية: قبعات، أحذية، قفازات ... إلخ.","options":[{"value":"no","label":"لا (No)","box":[476,651,520,715]},{"value":"yes","label":"نعم (Yes)","box":[520,651,566,715]}]},
+    {"printed_index":"8","label":"CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE / التزام عمال المقاول بارتداء الزي الموحد.","options":[{"value":"no","label":"لا (No)","box":[476,715,520,758]},{"value":"yes","label":"نعم (Yes)","box":[520,715,566,758]}]},
+    {"printed_index":"9","label":"LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED / إحاطة الحفريات الطويلة بالشوارع الرئيسية بالإنارة المطلوبة.","options":[{"value":"no","label":"لا (No)","box":[476,758,520,800]},{"value":"yes","label":"نعم (Yes)","box":[520,758,566,800]}]},
+    {"printed_index":"10","label":"DANGER SIGNS POSTED AT REQUIRED PLACES / وجود لوحات التحذير حسب نوع العمل وفي المكان المطلوب.","options":[{"value":"no","label":"لا (No)","box":[476,800,520,843]},{"value":"yes","label":"نعم (Yes)","box":[520,800,566,843]}]},
+    {"printed_index":"11","label":"SUBSTATION DOOR AT WORKSITE LOCKED / تم إغلاق باب المحطة المطلوب العمل عليها وقفله بعد الانتهاء من العمل.","options":[{"value":"no","label":"لا (No)","box":[476,843,520,892]},{"value":"yes","label":"نعم (Yes)","box":[520,843,566,892]}]},
+    {"printed_index":"12","label":"WORK SCHEDULE FOLLOWED / الالتزام بمواعيد برنامج العمل.","options":[{"value":"no","label":"لا (No)","box":[476,892,520,934]},{"value":"yes","label":"نعم (Yes)","box":[520,892,566,934]}]},
+    {"printed_index":"13","label":"JOINTER CERTIFICATES VALID / بطاقات التعميد (اللحام) سارية المفعول.","options":[{"value":"no","label":"لا (No)","box":[476,934,520,979]},{"value":"yes","label":"نعم (Yes)","box":[520,934,566,979]}]}
+  ],
+  "tables": [
+    {
+      "id": "infraction_checklist",
+      "label": "قائمة متابعة مخالفات الموقع",
+      "columns": [
+        {"id":"sn","label":"S.N / م","box":[94,266,156,979]},
+        {"id":"description","label":"Description / الوصف","box":[156,266,476,979]},
+        {"id":"no","label":"لا / No","box":[476,266,520,979]},
+        {"id":"yes","label":"نعم / Yes","box":[520,266,566,979]},
+        {"id":"arabic_description","label":"الوصف","box":[566,266,838,979]},
+        {"id":"arabic_index","label":"م","box":[838,266,924,979]}
+      ],
+      "rows": [
+        {"index":"1","box":[94,314,924,362]},
+        {"index":"2","box":[94,362,924,409]},
+        {"index":"3","box":[94,409,924,473]},
+        {"index":"4","box":[94,473,924,520]},
+        {"index":"5","box":[94,520,924,567]},
+        {"index":"9","box":[94,567,924,651]},
+        {"index":"7","box":[94,651,924,715]},
+        {"index":"8","box":[94,715,924,758]},
+        {"index":"9","box":[94,758,924,800]},
+        {"index":"10","box":[94,800,924,843]},
+        {"index":"11","box":[94,843,924,892]},
+        {"index":"12","box":[94,892,924,934]},
+        {"index":"13","box":[94,934,924,979]}
+      ]
+    }
+  ],
+  "signatures": [
+    {"id":"consultant_rep","label":"ممثل الاستشاري","name_box":[496,992,810,1033],"signature_box":[94,992,275,1033]},
+    {"id":"pdc_rep","label":"ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)","name_box":[496,1037,810,1077],"signature_box":[94,1037,275,1077]}
+  ],
+  "project_label": {
+    "text": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة: الرياض.",
+    "box": [94,175,924,214],
+    "replaceable": true
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [425,1091,595,1192]
+  },
+  "unresolved": []
+}

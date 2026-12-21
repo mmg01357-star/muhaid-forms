@@ -1,0 +1,405 @@
+{
+  "schema_version": 3,
+  "id": "ops-maintenance-p10",
+  "name": "دائرة عمليات وصيانة الشرق - قسم الطوارئ",
+  "page": 10,
+  "source_page_asset": "./templates/ops-maintenance/page-10.pdf",
+  "coordinate_system": {
+    "width": 841.89,
+    "height": 595.276,
+    "origin": "top-left",
+    "units": "pdf_points",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "date",
+      "label_ar": "التاريخ",
+      "type": "date",
+      "box": [
+        600,
+        110.2,
+        740,
+        126.3
+      ],
+      "shared_key": "visitDate",
+      "confidence": 0.94
+    },
+    {
+      "id": "fault_number",
+      "label_ar": "رقم العطل",
+      "type": "text",
+      "box": [
+        600,
+        128.4,
+        718,
+        144.9
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "station_number",
+      "label_ar": "رقم المحطة",
+      "type": "text",
+      "box": [
+        600,
+        146.9,
+        719,
+        163.3
+      ],
+      "confidence": 0.94,
+      "auto_source": [
+        {
+          "form_id": "ops-maintenance-p04",
+          "table_id": "daily-work-orders",
+          "column_id": "sub-no",
+          "row_index": 1
+        }
+      ]
+    },
+    {
+      "id": "district",
+      "label_ar": "الحي",
+      "type": "text",
+      "box": [
+        600,
+        165.4,
+        748,
+        181.9
+      ],
+      "confidence": 0.94,
+      "shared_key": "site"
+    },
+    {
+      "id": "contractor",
+      "label_ar": "المقاول",
+      "type": "text",
+      "box": [
+        600,
+        184,
+        740,
+        197.5
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "supervisor_consultant",
+      "label_ar": "مشرف الاستشاري",
+      "type": "text",
+      "box": [
+        556,
+        472,
+        656,
+        496
+      ],
+      "shared_key": "consultantName",
+      "confidence": 0.96,
+      "writable": true
+    },
+    {
+      "id": "supervisor_contractor",
+      "label_ar": "مشرف المقاول",
+      "type": "text",
+      "box": [
+        134,
+        472,
+        234,
+        496
+      ],
+      "shared_key": "contractorRepresentative",
+      "confidence": 0.96,
+      "writable": true
+    },
+    {
+      "id": "fault_description",
+      "label_ar": "شرح طبيعة العطل",
+      "type": "textarea",
+      "box": [
+        590.922,
+        255.343,
+        790.98,
+        406.876
+      ],
+      "confidence": 0.99,
+      "writable": true,
+      "allow_tall": true
+    },
+    {
+      "id": "materials_used",
+      "label_ar": "المواد المستخدمة",
+      "type": "textarea",
+      "box": [
+        318.711,
+        255.343,
+        586.922,
+        372.403
+      ],
+      "confidence": 0.99,
+      "writable": true,
+      "allow_tall": true
+    },
+    {
+      "id": "notes_on_fault",
+      "label_ar": "ملاحظات على العطل :",
+      "type": "textarea",
+      "box": [
+        46.5,
+        428.113,
+        790.98,
+        462.195
+      ],
+      "confidence": 0.99,
+      "writable": true
+    }
+  ],
+  "criteria": [],
+  "tables": [
+    {
+      "id": "excavation_measurements",
+      "label": "الحفريات",
+      "columns": [
+        {
+          "id": "excavation_type",
+          "label": "نوع الحفر",
+          "box": [
+            46.0,
+            254.843,
+            111.153,
+            303.554
+          ],
+          "writable": true,
+          "confidence": 0.99,
+          "font_size": 9
+        },
+        {
+          "id": "excavation_length",
+          "label": "الطول",
+          "box": [
+            114.153,
+            254.843,
+            179.306,
+            303.554
+          ],
+          "writable": true,
+          "confidence": 0.99,
+          "font_size": 9
+        },
+        {
+          "id": "excavation_width",
+          "label": "العرض",
+          "box": [
+            182.306,
+            254.843,
+            247.459,
+            303.554
+          ],
+          "writable": true,
+          "confidence": 0.99,
+          "font_size": 9
+        },
+        {
+          "id": "excavation_depth",
+          "label": "العمق",
+          "box": [
+            250.459,
+            254.843,
+            315.211,
+            303.554
+          ],
+          "writable": true,
+          "confidence": 0.99,
+          "font_size": 9
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            46.0,
+            254.843,
+            315.211,
+            269.08
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            46.0,
+            272.08,
+            315.211,
+            286.317
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            46.0,
+            289.317,
+            315.211,
+            303.554
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asphalt_measurements",
+      "label": "الأسفلت",
+      "columns": [
+        {
+          "id": "asphalt_length",
+          "label": "الطول",
+          "box": [
+            46.0,
+            341.228,
+            179.306,
+            372.903
+          ],
+          "writable": true,
+          "confidence": 0.99,
+          "font_size": 9
+        },
+        {
+          "id": "asphalt_width",
+          "label": "العرض",
+          "box": [
+            182.306,
+            341.228,
+            315.211,
+            372.903
+          ],
+          "writable": true,
+          "confidence": 0.99,
+          "font_size": 9
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            46.0,
+            341.228,
+            315.211,
+            355.666
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            46.0,
+            358.666,
+            315.211,
+            372.903
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fault_summary",
+      "label": "ملخص العطل",
+      "columns": [
+        {
+          "id": "time_subscribers",
+          "label": "الوقت/عدد المشتركين",
+          "box": [
+            318.211,
+            375.903,
+            451.517,
+            407.376
+          ],
+          "writable": true,
+          "confidence": 0.99,
+          "font_size": 9
+        },
+        {
+          "id": "requests_count",
+          "label": "عدد الطلبات",
+          "box": [
+            454.517,
+            375.903,
+            587.422,
+            407.376
+          ],
+          "writable": true,
+          "confidence": 0.99,
+          "font_size": 9
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            318.211,
+            393.139,
+            587.422,
+            407.376
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [],
+  "project_label": {
+    "text": "دائرة عمليات وصيانة الشرق - قسم الطوارئ -",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      348.382,
+      463.794,
+      459.832,
+      524.324
+    ]
+  },
+  "verification_status": "complete_visual_calibration",
+  "unresolved": [
+    {
+      "label": "المنطقة غير المعنونة أسفل خلايا الملخص وقبل ملاحظات العطل",
+      "reason": "الخانة البيضاء لا تحمل تسمية أو حدًا داخليًا يحدد معناها؛ أبقيت دون إدخال."
+    }
+  ],
+  "calibration_notes": [
+    "Response boxes were measured from the original landscape source render; table cell boundaries are inset from printed grid lines.",
+    "The printed label «الوقت/عدد المشتركين» is copied verbatim and not interpreted or altered.",
+    "Only the unlabelled area remains disabled. Consultant and contractor supervisor names are editable in the blank spaces immediately beside their printed labels (consultant [556,472,656,496], contractor [134,472,234,496]); their values autofill from consultantName and contractorRepresentative respectively. No signature box is added, and the centered source stamp remains protected."
+  ],
+  "verification_reference": "tests/visual-audits/ops-maintenance.md#post-v45-follow-up-2026-12-14",
+  "verification": {
+    "status": "PASS",
+    "scope": "7-active-page synthetic O&M export, post-v45 supervisor autofill/editability test, p10 source/export check, and full-page visual review",
+    "report": "tests/qa-runs/2026-12-14-post-v45-followup/p10-pdf-check.json",
+    "pwa_log": "tests/qa-runs/2026-12-14-post-v45-followup/qa-report.json",
+    "active_fields": 10,
+    "table_cells": 18,
+    "verified_blank_source_regions": 28,
+    "supervisor_fields": {
+      "supervisor_consultant": {
+        "shared_key": "consultantName",
+        "box": [
+          556,
+          472,
+          656,
+          496
+        ],
+        "editable": true
+      },
+      "supervisor_contractor": {
+        "shared_key": "contractorRepresentative",
+        "box": [
+          134,
+          472,
+          234,
+          496
+        ],
+        "editable": true
+      }
+    },
+    "new_blue_pixels_outside_calibrated_regions": 0,
+    "changed_source_pixels_outside_calibrated_regions": 0,
+    "stamp_pixels_changed": 0,
+    "unlabelled_area_remains_disabled": true,
+    "page_complete": true,
+    "preview": "tests/qa-runs/2026-12-14-post-v45-followup/p10-export-preview.png"
+  }
+}

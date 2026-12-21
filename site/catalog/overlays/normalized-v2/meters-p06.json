@@ -1,0 +1,620 @@
+{
+  "schema_version": 2,
+  "id": "meters-p06",
+  "name": "تركيب العداد (ج م) / نموذج تركيب عداد عادي (LV METER INSTALLATION)",
+  "page": 6,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "meter_type_mechanical_electronic",
+      "label_ar": "عداد ميكانيكي أو إلكتروني",
+      "type": "checkbox",
+      "box": [
+        591,
+        190,
+        599,
+        198
+      ],
+      "render_boxes": [
+        [
+          591,
+          190,
+          599,
+          198
+        ],
+        [
+          504,
+          225,
+          512,
+          232
+        ]
+      ],
+      "confidence": 0.98,
+      "writable": true
+    },
+    {
+      "id": "meter_type_ct",
+      "label_ar": "عداد محول تيار",
+      "type": "checkbox",
+      "box": [
+        392,
+        190,
+        400,
+        198
+      ],
+      "render_boxes": [
+        [
+          392,
+          190,
+          400,
+          198
+        ],
+        [
+          645,
+          225,
+          652,
+          232
+        ]
+      ],
+      "confidence": 0.98,
+      "writable": true
+    },
+    {
+      "id": "work_order",
+      "label_ar": "رقم أمر العمل (Work Order No.)",
+      "type": "text",
+      "box": [
+        175,
+        318,
+        410,
+        339
+      ],
+      "confidence": 0.96,
+      "writable": true
+    },
+    {
+      "id": "location",
+      "label_ar": "الموقع",
+      "type": "text",
+      "box": [
+        512,
+        282,
+        900,
+        312
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "contractor",
+      "label_ar": "المقاول",
+      "type": "text",
+      "box": [
+        512,
+        313,
+        900,
+        343
+      ],
+      "confidence": 0.94
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": 1,
+      "label": "صندوق العداد / محولات التيار مثبتة بإحكام وعلى علو صحيح ومتوازن.",
+      "options": [
+        {
+          "value": "YES",
+          "label": "نعم",
+          "box": [
+            451,
+            438,
+            509,
+            487
+          ]
+        },
+        {
+          "value": "NO",
+          "label": "لا",
+          "box": [
+            511,
+            438,
+            571,
+            487
+          ]
+        }
+      ],
+      "default_value": "YES"
+    },
+    {
+      "printed_index": 2,
+      "label": "قضيب التأريض مثبت وموصل بصندوق العداد حسب المواصفات.",
+      "options": [
+        {
+          "value": "YES",
+          "label": "نعم",
+          "box": [
+            451,
+            489,
+            509,
+            538
+          ]
+        },
+        {
+          "value": "NO",
+          "label": "لا",
+          "box": [
+            511,
+            489,
+            571,
+            538
+          ]
+        }
+      ],
+      "default_value": "YES"
+    },
+    {
+      "printed_index": 3,
+      "label": "سلك تأريض المشترك موصل بالمحايد.",
+      "options": [
+        {
+          "value": "YES",
+          "label": "نعم",
+          "box": [
+            451,
+            540,
+            509,
+            590
+          ]
+        },
+        {
+          "value": "NO",
+          "label": "لا",
+          "box": [
+            511,
+            540,
+            571,
+            590
+          ]
+        }
+      ],
+      "default_value": "YES"
+    },
+    {
+      "printed_index": 4,
+      "label": "جميع الكوابل / التوصيلات قد فحصت للتأكد من صحة التوصيل.",
+      "options": [
+        {
+          "value": "YES",
+          "label": "نعم",
+          "box": [
+            451,
+            592,
+            509,
+            642
+          ]
+        },
+        {
+          "value": "NO",
+          "label": "لا",
+          "box": [
+            511,
+            592,
+            571,
+            642
+          ]
+        }
+      ],
+      "default_value": "YES"
+    },
+    {
+      "printed_index": 5,
+      "label": "لوحة رقم الاشتراك ومصدر التغذية ومحول التيار ركبت.",
+      "options": [
+        {
+          "value": "YES",
+          "label": "نعم",
+          "box": [
+            451,
+            644,
+            509,
+            714
+          ]
+        },
+        {
+          "value": "NO",
+          "label": "لا",
+          "box": [
+            511,
+            644,
+            571,
+            714
+          ]
+        }
+      ],
+      "default_value": "YES"
+    },
+    {
+      "printed_index": 6,
+      "label": "العداد المؤقت أزيل (إن وجد).",
+      "options": [
+        {
+          "value": "YES",
+          "label": "نعم",
+          "box": [
+            451,
+            716,
+            509,
+            745
+          ]
+        },
+        {
+          "value": "NO",
+          "label": "لا",
+          "box": [
+            511,
+            716,
+            571,
+            745
+          ]
+        }
+      ],
+      "default_value": "YES"
+    },
+    {
+      "printed_index": 7,
+      "label": "تم فحص صحة دوران قرص العداد.",
+      "options": [
+        {
+          "value": "YES",
+          "label": "نعم",
+          "box": [
+            451,
+            747,
+            509,
+            776
+          ]
+        },
+        {
+          "value": "NO",
+          "label": "لا",
+          "box": [
+            511,
+            747,
+            571,
+            776
+          ]
+        }
+      ],
+      "default_value": "YES"
+    },
+    {
+      "printed_index": 8,
+      "label": "هل تم تدوين معلومات العداد من الموقع؟",
+      "options": [
+        {
+          "value": "YES",
+          "label": "نعم",
+          "box": [
+            451,
+            778,
+            509,
+            807
+          ]
+        },
+        {
+          "value": "NO",
+          "label": "لا",
+          "box": [
+            511,
+            778,
+            571,
+            807
+          ]
+        }
+      ],
+      "default_value": "YES"
+    },
+    {
+      "printed_index": 9,
+      "label": "قطبية محول التيار والاستمرارية فحصت.",
+      "options": [
+        {
+          "value": "YES",
+          "label": "نعم",
+          "box": [
+            451,
+            809,
+            509,
+            860
+          ]
+        },
+        {
+          "value": "NO",
+          "label": "لا",
+          "box": [
+            511,
+            809,
+            571,
+            860
+          ]
+        }
+      ],
+      "default_value": "YES"
+    }
+  ],
+  "tables": [
+    {
+      "id": "meter_installation_checklist",
+      "label": "قائمة فحص تركيب العداد",
+      "columns": [
+        {
+          "id": "serial",
+          "label": "S.No.",
+          "box": [
+            39,
+            437,
+            119,
+            861
+          ],
+          "writable": false
+        },
+        {
+          "id": "description_en",
+          "label": "DESCRIPTION",
+          "box": [
+            120,
+            437,
+            450,
+            861
+          ],
+          "writable": false
+        },
+        {
+          "id": "yes",
+          "label": "نعم / YES",
+          "box": [
+            451,
+            437,
+            510,
+            861
+          ],
+          "writable": false
+        },
+        {
+          "id": "no",
+          "label": "لا / NO",
+          "box": [
+            511,
+            437,
+            572,
+            861
+          ],
+          "writable": false
+        },
+        {
+          "id": "description_ar",
+          "label": "الوصف",
+          "box": [
+            573,
+            437,
+            911,
+            861
+          ],
+          "writable": false
+        },
+        {
+          "id": "printed_number",
+          "label": "الرقم",
+          "box": [
+            912,
+            437,
+            969,
+            861
+          ],
+          "writable": false
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            39,
+            437,
+            969,
+            488
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            39,
+            488,
+            969,
+            539
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            39,
+            539,
+            969,
+            591
+          ]
+        },
+        {
+          "index": 4,
+          "box": [
+            39,
+            591,
+            969,
+            643
+          ]
+        },
+        {
+          "index": 5,
+          "box": [
+            39,
+            643,
+            969,
+            715
+          ]
+        },
+        {
+          "index": 6,
+          "box": [
+            39,
+            715,
+            969,
+            746
+          ]
+        },
+        {
+          "index": 7,
+          "box": [
+            39,
+            746,
+            969,
+            777
+          ]
+        },
+        {
+          "index": 8,
+          "box": [
+            39,
+            777,
+            969,
+            808
+          ]
+        },
+        {
+          "index": 9,
+          "box": [
+            39,
+            808,
+            969,
+            861
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "consultant-signature",
+      "label": "توقيع الاستشاري",
+      "signature_box": [
+        40,
+        899,
+        514,
+        951
+      ],
+      "signature_writable": true
+    },
+    {
+      "id": "consultant-advisor",
+      "label": "الاستشاري / Advisor",
+      "name_box": [
+        160,
+        1017,
+        498,
+        1043
+      ],
+      "name_writable": true,
+      "signature_box": [
+        541,
+        1017,
+        960,
+        1043
+      ],
+      "signature_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "signature_box": [
+        80,
+        955,
+        291,
+        980
+      ],
+      "signature_writable": true,
+      "name_writable": true,
+      "name_box": [
+        386,
+        955,
+        660,
+        980
+      ]
+    }
+  ],
+  "project_label": {
+    "text": "إدارة كهرباء الرياض؛ دائرة التخطيط والإنشاءات - الشرق",
+    "box": [
+      120,
+      250,
+      786,
+      281
+    ],
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      418,
+      1123,
+      593,
+      1227
+    ]
+  },
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/meters.md#page-6-follow-up--2026-12-07",
+  "unresolved": [
+    {
+      "label": "اسم وتوقيع PDC (اختياريان)",
+      "reason": "يُطبع كل جزء عند إدخاله في البيانات العامة داخل مساحة الكتابة الآمنة؛ تركه فارغاً لا يمنع إكمال النموذج أو التصدير."
+    },
+    {
+      "label": "مواضع عُطّلت وفق المراجعة البصرية",
+      "reason": "عُطّلت العناصر غير الآمنة أو غير المعايرة المحددة في تقرير المراجعة؛ لم تُغيّر إحداثيات الصفحة أو PDF الأصلي أو الختم."
+    }
+  ],
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/meters.md",
+    "fields": [],
+    "signatures": {},
+    "criteria": []
+  },
+  "pdc_source_guides": {
+    "name": {
+      "box": [
+        386,
+        955,
+        660,
+        980
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    },
+    "signature": {
+      "box": [
+        80,
+        955,
+        291,
+        980
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    }
+  }
+}

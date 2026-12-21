@@ -1,0 +1,710 @@
+{
+  "schema_version": 3,
+  "id": "stations-p11",
+  "name": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+  "page": 11,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "order_name",
+      "label_ar": "رقم أمر العمل",
+      "type": "text",
+      "box": [
+        95,
+        184,
+        305,
+        215
+      ],
+      "confidence": 0.94,
+      "writable": true
+    },
+    {
+      "id": "contractor_name",
+      "label_ar": "اسم المقاول",
+      "type": "text",
+      "box": [
+        540,
+        184,
+        690,
+        215
+      ],
+      "confidence": 0.94,
+      "writable": true
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": "1",
+      "label": "تمت الحفريات وفق المواصفات الفنية.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            290,
+            529,
+            334
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            290,
+            588,
+            334
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r01",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "2",
+      "label": "تم تسوير الموقع بحواجز الحماية حسب مواصفات الشركة.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            338,
+            529,
+            382
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            338,
+            588,
+            382
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r02",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "3",
+      "label": "توجد لوحة معدنية موضح عليها شعار الشركة واسم المقاول وصورة من فسح العمل.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            386,
+            529,
+            444
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            386,
+            588,
+            444
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r03",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "4",
+      "label": "توجد مواد الدفان المطلوبة في الموقع.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            448,
+            529,
+            492
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            448,
+            588,
+            492
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r04",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "5",
+      "label": "تم إزالة مخلفات الحفر من الموقع.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            496,
+            529,
+            540
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            496,
+            588,
+            540
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r05",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "9",
+      "label": "جاهزية حفرة الوصلات مع وجود الخيمة (رش الماء وعمق الحفر أسفل الكابل 25 سم).",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            544,
+            529,
+            622
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            544,
+            588,
+            622
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r06",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "7",
+      "label": "التزام عمالة المقاول بأدوات السلامة الشخصية: قبعات، أحذية، قفازات ... إلخ.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            626,
+            529,
+            670
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            626,
+            588,
+            670
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r07",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "8",
+      "label": "التزام عمال المقاول بارتداء الزي الموحد.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            674,
+            529,
+            718
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            674,
+            588,
+            718
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r08",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "9",
+      "label": "إحاطة الحفريات الطويلة بالشوارع الرئيسية بالإنارة المطلوبة.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            722,
+            529,
+            766
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            722,
+            588,
+            766
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r09",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "10",
+      "label": "وجود لوحات التحذير حسب نوع العمل وفي المكان المطلوب.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            770,
+            529,
+            814
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            770,
+            588,
+            814
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r10",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "11",
+      "label": "تم إغلاق باب المحطة المطلوب العمل عليها وقفلها بعد الانتهاء من العمل.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            818,
+            529,
+            862
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            818,
+            588,
+            862
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r11",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "12",
+      "label": "الالتزام بمواعيد برنامج العمل.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            866,
+            529,
+            906
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            866,
+            588,
+            906
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r12",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "13",
+      "label": "بطاقات التعميد (اللحام) سارية المفعول.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            488,
+            910,
+            529,
+            949
+          ],
+          "writable": true
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            533,
+            910,
+            588,
+            949
+          ],
+          "writable": true
+        }
+      ],
+      "writable": true,
+      "response_id": "r13",
+      "default_value": "Yes"
+    }
+  ],
+  "tables": [
+    {
+      "id": "site_infraction_checklist",
+      "label": "جدول متابعة مخالفات الموقع",
+      "columns": [
+        {
+          "id": "serial_left",
+          "label": "S.N",
+          "box": [
+            89,
+            238,
+            154,
+            951
+          ],
+          "writable": false
+        },
+        {
+          "id": "description_en",
+          "label": "Description",
+          "box": [
+            154,
+            238,
+            486,
+            951
+          ],
+          "writable": false
+        },
+        {
+          "id": "no",
+          "label": "لا / No",
+          "box": [
+            486,
+            238,
+            531,
+            951
+          ],
+          "writable": false
+        },
+        {
+          "id": "yes",
+          "label": "نعم / Yes",
+          "box": [
+            531,
+            238,
+            590,
+            951
+          ],
+          "writable": false
+        },
+        {
+          "id": "description_ar",
+          "label": "الوصف",
+          "box": [
+            590,
+            238,
+            861,
+            951
+          ],
+          "writable": false
+        },
+        {
+          "id": "serial_right",
+          "label": "م",
+          "box": [
+            861,
+            238,
+            951,
+            951
+          ],
+          "writable": false
+        }
+      ],
+      "rows": [
+        {
+          "index": "1",
+          "box": [
+            89,
+            288,
+            951,
+            336
+          ]
+        },
+        {
+          "index": "2",
+          "box": [
+            89,
+            336,
+            951,
+            384
+          ]
+        },
+        {
+          "index": "3",
+          "box": [
+            89,
+            384,
+            951,
+            446
+          ]
+        },
+        {
+          "index": "4",
+          "box": [
+            89,
+            446,
+            951,
+            494
+          ]
+        },
+        {
+          "index": "5",
+          "box": [
+            89,
+            494,
+            951,
+            542
+          ]
+        },
+        {
+          "index": "9",
+          "box": [
+            89,
+            542,
+            951,
+            624
+          ]
+        },
+        {
+          "index": "7",
+          "box": [
+            89,
+            624,
+            951,
+            672
+          ]
+        },
+        {
+          "index": "8",
+          "box": [
+            89,
+            672,
+            951,
+            720
+          ]
+        },
+        {
+          "index": "9",
+          "box": [
+            89,
+            720,
+            951,
+            768
+          ]
+        },
+        {
+          "index": "10",
+          "box": [
+            89,
+            768,
+            951,
+            816
+          ]
+        },
+        {
+          "index": "11",
+          "box": [
+            89,
+            816,
+            951,
+            864
+          ]
+        },
+        {
+          "index": "12",
+          "box": [
+            89,
+            864,
+            951,
+            908
+          ]
+        },
+        {
+          "index": "13",
+          "box": [
+            89,
+            908,
+            951,
+            951
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "consultant_representative",
+      "label": "ممثل الاستشاري",
+      "signature_box": [
+        95,
+        969,
+        260,
+        1012
+      ],
+      "name_writable": true,
+      "signature_writable": true,
+      "name_box": [
+        345,
+        969,
+        820,
+        1012
+      ]
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "signature_box": [
+        100,
+        1015,
+        245,
+        1060
+      ],
+      "name_writable": true,
+      "signature_writable": true,
+      "name_box": [
+        345,
+        1015,
+        620,
+        1060
+      ]
+    }
+  ],
+  "project_label": {
+    "text": "الرياض؛ دائرة التخطيط والإنشاءات - الشرق",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      556,
+      1060,
+      725,
+      1183
+    ]
+  },
+  "unresolved": [],
+  "source_page_asset": "./templates/stations/page-11.pdf",
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/stations.md#page-11-final-calibration-2026-12-07",
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/stations.md",
+    "fields": [],
+    "signatures": {},
+    "criteria": []
+  },
+  "verification": {
+    "status": "PENDING_SOURCE_EXPORT",
+    "response_rows": 13,
+    "header_boxes_source_crop_reviewed": true,
+    "consultant_signature_box_source_crop_reviewed": true,
+    "stamp_box_source_crop_reviewed": true,
+    "pdc_signature_box_source_crop_reviewed": true,
+    "pdc_signature_blank_optional": true
+  }
+}

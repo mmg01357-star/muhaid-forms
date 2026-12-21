@@ -1,0 +1,1885 @@
+{
+  "mapping_version": 1,
+  "form_id": "ops-maintenance-p01",
+  "collection_id": "ops-maintenance",
+  "collection_name": "نماذج عمليات وصيانة الشرق",
+  "page": 1,
+  "printed_title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+  "source_page_asset": "./templates/ops-maintenance/page-1.pdf",
+  "source_raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-01.png",
+  "coordinate_system": {
+    "unit": "source raster pixel",
+    "origin": "top-left",
+    "width": 1020,
+    "height": 1320
+  },
+  "field_policy": "Use the original approved page as the base; add blue bold centered user values only inside mapped blank cells. Preserve all unlisted printed text and lines.",
+  "fields": [
+    {
+      "id": "project_label",
+      "label": "الإدارة / مكتب",
+      "rect": [
+        506,
+        137,
+        786,
+        166
+      ],
+      "kind": "project_label",
+      "value_source": "shared.project + ثابت: عمليات وصيانة الشرق",
+      "render_text": "{project} / عمليات وصيانة الشرق",
+      "per_record_editable": true,
+      "notes": "يستبدل النص الأزرق الحالي داخل خانته فقط؛ لا يغيّر بقية نص النموذج."
+    },
+    {
+      "id": "work_permit_no",
+      "label": "رقم تصريح العمل",
+      "rect": [
+        52,
+        137,
+        388,
+        166
+      ],
+      "kind": "text",
+      "value_source": "per_record",
+      "per_record_editable": true,
+      "notes": "حقل مستقل؛ لا يُملأ تلقائيًا من قائمة أوامر العمل."
+    },
+    {
+      "id": "inspector_consultant",
+      "label": "اسم المفتش / الاستشاري",
+      "rect": [
+        506,
+        166,
+        786,
+        196
+      ],
+      "kind": "text",
+      "value_source": "shared.consultant_name",
+      "per_record_editable": true
+    },
+    {
+      "id": "project_number",
+      "label": "رقم المشروع",
+      "rect": [
+        52,
+        166,
+        388,
+        196
+      ],
+      "kind": "text",
+      "value_source": "per_record",
+      "per_record_editable": true,
+      "notes": "حقل مستقل؛ لا يُستبدل باسم المشروع."
+    },
+    {
+      "id": "visit_date",
+      "label": "التاريخ",
+      "rect": [
+        506,
+        196,
+        786,
+        225
+      ],
+      "kind": "date",
+      "value_source": "shared.visit_date",
+      "per_record_editable": true
+    },
+    {
+      "id": "visit_time",
+      "label": "الوقت",
+      "rect": [
+        52,
+        196,
+        388,
+        225
+      ],
+      "kind": "time",
+      "value_source": "shared.visit_time",
+      "per_record_editable": true
+    },
+    {
+      "id": "work_description",
+      "label": "وصف العمل",
+      "rect": [
+        52,
+        225,
+        786,
+        254
+      ],
+      "kind": "text",
+      "value_source": "per_record",
+      "per_record_editable": true
+    },
+    {
+      "id": "contractor_company",
+      "label": "المقاول",
+      "rect": [
+        52,
+        254,
+        786,
+        283
+      ],
+      "kind": "select",
+      "value_source": "shared.contractor_company",
+      "list": "approved contractor list",
+      "per_record_editable": true
+    },
+    {
+      "id": "consultant_representative_name",
+      "label": "اسم ممثل الاستشاري",
+      "rect": [
+        465,
+        1103,
+        786,
+        1164
+      ],
+      "kind": "text",
+      "value_source": "shared.consultant_name",
+      "per_record_editable": true
+    },
+    {
+      "id": "consultant_signature",
+      "label": "توقيع ممثل الاستشاري",
+      "rect": [
+        248,
+        1104,
+        402,
+        1164
+      ],
+      "kind": "signature_image",
+      "value_source": "shared.consultant_signature",
+      "per_record_editable": false,
+      "notes": "يعاد استخدام توقيع الاستشاري المشترك؛ يترك هامش كلمة «التوقيع» المطبوع ظاهرًا."
+    },
+    {
+      "id": "pdc_representative_name",
+      "label": "اسم ممثل شركة PDC",
+      "rect": [
+        465,
+        1164,
+        786,
+        1232
+      ],
+      "kind": "text",
+      "value_source": "per_record_optional",
+      "per_record_editable": true
+    },
+    {
+      "id": "pdc_signature_slot",
+      "label": "توقيع ممثل شركة PDC",
+      "rect": [
+        248,
+        1164,
+        402,
+        1232
+      ],
+      "kind": "signature_slot_preserve_blank",
+      "value_source": "none",
+      "per_record_editable": false,
+      "notes": "يحفظ سطر التوقيع الأصلي فارغًا؛ لا يطلب توقيع مدخل البيانات ولا يرسم توقيعًا نيابة عن ممثل PDC."
+    }
+  ],
+  "criteria_options": [
+    "نعم",
+    "لا",
+    "لا ينطبق"
+  ],
+  "criteria_rows": [
+    {
+      "printed_number": 1,
+      "criterion": "بطاقة التعميد والتأهيل متواجدة مع الموظف في موقع العمل لجميع الفئات (مصدر – مستلم – عامل مشارك) وسارية المفعول",
+      "row_rect": [
+        52,
+        338,
+        968,
+        374
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            338,
+            271,
+            374
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            338,
+            330,
+            374
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            338,
+            388,
+            374
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        338,
+        202,
+        374
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 2,
+      "criterion": "هل يوجد نموذج فريق العمل للمقاول",
+      "row_rect": [
+        52,
+        374,
+        968,
+        403
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            374,
+            271,
+            403
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            374,
+            330,
+            403
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            374,
+            388,
+            403
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        374,
+        202,
+        403
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 3,
+      "criterion": "إجراءات العمل الآمن تتوفر بموقع العمل باللغة التي يفهمها العاملون",
+      "row_rect": [
+        52,
+        403,
+        968,
+        432
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            403,
+            271,
+            432
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            403,
+            330,
+            432
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            403,
+            388,
+            432
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        403,
+        202,
+        432
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 4,
+      "criterion": "تقييم المخاطر تتوفر بموقع العمل باللغة التي يفهمها العاملون",
+      "row_rect": [
+        52,
+        432,
+        968,
+        461
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            432,
+            271,
+            461
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            432,
+            330,
+            461
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            432,
+            388,
+            461
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        432,
+        202,
+        461
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 5,
+      "criterion": "يوجد اجتماع ما قبل البدء في العمل (tool box talk) وموقع من جميع العاملين بالموقع",
+      "row_rect": [
+        52,
+        461,
+        968,
+        490
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            461,
+            271,
+            490
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            461,
+            330,
+            490
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            461,
+            388,
+            490
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        461,
+        202,
+        490
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 6,
+      "criterion": "هل يوجد أجهزة فحص للتأكد من العزل",
+      "row_rect": [
+        52,
+        490,
+        968,
+        520
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            490,
+            271,
+            520
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            490,
+            330,
+            520
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            490,
+            388,
+            520
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        490,
+        202,
+        520
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 7,
+      "criterion": "تصريح العمل موجود بموقع العمل ومكتمل بالشكل الصحيح",
+      "row_rect": [
+        52,
+        520,
+        968,
+        548
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            520,
+            271,
+            548
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            520,
+            330,
+            548
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            520,
+            388,
+            548
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        520,
+        202,
+        548
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 8,
+      "criterion": "الالتزام بنظام إقفال السلامة المعتمدة بالشركة",
+      "row_rect": [
+        52,
+        548,
+        968,
+        578
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            548,
+            271,
+            578
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            548,
+            330,
+            578
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            548,
+            388,
+            578
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        548,
+        202,
+        578
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 9,
+      "criterion": "الالتزام بالبطاقات التحذيرية",
+      "row_rect": [
+        52,
+        578,
+        968,
+        607
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            578,
+            271,
+            607
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            578,
+            330,
+            607
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            578,
+            388,
+            607
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        578,
+        202,
+        607
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 10,
+      "criterion": "الالتزام بمسافة الخلوص الآمنة للخطوط الهوائية",
+      "row_rect": [
+        52,
+        607,
+        968,
+        636
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            607,
+            271,
+            636
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            607,
+            330,
+            636
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            607,
+            388,
+            636
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        607,
+        202,
+        636
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 11,
+      "criterion": "المستلم موجود بموقع العمل",
+      "row_rect": [
+        52,
+        636,
+        968,
+        665
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            636,
+            271,
+            665
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            636,
+            330,
+            665
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            636,
+            388,
+            665
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        636,
+        202,
+        665
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 12,
+      "criterion": "ارتداء ملابس الحماية من السقوط (حزام السلامة)",
+      "row_rect": [
+        52,
+        665,
+        968,
+        694
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            665,
+            271,
+            694
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            665,
+            330,
+            694
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            665,
+            388,
+            694
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        665,
+        202,
+        694
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 13,
+      "criterion": "ارتداء ملابس/مهمات الوقاية الشخصية (صالحة ومطابقة للمواصفات) على حسب طبيعة العمل المنفذ",
+      "row_rect": [
+        52,
+        694,
+        968,
+        724
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            694,
+            271,
+            724
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            694,
+            330,
+            724
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            694,
+            388,
+            724
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        694,
+        202,
+        724
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 14,
+      "criterion": "استخدام عدد يدوية معزولة",
+      "row_rect": [
+        52,
+        724,
+        968,
+        753
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            724,
+            271,
+            753
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            724,
+            330,
+            753
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            724,
+            388,
+            753
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        724,
+        202,
+        753
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 15,
+      "criterion": "الالتزام بتسجيل الحمل الأقصى الآمن على معدات السلامة",
+      "row_rect": [
+        52,
+        753,
+        968,
+        782
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            753,
+            271,
+            782
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            753,
+            330,
+            782
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            753,
+            388,
+            782
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        753,
+        202,
+        782
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 16,
+      "criterion": "المركبات مطابقة لمواصفات الشركة",
+      "row_rect": [
+        52,
+        782,
+        968,
+        811
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            782,
+            271,
+            811
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            782,
+            330,
+            811
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            782,
+            388,
+            811
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        782,
+        202,
+        811
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 17,
+      "criterion": "سلامة المركبات المستخدمة (إطارات – تهريب زيوت – نظافة – ترتيب ...)",
+      "row_rect": [
+        52,
+        811,
+        968,
+        840
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            811,
+            271,
+            840
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            811,
+            330,
+            840
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            811,
+            388,
+            840
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        811,
+        202,
+        840
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 18,
+      "criterion": "توفير طفايات حريق صالحة ومفحوصة",
+      "row_rect": [
+        52,
+        840,
+        968,
+        870
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            840,
+            271,
+            870
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            840,
+            330,
+            870
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            840,
+            388,
+            870
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        840,
+        202,
+        870
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 19,
+      "criterion": "وجود (مسعف – مكافح حريق) مؤهل",
+      "row_rect": [
+        52,
+        870,
+        968,
+        898
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            870,
+            271,
+            898
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            870,
+            330,
+            898
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            870,
+            388,
+            898
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        870,
+        202,
+        898
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 20,
+      "criterion": "توفير حقيبة إسعافات أولية كاملة",
+      "row_rect": [
+        52,
+        898,
+        968,
+        928
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            898,
+            271,
+            928
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            898,
+            330,
+            928
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            898,
+            388,
+            928
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        898,
+        202,
+        928
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 21,
+      "criterion": "استخدام حواجز حماية سليمة",
+      "row_rect": [
+        52,
+        928,
+        968,
+        957
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            928,
+            271,
+            957
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            928,
+            330,
+            957
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            928,
+            388,
+            957
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        928,
+        202,
+        957
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 22,
+      "criterion": "هل موقع اللوحات الإرشادية مناسب (هل تقع على بعد مناسب من منطقة العمل)",
+      "row_rect": [
+        52,
+        957,
+        968,
+        986
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            957,
+            271,
+            986
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            957,
+            330,
+            986
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            957,
+            388,
+            986
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        957,
+        202,
+        986
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 23,
+      "criterion": "عدم التدخين بموقع العمل",
+      "row_rect": [
+        52,
+        986,
+        968,
+        1015
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            986,
+            271,
+            1015
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            986,
+            330,
+            1015
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            986,
+            388,
+            1015
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        986,
+        202,
+        1015
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 24,
+      "criterion": "وجود شعار الشركة على المعدات والمركبات",
+      "row_rect": [
+        52,
+        1015,
+        968,
+        1044
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            1015,
+            271,
+            1044
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            1015,
+            330,
+            1044
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            1015,
+            388,
+            1044
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        1015,
+        202,
+        1044
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 25,
+      "criterion": "عدم إزالة المخلفات بعد الانتهاء من العمل",
+      "row_rect": [
+        52,
+        1044,
+        968,
+        1074
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            1044,
+            271,
+            1074
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            1044,
+            330,
+            1074
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            1044,
+            388,
+            1074
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        1044,
+        202,
+        1074
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    },
+    {
+      "printed_number": 26,
+      "criterion": "هل تم إضافة معدات تأريض كافية على المعدة بعد العزل للحماية من الكهرباء الراجعة",
+      "row_rect": [
+        52,
+        1074,
+        968,
+        1103
+      ],
+      "answer_cells": [
+        {
+          "id": "na",
+          "label": "لا ينطبق",
+          "cell_x": [
+            202,
+            271
+          ],
+          "center_x": 236.5,
+          "rect": [
+            202,
+            1074,
+            271,
+            1103
+          ]
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "cell_x": [
+            271,
+            330
+          ],
+          "center_x": 300.5,
+          "rect": [
+            271,
+            1074,
+            330,
+            1103
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "cell_x": [
+            330,
+            388
+          ],
+          "center_x": 359.0,
+          "rect": [
+            330,
+            1074,
+            388,
+            1103
+          ]
+        }
+      ],
+      "notes_rect": [
+        52,
+        1074,
+        202,
+        1103
+      ],
+      "mark_rule": "draw a centered blue bold check only in the selected original option cell; do not preselect any answer"
+    }
+  ],
+  "signature_policy": {
+    "consultant": "reuse the shared consultant name and signature in the two consultant fields on this page",
+    "pdc": "PDC name is optional and per-record; preserve its signature line blank; never use the data-entry person signature",
+    "contractor": "no contractor-signature box on this page; do not add one"
+  },
+  "stamp_policy": {
+    "mode": "preserve_source_unchanged",
+    "do_not_mask": true,
+    "do_not_overlay": true,
+    "original_stamp_bbox_px": [
+      66,
+      1128,
+      236,
+      1228
+    ],
+    "note": "The approved stamp is already printed in the source page; it remains pixel-identical."
+  },
+  "project_substitution": {
+    "rect": [
+      506,
+      137,
+      786,
+      166
+    ],
+    "template": "{project} / عمليات وصيانة الشرق",
+    "preserve_rest_of_official_text": true
+  },
+  "unmapped_or_not_collected": [
+    "اسم ممثل المقاول غير مطبوع في هذه الصفحة",
+    "لا توجد خانة موقع مستقلة",
+    "توقيع ممثل PDC يبقى فارغًا ولا يجمع التطبيق توقيعًا بديلًا"
+  ]
+}

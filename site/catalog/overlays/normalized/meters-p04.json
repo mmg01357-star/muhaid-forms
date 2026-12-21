@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "id": "meters-p04",
+  "name": "برنامج العمل اليومي للاستشاريين / DAILY REPORT FOR CONSULTANT",
+  "page": 4,
+  "coordinate_system": {
+    "width": 993,
+    "height": 1404,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "day",
+      "label_ar": "اليوم (DAY)",
+      "type": "text",
+      "box": [54, 181, 480, 250],
+      "confidence": 0.96
+    },
+    {
+      "id": "date",
+      "label_ar": "التاريخ (DATE)",
+      "type": "date",
+      "box": [54, 253, 325, 322],
+      "confidence": 0.9
+    },
+    {
+      "id": "section_project_choice",
+      "label_ar": "القسم: المشاريع / توصيلات المشتركين (PROJECTS)",
+      "type": "checkbox",
+      "box": [731, 206, 747, 222],
+      "confidence": 0.86
+    },
+    {
+      "id": "section_customer_connections_choice",
+      "label_ar": "القسم: المشاريع / توصيلات المشتركين (CUSTOMERS CON.)",
+      "type": "checkbox",
+      "box": [827, 278, 843, 294],
+      "confidence": 0.84
+    },
+    {
+      "id": "consultant_name",
+      "label_ar": "اسم الاستشاري",
+      "type": "text",
+      "box": [421, 956, 938, 1089],
+      "confidence": 0.93
+    },
+    {
+      "id": "specialized_engineer",
+      "label_ar": "المهندس المختص والتوقيع",
+      "type": "text",
+      "box": [421, 1092, 938, 1162],
+      "confidence": 0.96
+    },
+    {
+      "id": "pdc_representative",
+      "label_ar": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+      "type": "text",
+      "box": [421, 1166, 938, 1237],
+      "confidence": 0.95
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": "1",
+      "label": "Cable laying L V / H V",
+      "options": []
+    },
+    {
+      "printed_index": "2",
+      "label": "Jointing termination L V / H V",
+      "options": []
+    },
+    {
+      "printed_index": "3",
+      "label": "Inside S/S work",
+      "options": []
+    },
+    {
+      "printed_index": "4",
+      "label": "Concreting",
+      "options": []
+    },
+    {
+      "printed_index": "5",
+      "label": "Equipment installation",
+      "options": []
+    },
+    {
+      "printed_index": "6",
+      "label": "New scheme site visiting",
+      "options": []
+    },
+    {
+      "printed_index": "7",
+      "label": "Excavation and other work",
+      "options": []
+    }
+  ],
+  "tables": [
+    {
+      "id": "attendance_work_order_table",
+      "label": "بيانات الحضور وأوامر العمل",
+      "columns": [
+        {"id": "attendance_period", "label": "فترة التواجد / ATTEND. PERIOD", "box": [54, 610, 207, 955]},
+        {"id": "inspector", "label": "المفتش / INSPECTOR", "box": [207, 610, 336, 955]},
+        {"id": "work_type", "label": "نوع العمل / WORK TYPE", "box": [336, 610, 420, 955]},
+        {"id": "contractor", "label": "المقاول / CONTRACTOR", "box": [420, 610, 540, 955]},
+        {"id": "substation_no", "label": "رقم المحطة / SUB. NO.", "box": [540, 610, 632, 955]},
+        {"id": "location", "label": "الموقع / LOCATION", "box": [632, 610, 714, 955]},
+        {"id": "work_order_no", "label": "رقم أمر العمل / WORK ORDER NO.", "box": [714, 610, 891, 955]}
+      ],
+      "rows": [
+        {"index": 1, "box": [54, 610, 938, 649]},
+        {"index": 2, "box": [54, 649, 938, 687]},
+        {"index": 3, "box": [54, 687, 938, 725]},
+        {"index": 4, "box": [54, 725, 938, 763]},
+        {"index": 5, "box": [54, 763, 938, 801]},
+        {"index": 6, "box": [54, 801, 938, 840]},
+        {"index": 7, "box": [54, 840, 938, 878]},
+        {"index": 8, "box": [54, 878, 938, 916]},
+        {"index": 9, "box": [54, 916, 938, 955]}
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "consultant",
+      "label": "الاستشاري",
+      "name_box": [421, 956, 938, 1089]
+    },
+    {
+      "id": "specialized_engineer",
+      "label": "المهندس المختص",
+      "signature_box": [421, 1092, 938, 1162]
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "signature_box": [421, 1166, 938, 1237]
+    }
+  ],
+  "project_label": {
+    "text": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+    "box": [54, 101, 938, 178],
+    "replaceable": true
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [112, 974, 283, 1075]
+  },
+  "unresolved": [
+    {
+      "label": "خيارا القسم: المشاريع / توصيلات المشتركين",
+      "reason": "مربعا الاختيار ملاصقان للنص ومصغران؛ إحداثياتهما التقريبية لا تسمح بتأكيد إطار خالٍ مستقل بصريًا، لذلك لم تُنشأ صناديق خيار في الحقول لتجنب تغطية النص أو المربع المطبوع."
+    },
+    {
+      "label": "فترة التواجد: صيغة الوقت الدقيقة في خلايا الجدول",
+      "reason": "الجدول وخلاياه محددة، لكن لا توجد تسمية مطبوعة مؤكدة لصيغة إدخال الوقت في الخلايا."
+    }
+  ]
+}

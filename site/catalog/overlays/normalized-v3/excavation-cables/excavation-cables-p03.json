@@ -1,0 +1,432 @@
+{
+  "schema_version": 3,
+  "id": "excavation-cables-p03",
+  "name": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+  "page": 3,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "contractor",
+      "label_ar": "المقاول (CONTRACTOR)",
+      "type": "text",
+      "shared_key": "contractor",
+      "box": [
+        708,
+        260,
+        982,
+        295
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "contractor_engineer",
+      "label_ar": "م. المقاول (CONT.ENG)",
+      "type": "text",
+      "shared_key": "contractorRepresentative",
+      "box": [
+        708,
+        330,
+        982,
+        364
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "mobile",
+      "label_ar": "الجوال (Mobile)",
+      "type": "text",
+      "box": [
+        708,
+        399,
+        982,
+        431
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "contractor_sign_label_area",
+      "label_ar": "التوقيع (Sign) — خانة التوقيع أعلى الصفحة",
+      "type": "signature",
+      "box": [
+        760,
+        432,
+        924,
+        465
+      ],
+      "confidence": 0.93,
+      "writable": false
+    },
+    {
+      "id": "date",
+      "label_ar": "التاريخ (DATE)",
+      "type": "date",
+      "shared_key": "visitDate",
+      "box": [
+        130,
+        468,
+        300,
+        500
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "day",
+      "label_ar": "اليوم (DATE)",
+      "type": "text",
+      "derived": "weekday-ar",
+      "box": [
+        720,
+        468,
+        934,
+        500
+      ],
+      "confidence": 0.94
+    }
+  ],
+  "criteria": [],
+  "activity_choices": {
+    "field_id": "daily_work_activities",
+    "label": "أنشطة العمل اليومية",
+    "selection": "multiple",
+    "overlay_note": "تُرسم علامة الصح العريضة في المساحة البيضاء قبل النص العربي لكل نشاط؛ لا يُعدّل ملف PDF الأصلي.",
+    "options": [
+      {
+        "value": "activity_1",
+        "label": "تمديد كابلات ض.ع / ض.م. (Cable laying L V / H V)",
+        "box": [
+          450,
+          234.2,
+          482,
+          248.2
+        ]
+      },
+      {
+        "value": "activity_2",
+        "label": "توصيلات ض.ع / ض.م. (Jointing termination L V / H V)",
+        "box": [
+          450,
+          269.4,
+          482,
+          283.4
+        ]
+      },
+      {
+        "value": "activity_3",
+        "label": "أعمال داخل المحطة (Inside S/S work)",
+        "box": [
+          450,
+          304.8,
+          482,
+          318.8
+        ]
+      },
+      {
+        "value": "activity_4",
+        "label": "صب خرسانة (Concreting)",
+        "box": [
+          450,
+          338.8,
+          482,
+          352.8
+        ]
+      },
+      {
+        "value": "activity_5",
+        "label": "تركيب معدات (Equipment installation)",
+        "box": [
+          450,
+          372.8,
+          482,
+          386.8
+        ]
+      },
+      {
+        "value": "activity_6",
+        "label": "زيارة موقع أمر العمل (New scheme site visiting)",
+        "box": [
+          450,
+          406.8,
+          482,
+          420.8
+        ]
+      },
+      {
+        "value": "activity_7",
+        "label": "حفريات وأعمال أخرى (Excavation and other work)",
+        "box": [
+          450,
+          441.2,
+          482,
+          455.2
+        ]
+      }
+    ]
+  },
+  "tables": [
+    {
+      "id": "daily_work_orders",
+      "label": "سجلات أوامر العمل اليومية — جدول الأعمال، الأسطر 1–8",
+      "columns": [
+        {
+          "id": "description",
+          "label": "وصف العمل (Jop Description)",
+          "box": [
+            35,
+            615,
+            289,
+            925
+          ],
+          "writable": true
+        },
+        {
+          "id": "time",
+          "label": "الوقت (Time)",
+          "box": [
+            289,
+            615,
+            356,
+            925
+          ],
+          "writable": true
+        },
+        {
+          "id": "consultant_name",
+          "label": "اسم الاستشاري (Consultant Name)",
+          "box": [
+            356,
+            615,
+            462,
+            925
+          ],
+          "writable": true
+        },
+        {
+          "id": "excavation_length",
+          "label": "إجمالي طول الحفر (Exca. Length)",
+          "box": [
+            462,
+            615,
+            554,
+            925
+          ],
+          "writable": true
+        },
+        {
+          "id": "substation_number",
+          "label": "رقم المحطة (S/S NO.)",
+          "box": [
+            554,
+            615,
+            631,
+            925
+          ],
+          "writable": true
+        },
+        {
+          "id": "location",
+          "label": "الموقع (Location)",
+          "box": [
+            631,
+            615,
+            720,
+            925
+          ],
+          "writable": true
+        },
+        {
+          "id": "work_order_type",
+          "label": "نوع أمر العمل (W/O Type)",
+          "box": [
+            720,
+            615,
+            805,
+            925
+          ],
+          "writable": true
+        },
+        {
+          "id": "work_order_number",
+          "label": "رقم أمر العمل (W/O NO.)",
+          "box": [
+            805,
+            615,
+            922,
+            925
+          ],
+          "writable": true
+        },
+        {
+          "id": "row_number",
+          "label": "رقم السطر (No.) — رقم مطبوع مسبقًا",
+          "box": [
+            922,
+            615,
+            983,
+            925
+          ],
+          "writable": false
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            35,
+            615,
+            983,
+            654
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            35,
+            654,
+            983,
+            693
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            35,
+            693,
+            983,
+            732
+          ]
+        },
+        {
+          "index": 4,
+          "box": [
+            35,
+            732,
+            983,
+            771
+          ]
+        },
+        {
+          "index": 5,
+          "box": [
+            35,
+            771,
+            983,
+            810
+          ]
+        },
+        {
+          "index": 6,
+          "box": [
+            35,
+            810,
+            983,
+            849
+          ]
+        },
+        {
+          "index": 7,
+          "box": [
+            35,
+            849,
+            983,
+            888
+          ]
+        },
+        {
+          "index": 8,
+          "box": [
+            35,
+            888,
+            983,
+            925
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "contractor_representative",
+      "label": "توقيع ممثل المقاول",
+      "signature_box": [
+        760,
+        432,
+        918,
+        465
+      ],
+      "signature_writable": true
+    },
+    {
+      "id": "consultant",
+      "label": "الاستشاري",
+      "name_box": [
+        660,
+        949,
+        911,
+        992
+      ],
+      "signature_box": [
+        40,
+        949,
+        350,
+        992
+      ],
+      "signature_writable": true,
+      "name_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "signature_box": [
+        40,
+        1147,
+        350,
+        1172
+      ],
+      "signature_writable": true,
+      "name_box": [
+        610,
+        1147,
+        970,
+        1172
+      ],
+      "name_writable": true
+    }
+  ],
+  "project_label": {
+    "text": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      423,
+      998,
+      594,
+      1100
+    ]
+  },
+  "unresolved": [
+    {
+      "label": "تسمية المشروع",
+      "reason": "لم تُعاير منطقة الاستبدال لهذه النسخة المطبوعة؛ سيبقى النص الأصلي كما هو."
+    }
+  ],
+  "source_page_asset": "./templates/excavation-cables/page-3.pdf",
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/excavation-cables.md#final-closure-2026-12-07",
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/excavation-cables.md",
+    "fields": [
+      "contractor_sign_label_area"
+    ],
+    "signatures": {},
+    "criteria": []
+  }
+}

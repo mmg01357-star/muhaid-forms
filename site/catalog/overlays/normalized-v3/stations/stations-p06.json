@@ -1,0 +1,362 @@
+{
+  "schema_version": 3,
+  "id": "stations-p06",
+  "name": "قواعد المحطات (Substation Foundation)",
+  "page": 6,
+  "source_page_asset": "./templates/stations/page-6.pdf",
+  "coordinate_system": {
+    "width": 595.276,
+    "height": 841.89,
+    "origin": "top-left",
+    "units": "pdf_points",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "work_order_no",
+      "label_ar": "رقم أمر العمل (Order No.)",
+      "type": "text",
+      "box": [
+        80.0,
+        110.5,
+        257.0,
+        125.5
+      ],
+      "shared_key": "workOrders",
+      "confidence": 0.95
+    },
+    {
+      "id": "location",
+      "label_ar": "الموقع (Location)",
+      "type": "text",
+      "box": [
+        371.0,
+        110.5,
+        536.0,
+        125.5
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "feeder_no",
+      "label_ar": "رقم المغذي (Feeder No.)",
+      "type": "text",
+      "box": [
+        80.0,
+        128.5,
+        266.0,
+        145.5
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "contractor",
+      "label_ar": "المقاول (Contractor)",
+      "type": "text",
+      "box": [
+        379.0,
+        128.5,
+        536.0,
+        145.5
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "remarks",
+      "label_ar": "ملاحظات (Remarks)",
+      "type": "textarea",
+      "box": [
+        29.0,
+        575.5,
+        566.0,
+        598.0
+      ],
+      "confidence": 0.93
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": 1,
+      "label": "هل تم تحديد موقع القاعدة حسب المخطط؟",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            289.75,
+            195.79,
+            317.95,
+            209.79
+          ]
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            320.95,
+            195.79,
+            349.15,
+            209.79
+          ]
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": "2.1",
+      "label": "هل تم التأكد من أن الحفر على عمق 80 سم؟",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            289.75,
+            262.75,
+            317.95,
+            276.75
+          ]
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            320.95,
+            262.75,
+            349.15,
+            276.75
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "2. في حال عدم وجود مناسيب التأكد من التالي:"
+    },
+    {
+      "printed_index": "2.2",
+      "label": "هل تم تسوية باطن الحفرية؟",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            289.75,
+            285.07,
+            317.95,
+            299.07
+          ]
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            320.95,
+            285.07,
+            349.15,
+            299.07
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "2. في حال عدم وجود مناسيب التأكد من التالي:"
+    },
+    {
+      "printed_index": "2.3",
+      "label": "هل تم تركيب البروز حسب المواصفات بحيث يكون ارتفاع القاعدة عن مستوى الشارع المقترح من الأمانة 30 سم؟",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            289.75,
+            324.19,
+            317.95,
+            338.19
+          ]
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            320.95,
+            324.19,
+            349.15,
+            338.19
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "2. في حال عدم وجود مناسيب التأكد من التالي:"
+    },
+    {
+      "printed_index": "2.4",
+      "label": "هل تم عمل القاعدة حسب مواصفات الشركة؟",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            289.75,
+            363.07,
+            317.95,
+            377.07
+          ]
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            320.95,
+            363.07,
+            349.15,
+            377.07
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "2. في حال عدم وجود مناسيب التأكد من التالي:"
+    },
+    {
+      "printed_index": "2.5",
+      "label": "هل تم طلاء الصبة بمادة القطران الفحمي؟",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            289.75,
+            385.39,
+            317.95,
+            399.39
+          ]
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            320.95,
+            385.39,
+            349.15,
+            399.39
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "2. في حال عدم وجود مناسيب التأكد من التالي:"
+    },
+    {
+      "printed_index": "2.6",
+      "label": "هل تم ختم اسم المقاول على القاعدة الأسمنتية؟",
+      "options": [
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            289.75,
+            407.95,
+            317.95,
+            421.95
+          ]
+        },
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            320.95,
+            407.95,
+            349.15,
+            421.95
+          ]
+        }
+      ],
+      "default_value": "yes",
+      "display_group": "2. في حال عدم وجود مناسيب التأكد من التالي:"
+    }
+  ],
+  "tables": [],
+  "signatures": [
+    {
+      "id": "consultant_representative",
+      "label": "مهندس الاستشاري",
+      "name_box": [
+        351.5,
+        599.5,
+        487.7,
+        611.2
+      ],
+      "signature_box": [
+        78.6,
+        586.0,
+        215.0,
+        603.5
+      ],
+      "name_writable": true,
+      "signature_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_writable": true,
+      "signature_writable": true,
+      "name_box": [
+        226,
+        721,
+        386,
+        740
+      ],
+      "signature_box": [
+        30,
+        721,
+        169,
+        740
+      ]
+    }
+  ],
+  "project_label": {
+    "text": "الرياض؛ دائرة التخطيط والإنشاءات - الشرق؛ إدارة كهرباء",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      247.5,
+      643.0,
+      352.0,
+      706.0
+    ]
+  },
+  "verification_status": "complete_visual_calibration",
+  "unresolved": [],
+  "verification_reference": "tests/visual-audits/stations.md#existing-source-export-evidence",
+  "verification": {
+    "status": "PASS_EXISTING_EVIDENCE",
+    "no_source_or_stamp_changes": true,
+    "pdc_optional_nonblocking": true
+  },
+  "pdc_source_guides": {
+    "name": {
+      "box": [
+        226,
+        721,
+        386,
+        740
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    },
+    "signature": {
+      "box": [
+        30,
+        721,
+        169,
+        740
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    }
+  },
+  "criteria_layout": "grouped-grid"
+}

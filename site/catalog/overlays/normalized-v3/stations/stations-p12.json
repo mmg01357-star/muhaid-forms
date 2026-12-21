@@ -1,0 +1,550 @@
+{
+  "schema_version": 3,
+  "id": "stations-p12",
+  "name": "نموذج القياس (MEASUREMENT SHEET)",
+  "page": 12,
+  "source_page_asset": "./templates/stations/page-12.pdf",
+  "coordinate_system": {
+    "width": 595.276,
+    "height": 841.89,
+    "origin": "top-left",
+    "units": "pdf_points",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "office_circle",
+      "label_ar": "مكتب/دائرة",
+      "type": "text",
+      "box": [
+        214,
+        94,
+        251,
+        105
+      ],
+      "confidence": 0.97,
+      "writable": false,
+      "disabled_reason": "القيمة مطبوعة مسبقًا في PDF ولا تحتاج إلى إدخال."
+    },
+    {
+      "id": "station_number",
+      "label_ar": "رقم المحطة",
+      "type": "text",
+      "box": [
+        38,
+        108.5,
+        208,
+        119.5
+      ],
+      "confidence": 0.97,
+      "auto_source": [
+        {
+          "form_id": "stations-p05",
+          "table_id": "weekly_work_schedule",
+          "column_id": "sub_no",
+          "row_index": 1
+        },
+        {
+          "form_id": "stations-p04",
+          "table_id": "daily-work-orders",
+          "column_id": "sub-no",
+          "row_index": 1
+        },
+        {
+          "form_id": "stations-p03",
+          "table_id": "daily_work_orders",
+          "column_id": "substation_number",
+          "row_index": 1
+        }
+      ]
+    },
+    {
+      "id": "work_order_number",
+      "label_ar": "رقم الطلب",
+      "type": "text",
+      "box": [
+        314,
+        108.5,
+        451,
+        119.5
+      ],
+      "shared_key": "workOrders",
+      "confidence": 0.97
+    },
+    {
+      "id": "meter_count",
+      "label_ar": "عدد العدادات",
+      "type": "number",
+      "box": [
+        314,
+        122.5,
+        451,
+        133.5
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "pdc_representative_name",
+      "label_ar": "اسم ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "type": "text",
+      "box": [
+        294,
+        623,
+        372,
+        637
+      ],
+      "confidence": 0.97,
+      "writable": true
+    },
+    {
+      "id": "main_breaker_capacity",
+      "label_ar": "سعة القاطع الرئيسي",
+      "type": "text",
+      "box": [
+        38,
+        122.5,
+        208,
+        133.5
+      ],
+      "confidence": 0.97,
+      "writable": true
+    }
+  ],
+  "criteria": [],
+  "tables": [
+    {
+      "id": "measurement-sheet",
+      "label": "ورقة القياس — الصفوف 1–9",
+      "columns": [
+        {
+          "id": "from_point_to",
+          "label": "من نقطة إلى نقطة (From point…to)",
+          "box": [
+            34.181,
+            372.01,
+            56.793,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "soil_class",
+          "label": "نوعية التربة (SOIL CLASS.)",
+          "box": [
+            56.793,
+            372.01,
+            79.405,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "excavation_width",
+          "label": "العرض — الحفريات (EXCAVATION / WIDTH)",
+          "box": [
+            79.405,
+            372.01,
+            102.017,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "excavation_length",
+          "label": "الطول — الحفريات (EXCAVATION / LENGTH)",
+          "box": [
+            102.017,
+            372.01,
+            124.103,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "excavation_depth",
+          "label": "العمق — الحفريات (EXCAVATION / DEPTH)",
+          "box": [
+            124.103,
+            372.01,
+            146.716,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "asphalt_length",
+          "label": "الطول — الأسفلت (ASPHALT / LENGTH)",
+          "box": [
+            146.716,
+            372.01,
+            172.483,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "asphalt_width",
+          "label": "العرض — الأسفلت (ASPHALT / WIDTH)",
+          "box": [
+            172.483,
+            372.01,
+            197.724,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "tiles_length",
+          "label": "الطول — البلاط (TILES / LENGTH)",
+          "box": [
+            197.724,
+            372.01,
+            220.336,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "tiles_width",
+          "label": "العرض — البلاط (TILES / WIDTH)",
+          "box": [
+            220.336,
+            372.01,
+            242.948,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "rc_pipe",
+          "label": "مواسير خرسانية (R.C. PIPE)",
+          "box": [
+            242.948,
+            372.01,
+            267.664,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "hv_lv_joints",
+          "label": "وصلات HV / LV (HV / LV JOINTS)",
+          "box": [
+            267.664,
+            372.01,
+            292.379,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "cable_size",
+          "label": "مقاس الكابل (SIZE OF CABLE)",
+          "box": [
+            292.379,
+            372.01,
+            314.991,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "length_in_trench",
+          "label": "الطول بالخندق (L. IN TRENCH)",
+          "box": [
+            314.991,
+            372.01,
+            337.604,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "through_joints",
+          "label": "خلال الوصلات (THRU JOINTS)",
+          "box": [
+            337.604,
+            372.01,
+            360.216,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "loop",
+          "label": "اللفة (LOOP)",
+          "box": [
+            360.216,
+            372.01,
+            384.931,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "total",
+          "label": "الإجمالي (TOTAL)",
+          "box": [
+            384.931,
+            372.01,
+            407.543,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "expose_relay",
+          "label": "EXPOSE & RELAY",
+          "box": [
+            407.543,
+            372.01,
+            432.259,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "marker_tape",
+          "label": "شريط التحذير (MARKER TAPE)",
+          "box": [
+            432.259,
+            372.01,
+            457.5,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "termination",
+          "label": "النهايات (TERMINATION)",
+          "box": [
+            457.5,
+            372.01,
+            482.216,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "insulated_ends",
+          "label": "نهايات معزولة (INSULATED E/C)",
+          "box": [
+            482.216,
+            372.01,
+            506.931,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        },
+        {
+          "id": "earth_rod",
+          "label": "قضيب تأريض (EARTH ROD)",
+          "box": [
+            506.931,
+            372.01,
+            532.173,
+            565.119
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "font_size": 7.2
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            34.181,
+            372.01,
+            532.173,
+            393.057
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            34.181,
+            393.057,
+            532.173,
+            414.631
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            34.181,
+            414.631,
+            532.173,
+            436.204
+          ]
+        },
+        {
+          "index": 4,
+          "box": [
+            34.181,
+            436.204,
+            532.173,
+            457.778
+          ]
+        },
+        {
+          "index": 5,
+          "box": [
+            34.181,
+            457.778,
+            532.173,
+            478.825
+          ]
+        },
+        {
+          "index": 6,
+          "box": [
+            34.181,
+            478.825,
+            532.173,
+            500.398
+          ]
+        },
+        {
+          "index": 7,
+          "box": [
+            34.181,
+            500.398,
+            532.173,
+            521.972
+          ]
+        },
+        {
+          "index": 8,
+          "box": [
+            34.181,
+            521.972,
+            532.173,
+            543.019
+          ]
+        },
+        {
+          "index": 9,
+          "box": [
+            34.181,
+            543.019,
+            532.173,
+            565.119
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "contractor_representative",
+      "label": "مندوب المقاول",
+      "name_box": [
+        293.128,
+        577.968,
+        437.821,
+        596.994
+      ],
+      "signature_box": [
+        37.033,
+        577.968,
+        250.088,
+        596.994
+      ],
+      "name_writable": true,
+      "signature_writable": true
+    },
+    {
+      "id": "consultant_representative",
+      "label": "مهندس الاستشاري",
+      "name_box": [
+        293.128,
+        600.594,
+        437.821,
+        619.094
+      ],
+      "signature_box": [
+        37.033,
+        600.594,
+        250.088,
+        619.094
+      ],
+      "name_writable": true,
+      "signature_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_writable": false,
+      "signature_box": [
+        36,
+        623,
+        207,
+        637
+      ],
+      "signature_writable": true
+    }
+  ],
+  "project_label": {
+    "text": "التخطيط والإنشاءات - الشرق؛ الرياض",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true
+  },
+  "verification_status": "complete_visual_calibration",
+  "unresolved": [],
+  "verification_reference": "tests/visual-audits/stations.md#final-stations-closeout-2026-12-07",
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/stations.md",
+    "fields": [],
+    "signatures": {},
+    "criteria": []
+  },
+  "verification": {
+    "status": "PENDING_SOURCE_EXPORT",
+    "peer_source": "excavation-cables/excavation-cables-p10.json",
+    "stamp_pixels_changed": 0
+  }
+}

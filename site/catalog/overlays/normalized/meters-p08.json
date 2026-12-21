@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "meters-p08",
+  "name": "تقرير تفتيش السلامة (Safety Inspection Report)",
+  "page": 8,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {"id":"report_number","label_ar":"رقم التقرير (Report Number)","type":"text","box":[70,215,211,275],"confidence":0.91},
+    {"id":"report_date","label_ar":"تاريخ التقرير (Report Date)","type":"date","box":[341,215,435,275],"confidence":0.9},
+    {"id":"area_plant_facility","label_ar":"المنطقة/المحطة/المنشأة (Area/Plant/Facility)","type":"text","box":[684,215,802,275],"confidence":0.87},
+    {"id":"prepared_by","label_ar":"أعد التقرير (Prepared By)","type":"text","box":[70,275,223,334],"confidence":0.94},
+    {"id":"inspection_team_member_1","label_ar":"فريق التفتيش؛ العضو 1","type":"text","box":[341,334,483,407],"confidence":0.88},
+    {"id":"sent_to","label_ar":"الجهة المرسل إليها التقرير (Sent To)","type":"text","box":[684,407,802,507],"confidence":0.87},
+    {"id":"response_date","label_ar":"تاريخ رد الجهة (Response Date)","type":"date","box":[684,508,802,588],"confidence":0.88},
+    {"id":"email","label_ar":"البريد الإلكتروني (Email)","type":"text","box":[70,508,223,548],"confidence":0.9},
+    {"id":"remarks","label_ar":"ملاحظات (if any)","type":"text","box":[70,954,954,995],"confidence":0.94}
+  ],
+  "criteria": [],
+  "tables": [
+    {"id":"safety_action_matrix","label":"أحداث تطبيق السلامة بالميدان / التوصيات / الإجراء المتخذ","columns":[{"id":"action_taken","label":"الإجراء المتخذ / Action Taken","box":[70,589,341,911]},{"id":"recommendations","label":"التوصيات / Recommendations","box":[341,589,578,911]},{"id":"safety_application","label":"أحداث تطبيق السلامة الميداني / Safety Application in Site","box":[578,589,849,911]},{"id":"printed_index","label":"م","box":[849,589,954,911]}],"rows":[{"index":1,"box":[70,663,954,703]},{"index":2,"box":[70,703,954,744]},{"index":3,"box":[70,744,954,786]},{"index":4,"box":[70,786,954,827]},{"index":5,"box":[70,827,954,869]},{"index":6,"box":[70,869,954,911]}]}
+  ],
+  "signatures": [
+    {"id":"prepared_by","label":"معد التقرير","name_box":[70,407,222,467],"signature_box":[222,407,341,467]},
+    {"id":"consultant_representative","label":"ممثل الاستشاري","name_box":[70,995,512,1053],"signature_box":[512,995,954,1053]},
+    {"id":"pdc_representative","label":"ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)","name_box":[70,1053,512,1112],"signature_box":[512,1053,954,1112]}
+  ],
+  "project_label": {"text":"دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض","box":[70,179,954,215],"replaceable":true},
+  "stamp": {"preserved_as_printed":true,"box":[648,1117,822,1218]},
+  "unresolved": [
+    {"label":"inspection type Scheduled / Unscheduled","reason":"الكلمتان مطبوعتان في خلايا الخيار ولا تظهر مربعات اختيار أو مساحات إجابة فارغة مميزة؛ لم تُنشأ مناطق إدخال كي لا تغطي النص المطبوع."},
+    {"label":"inspection team members 2–5","reason":"ترقيم الصفوف 2–5 مطبوع داخل خلايا مستقلة، لكن المساحات الخالية المتبقية لا يمكن تحديد حدودها بثقة من المعاينة المتاحة؛ تجنب التخمين."},
+    {"label":"project label replacement area","reason":"تظهر تسميتا الدائرة/الإدارة وقيمتا التخطيط والإنشاءات - الشرق والرياض متداخلة ضمن رؤوس خلايا؛ الإحداثيات الدقيقة المخصصة لاستبدال القيم وحدها غير مؤكدة، لذا لم تُحدد منطقة استبدال ضيقة."}
+  ]
+}

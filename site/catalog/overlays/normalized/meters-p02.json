@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "meters-p02",
+  "name": "بطاقة تسليم الموقع للمقاول (SITE INSPECTION CARD)",
+  "page": 2,
+  "coordinate_system": {
+    "width": 993,
+    "height": 1404,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {"id":"feeder_no","label_ar":"رقم المغذي (FEEDER NO)","type":"entry","box":[55,222,413,296],"confidence":0.68},
+    {"id":"location","label_ar":"الموقع (LOCATION)","type":"entry","box":[414,222,659,296],"confidence":0.68},
+    {"id":"work_order_no","label_ar":"رقم أمر العمل (WORK ORDER NO.)","type":"entry","box":[660,222,938,296],"confidence":0.68},
+    {"id":"contractor","label_ar":"المقاول (CONTRACTOR)","type":"entry","box":[349,298,938,369],"confidence":0.7},
+    {"id":"site_visit_date","label_ar":"تاريخ زيارة الموقع (SITE VISIT DATE)","type":"entry","box":[55,371,938,431],"confidence":0.72},
+    {"id":"date","label_ar":"التاريخ (Date)","type":"entry","box":[55,433,206,521],"confidence":0.72},
+    {"id":"time","label_ar":"الوقت (Time)","type":"entry","box":[207,433,310,521],"confidence":0.72},
+    {"id":"remarks","label_ar":"الملاحظات (Remarks)","type":"entry","box":[311,433,719,521],"confidence":0.72},
+    {"id":"party","label_ar":"المقاول/الاستشاري","type":"entry","box":[720,433,938,521],"confidence":0.72}
+  ],
+  "criteria": [],
+  "tables": [
+    {
+      "id":"visit_notes",
+      "label":"جدول الملاحظات والبيانات",
+      "columns":[
+        {"id":"date","label":"التاريخ (Date)","box":[55,522,206,852]},
+        {"id":"time","label":"الوقت (Time)","box":[207,522,310,852]},
+        {"id":"remarks","label":"الملاحظات (Remarks)","box":[311,522,719,852]},
+        {"id":"party","label":"المقاول/الاستشاري","box":[720,522,938,852]}
+      ],
+      "rows":[
+        {"index":1,"box":[55,522,938,563]},
+        {"index":2,"box":[55,563,938,604]},
+        {"index":3,"box":[55,604,938,645]},
+        {"index":4,"box":[55,645,938,686]},
+        {"index":5,"box":[55,686,938,727]},
+        {"index":6,"box":[55,727,938,769]},
+        {"index":7,"box":[55,769,938,810]},
+        {"index":8,"box":[55,810,938,852]}
+      ]
+    }
+  ],
+  "signatures": [
+    {"id":"consultant_rep","label":"ممثل الاستشاري","name_box":[349,973,820,1021],"signature_box":[55,973,348,1021]},
+    {"id":"contractor_rep","label":"ممثل المقاول","name_box":[349,1022,820,1069],"signature_box":[55,1022,348,1069]},
+    {"id":"pdc_rep","label":"ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)","name_box":[349,1070,820,1117],"signature_box":[55,1070,348,1117]}
+  ],
+  "project_label": {
+    "text":"دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+    "box":[55,128,413,221],
+    "replaceable":false
+  },
+  "stamp": {
+    "preserved_as_printed":true,
+    "box":[55,1118,496,1260]
+  },
+  "unresolved": [
+    {"label":"رقم المغذي/الموقع/رقم أمر العمل، الاستشاري/المقاول، وتاريخ الزيارة والحقول ذاتها","reason":"حدود الخلايا الظاهرة تشمل تسميات مطبوعة أو نصًا مسبق التعبئة؛ لم يمكن تحديد مستطيلات الإدخال الفارغة وحدها بثقة كافية، لذا لا ينبغي استخدام هذه الصناديق لتغطية النصوص. صناديق الحقول الموروثة مذكورة كحدود مرئية تقريبية فقط."},
+    {"label":"تسمية المشروع/الرياض","reason":"النص الأزرق ظاهر متداخلًا في خانة الرأس اليسرى بجوار/فوق تسمية Div.؛ الصندوق المحيط يشمل نصًا مطبوعًا، ولذلك لا يمكن اعتباره منطقة استبدال آمنة رغم سماح النموذج باستبدال التسمية عند وجود خانة مخصصة."},
+    {"label":"ختم الاستشاري","reason":"الختم الأزرق المطبوع داخل الشريط السفلي الأيسر، والتسمية المطبوعة في الجانب الأيمن؛ حُفظت حدود الشريط المرئية تقريبًا دون إضافة أو حذف أو تغطية ختم."}
+  ]
+}

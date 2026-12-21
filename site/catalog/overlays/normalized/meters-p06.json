@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "meters-p06",
+  "name": "تركيب العداد (ج م) / نموذج تركيب عداد عادي (LV METER INSTALLATION)",
+  "page": 6,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {"id":"meter_type","label_ar":"نوع العداد: عداد ميكانيكي أو إلكتروني / عداد محول تيار (CT METER)","type":"choice","box":[38,179,970,249],"confidence":0.94},
+    {"id":"department_riyadh","label_ar":"الإدارة: كهرباء الرياض","type":"shared_project_label","box":[510,250,969,280],"shared_key":"meters_project","confidence":0.95},
+    {"id":"division_east_planning","label_ar":"الدائرة: التخطيط والإنشاءات - الشرق","type":"shared_project_label","box":[39,250,510,280],"shared_key":"meters_project","confidence":0.95},
+    {"id":"location","label_ar":"الموقع","type":"text","box":[511,281,969,312],"confidence":0.94},
+    {"id":"work_order_no","label_ar":"رقم أمر العمل (Work Order No.)","type":"text","box":[39,281,510,344],"confidence":0.92},
+    {"id":"contractor","label_ar":"المقاول","type":"text","box":[511,312,969,344],"confidence":0.94},
+    {"id":"serial_number","label_ar":"رقم التسلسل","type":"repeating_serial","box":[911,436,969,860],"confidence":0.91},
+    {"id":"description","label_ar":"الوصف","type":"printed_criteria_description","box":[120,436,450,860],"confidence":0.93},
+    {"id":"yes_answers","label_ar":"نعم (YES)","type":"repeating_choice","box":[450,436,510,860],"confidence":0.94},
+    {"id":"no_answers","label_ar":"لا (NO)","type":"repeating_choice","box":[510,436,571,860],"confidence":0.94},
+    {"id":"arabic_description","label_ar":"الوصف العربي","type":"printed_criteria_description","box":[571,436,911,860],"confidence":0.92},
+    {"id":"consultant_name","label_ar":"اسم الاستشاري","type":"name","box":[510,891,969,925],"confidence":0.88},
+    {"id":"consultant_signature","label_ar":"توقيع الاستشاري","type":"signature","box":[39,891,510,955],"confidence":0.82},
+    {"id":"pdc_signature","label_ar":"ممثل PDC والتوقيع","type":"signature","box":[39,955,969,987],"confidence":0.9}
+  ],
+  "criteria": [
+    {"printed_index":1,"label":"Meter/CT meter boxes are leveled at correct height and installed securely.","options":[{"value":"YES","label":"نعم (YES)","box":[450,436,510,488]},{"value":"NO","label":"لا (NO)","box":[510,436,571,488]}]},
+    {"printed_index":2,"label":"Ground rod installed & connected to meter box/CT box as per standard.","options":[{"value":"YES","label":"نعم (YES)","box":[450,488,510,539]},{"value":"NO","label":"لا (NO)","box":[510,488,571,539]}]},
+    {"printed_index":3,"label":"Customer ground wires are bonded with neutral.","options":[{"value":"YES","label":"نعم (YES)","box":[450,539,510,591]},{"value":"NO","label":"لا (NO)","box":[510,539,571,591]}]},
+    {"printed_index":4,"label":"All cables and internal wiring of meter boxes/CT boxes are connected tightly.","options":[{"value":"YES","label":"نعم (YES)","box":[450,591,510,643]},{"value":"NO","label":"لا (NO)","box":[510,591,571,643]}]},
+    {"printed_index":5,"label":"Plates for customer number / flat shop Nos/source of supply & CT meter tags are installed.","options":[{"value":"YES","label":"نعم (YES)","box":[450,643,510,715]},{"value":"NO","label":"لا (NO)","box":[510,643,571,715]}]},
+    {"printed_index":6,"label":"Temporary KWH meter is removed.","options":[{"value":"YES","label":"نعم (YES)","box":[450,715,510,746]},{"value":"NO","label":"لا (NO)","box":[510,715,571,746]}]},
+    {"printed_index":7,"label":"Phase rotation of SEC incomer is checked.","options":[{"value":"YES","label":"نعم (YES)","box":[450,746,510,777]},{"value":"NO","label":"لا (NO)","box":[510,746,571,777]}]},
+    {"printed_index":8,"label":"M/F is completed.","options":[{"value":"YES","label":"نعم (YES)","box":[450,777,510,809]},{"value":"NO","label":"لا (NO)","box":[510,777,571,809]}]},
+    {"printed_index":9,"label":"CT polarity and secondary wiring continuity are checked.","options":[{"value":"YES","label":"نعم (YES)","box":[450,809,510,861]},{"value":"NO","label":"لا (NO)","box":[510,809,571,861]}]}
+  ],
+  "tables": [
+    {"id":"meter_installation_criteria","label":"قائمة فحص تركيب العداد","columns":[{"id":"serial","label":"رقم التسلسل","box":[911,344,969,861]},{"id":"description_en","label":"DESCRIPTION","box":[120,344,450,861]},{"id":"yes","label":"نعم / YES","box":[450,344,510,861]},{"id":"no","label":"لا / NO","box":[510,344,571,861]},{"id":"description_ar","label":"الوصف","box":[571,344,911,861]}],"rows":[{"index":1,"box":[39,436,969,488]},{"index":2,"box":[39,488,969,539]},{"index":3,"box":[39,539,969,591]},{"index":4,"box":[39,591,969,643]},{"index":5,"box":[39,643,969,715]},{"index":6,"box":[39,715,969,746]},{"index":7,"box":[39,746,969,777]},{"index":8,"box":[39,777,969,809]},{"index":9,"box":[39,809,969,861]}]}
+  ],
+  "signatures": [
+    {"id":"consultant","label":"الاستشاري (الاسم والتوقيع)","name_box":[510,891,969,925],"signature_box":[39,891,510,955]},
+    {"id":"pdc","label":"ممثل PDC (التوقيع)","signature_box":[39,955,969,987]}
+  ],
+  "project_label": {"text":"إدارة كهرباء الرياض؛ دائرة التخطيط والإنشاءات - الشرق","box":[39,250,969,280],"replaceable":true},
+  "stamp": {"preserved_as_printed":true,"box":[418,1123,594,1228]},
+  "unresolved": [
+    {"label":"ملاحظات (Comments)","reason":"الصفحة تعرض تعليقًا مطبوعًا مسبقًا، ولا تظهر مساحة فارغة مخصصة لإدخال ملاحظات؛ لم تُحدد خانة إدخال أو مستطيل قابل للاستبدال."},
+    {"label":"خانة ختم الاستشاري","reason":"يوجد ختم استشاري مطبوع أسفل تسمية الختم في الشريط الأخير، لكن لا توجد خانة ختم مستقلة فارغة؛ جرى توثيق صورة الختم فقط للحفاظ عليها دون تغطية."}
+  ],
+  "summary":"مطابقة بصرية للرستر وصفحة PDF: 9 معايير، وخياري نعم/لا، وحقول رأس الصفحة والتواقيع. ملف existing_map لا يطابق نموذج العدادات المرئي ولذلك لم يُعتمد. أُبقي ختم الاستشاري المطبوع كما هو دون تغطية أو إضافة ختم؛ تسمية الملاحظات موجودة داخل تعليق مطبوع مسبقًا ولا توجد مساحة إدخال مؤكدة."
+}

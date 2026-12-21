@@ -1,0 +1,666 @@
+{
+  "schema_version": 3,
+  "id": "ops-maintenance-p09",
+  "name": "نموذج متابعة مخالفات الموقع / Site Infraction Form",
+  "page": 9,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "order_name",
+      "label_ar": "رقم أمر العمل",
+      "type": "text",
+      "box": [
+        230,
+        214,
+        395,
+        251
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "contractor_name",
+      "label_ar": "اسم المقاول",
+      "type": "text",
+      "box": [
+        675,
+        214,
+        820,
+        251
+      ],
+      "confidence": 0.94
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": "1",
+      "label": "تمت الحفريات وفق المواصفات الفنية.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            315,
+            519,
+            361
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            315,
+            565,
+            361
+          ]
+        }
+      ],
+      "response_id": "r01",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "2",
+      "label": "تم تسوير الموقع بحواجز الحماية حسب مواصفات الشركة.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            363,
+            519,
+            409
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            363,
+            565,
+            409
+          ]
+        }
+      ],
+      "response_id": "r02",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "3",
+      "label": "توجد لوحة معدنية موضح عليها شعار الشركة واسم المقاول وصورة من فسح العمل.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            412,
+            519,
+            471
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            412,
+            565,
+            471
+          ]
+        }
+      ],
+      "response_id": "r03",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "4",
+      "label": "توجد مواد الدفان المطلوبة في الموقع.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            473,
+            519,
+            519
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            473,
+            565,
+            519
+          ]
+        }
+      ],
+      "response_id": "r04",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "5",
+      "label": "تم إزالة مخلفات الحفر من الموقع.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            521,
+            519,
+            568
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            521,
+            565,
+            568
+          ]
+        }
+      ],
+      "response_id": "r05",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "9",
+      "label": "جاهزية حفرة الوصلات مع وجود الخيمة (رش الماء وعمق الحفر أسفل الكابل 25 سم).",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            570,
+            519,
+            650
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            570,
+            565,
+            650
+          ]
+        }
+      ],
+      "response_id": "r06",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "7",
+      "label": "التزام عمالة المقاول بأدوات السلامة الشخصية: قبعات، أحذية، قفازات ... إلخ.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            652,
+            519,
+            698
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            652,
+            565,
+            698
+          ]
+        }
+      ],
+      "response_id": "r07",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "8",
+      "label": "التزام عمال المقاول بارتداء الزي الموحد.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            700,
+            519,
+            746
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            700,
+            565,
+            746
+          ]
+        }
+      ],
+      "response_id": "r08",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "9",
+      "label": "إحاطة الحفريات الطويلة بالشوارع الرئيسية بالإنارة المطلوبة.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            748,
+            519,
+            794
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            748,
+            565,
+            794
+          ]
+        }
+      ],
+      "response_id": "r09",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "10",
+      "label": "وجود لوحات التحذير حسب نوع العمل وفي المكان المطلوب.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            796,
+            519,
+            841
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            796,
+            565,
+            841
+          ]
+        }
+      ],
+      "response_id": "r10",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "11",
+      "label": "تم إغلاق باب المحطة المطلوب العمل عليها وقفلها بعد الانتهاء من العمل.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            843,
+            519,
+            886
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            843,
+            565,
+            886
+          ]
+        }
+      ],
+      "response_id": "r11",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "12",
+      "label": "الالتزام بمواعيد برنامج العمل.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            895,
+            519,
+            931
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            895,
+            565,
+            931
+          ]
+        }
+      ],
+      "response_id": "r12",
+      "default_value": "Yes"
+    },
+    {
+      "printed_index": "13",
+      "label": "بطاقات التعميد (اللحام) سارية المفعول.",
+      "options": [
+        {
+          "value": "No",
+          "label": "لا",
+          "box": [
+            477,
+            935,
+            519,
+            978
+          ]
+        },
+        {
+          "value": "Yes",
+          "label": "نعم",
+          "box": [
+            521,
+            935,
+            565,
+            978
+          ]
+        }
+      ],
+      "response_id": "r13",
+      "default_value": "Yes"
+    }
+  ],
+  "tables": [
+    {
+      "id": "site_infraction_checklist",
+      "label": "جدول متابعة مخالفات الموقع",
+      "columns": [
+        {
+          "id": "serial_left",
+          "label": "S.N",
+          "box": [
+            94,
+            266,
+            156,
+            979
+          ],
+          "writable": false
+        },
+        {
+          "id": "description_en",
+          "label": "Description",
+          "box": [
+            156,
+            266,
+            476,
+            979
+          ],
+          "writable": false
+        },
+        {
+          "id": "no",
+          "label": "لا / No",
+          "box": [
+            476,
+            266,
+            520,
+            979
+          ],
+          "writable": false
+        },
+        {
+          "id": "yes",
+          "label": "نعم / Yes",
+          "box": [
+            520,
+            266,
+            566,
+            979
+          ],
+          "writable": false
+        },
+        {
+          "id": "description_ar",
+          "label": "الوصف",
+          "box": [
+            566,
+            266,
+            838,
+            979
+          ],
+          "writable": false
+        },
+        {
+          "id": "serial_right",
+          "label": "م",
+          "box": [
+            838,
+            266,
+            924,
+            979
+          ],
+          "writable": false
+        }
+      ],
+      "rows": [
+        {
+          "index": "1",
+          "box": [
+            94,
+            314,
+            924,
+            362
+          ]
+        },
+        {
+          "index": "2",
+          "box": [
+            94,
+            362,
+            924,
+            411
+          ]
+        },
+        {
+          "index": "3",
+          "box": [
+            94,
+            411,
+            924,
+            472
+          ]
+        },
+        {
+          "index": "4",
+          "box": [
+            94,
+            472,
+            924,
+            520
+          ]
+        },
+        {
+          "index": "5",
+          "box": [
+            94,
+            520,
+            924,
+            569
+          ]
+        },
+        {
+          "index": "9",
+          "box": [
+            94,
+            569,
+            924,
+            651
+          ]
+        },
+        {
+          "index": "7",
+          "box": [
+            94,
+            651,
+            924,
+            699
+          ]
+        },
+        {
+          "index": "8",
+          "box": [
+            94,
+            699,
+            924,
+            747
+          ]
+        },
+        {
+          "index": "9",
+          "box": [
+            94,
+            747,
+            924,
+            795
+          ]
+        },
+        {
+          "index": "10",
+          "box": [
+            94,
+            795,
+            924,
+            842
+          ]
+        },
+        {
+          "index": "11",
+          "box": [
+            94,
+            842,
+            924,
+            887
+          ]
+        },
+        {
+          "index": "12",
+          "box": [
+            94,
+            891,
+            924,
+            935
+          ]
+        },
+        {
+          "index": "13",
+          "box": [
+            94,
+            934,
+            924,
+            979
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "consultant_representative",
+      "label": "ممثل الاستشاري",
+      "name_box": [
+        336,
+        995,
+        812,
+        1032
+      ],
+      "signature_box": [
+        95,
+        994,
+        260,
+        1031
+      ],
+      "signature_writable": true,
+      "name_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "signature_box": [
+        95,
+        1037,
+        260,
+        1075
+      ],
+      "signature_writable": false,
+      "name_writable": false,
+      "disabled_reason": "توقيع PDC اختياري؛ لا يُطلب في التصدير ولا يُفعّل في هذه المعايرة."
+    }
+  ],
+  "project_label": {
+    "text": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      425,
+      1091,
+      594,
+      1192
+    ]
+  },
+  "unresolved": [
+    {
+      "label": "استبدال تسمية الرياض/المشروع",
+      "reason": "القيم المقروءة مطبوعة مسبقًا داخل خلايا رأس النموذج؛ لا توجد مساحة مستقلة يمكن استبدال التسمية فيها دون المساس بالنص أو القيمة المطبوعة."
+    },
+    {
+      "label": "اسم/توقيع PDC (اختياري)",
+      "reason": "عُيّر اسم ممثل الاستشاري في الخلية البيضاء [336,995,812,1032] قبل بداية التسمية المطبوعة بهامش آمن، وبقي توقيع الاستشاري في الصندوق المقاس. الاسم/التوقيع الخاصان بـPDC غير مطلوبين في التصدير وبقيا معطلين."
+    },
+    {
+      "label": "تسمية المشروع",
+      "reason": "لم تُعاير منطقة الاستبدال لهذه النسخة المطبوعة؛ سيبقى النص الأصلي كما هو."
+    },
+    {
+      "label": "مواضع عُطّلت وفق المراجعة البصرية",
+      "reason": "عُطّلت العناصر غير الآمنة أو غير المعايرة المحددة في تقرير المراجعة؛ لم تُغيّر إحداثيات الصفحة أو PDF الأصلي أو الختم."
+    }
+  ],
+  "source_page_asset": "./templates/ops-maintenance/page-9.pdf",
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/ops-maintenance.md#page-9-follow-up-2026-12-07"
+}

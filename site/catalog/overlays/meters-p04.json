@@ -1,0 +1,342 @@
+{
+  "id": "meters-p04",
+  "name": "برنامج العمل اليومي للاستشاري (DAILY REPORT FOR CONSULTANT)",
+  "page": 4,
+  "source_image": "/tmp/muhaid-pdf-raster-check/meters/original/page-04.png",
+  "source_pdf": "/workspace/iscope-meter-form-prototype/templates/meters/page-4.pdf",
+  "image_size_px": {
+    "width": 993,
+    "height": 1404
+  },
+  "coordinate_system": "pixel coordinates, origin at top-left; boxes are [x1,y1,x2,y2), x increases rightward and y downward; measured on the supplied 993x1404 page-04 raster.",
+  "fields": [
+    {
+      "id": "day",
+      "label": "اليوم (DAY)",
+      "bbox": [
+        54,
+        180,
+        540,
+        252
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "date",
+      "label": "التاريخ (DATE)",
+      "bbox": [
+        54,
+        252,
+        540,
+        324
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "section",
+      "label": "القسم: المشاريع / توصيلات المشتركين (SECTION: PROJECTS / CUSTOMERS CON.)",
+      "bbox": [
+        540,
+        180,
+        938,
+        324
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "attendance_period",
+      "label": "فترة التواجد (ATTEND. PERIOD)",
+      "bbox": [
+        54,
+        560,
+        207,
+        955
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "inspector",
+      "label": "المفتش (INSPECTOR)",
+      "bbox": [
+        207,
+        560,
+        336,
+        955
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "work_type",
+      "label": "نوع العمل (WORK TYPE)",
+      "bbox": [
+        336,
+        560,
+        420,
+        955
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "contractor",
+      "label": "المقاول (CONTRACTOR)",
+      "bbox": [
+        420,
+        560,
+        540,
+        955
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "substation_no",
+      "label": "رقم المحطة (SUB. NO.)",
+      "bbox": [
+        540,
+        560,
+        632,
+        955
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "location",
+      "label": "الموقع (LOCATION)",
+      "bbox": [
+        632,
+        560,
+        714,
+        955
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "work_order_no",
+      "label": "رقم أمر العمل (WORK ORDER NO.)",
+      "bbox": [
+        714,
+        560,
+        891,
+        955
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "consultant_name",
+      "label": "اسم الاستشاري",
+      "bbox": [
+        420,
+        955,
+        938,
+        1090
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "specialized_engineer",
+      "label": "المهندس المختص",
+      "bbox": [
+        420,
+        1091,
+        938,
+        1164
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "bbox": [
+        420,
+        1165,
+        938,
+        1238
+      ],
+      "type": "printed_field_or_writable_region"
+    },
+    {
+      "id": "signatures",
+      "label": "التوقيعات",
+      "bbox": [
+        420,
+        1091,
+        938,
+        1238
+      ],
+      "type": "printed_field_or_writable_region"
+    }
+  ],
+  "printed_project_label": {
+    "text": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+    "bbox": [
+      53,
+      100,
+      939,
+      179
+    ],
+    "note": "Printed header; not user-entered."
+  },
+  "options_and_criteria": {
+    "criteria_count": 0,
+    "options": [
+      {
+        "label": "القسم / SECTION",
+        "choices": [
+          "المشاريع / PROJECTS",
+          "توصيلات المشتركين / CUSTOMERS CON."
+        ],
+        "note": "Two printed square choice marks are present; the choice area is mapped as a whole because the tiny squares are adjacent to text."
+      },
+      {
+        "label": "أنواع العمل",
+        "choices": [
+          "Cable laying L V / H V",
+          "Jointing termination L V / H V",
+          "Inside S/S work",
+          "Concreting",
+          "Equipment installation",
+          "New scheme site visiting",
+          "Excavation and other work"
+        ],
+        "printed_numbering": "1–7",
+        "bbox": [
+          54,
+          324,
+          938,
+          528
+        ]
+      }
+    ]
+  },
+  "repeating_rows": {
+    "count": 9,
+    "printed_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "bbox": [
+      54,
+      610,
+      938,
+      955
+    ],
+    "columns": [
+      {
+        "label": "فترة التواجد / ATTEND. PERIOD",
+        "bbox": [
+          54,
+          610,
+          207,
+          955
+        ]
+      },
+      {
+        "label": "المفتش / INSPECTOR",
+        "bbox": [
+          207,
+          610,
+          336,
+          955
+        ]
+      },
+      {
+        "label": "نوع العمل / WORK TYPE",
+        "bbox": [
+          336,
+          610,
+          420,
+          955
+        ]
+      },
+      {
+        "label": "المقاول / CONTRACTOR",
+        "bbox": [
+          420,
+          610,
+          540,
+          955
+        ]
+      },
+      {
+        "label": "رقم المحطة / SUB. NO.",
+        "bbox": [
+          540,
+          610,
+          632,
+          955
+        ]
+      },
+      {
+        "label": "الموقع / LOCATION",
+        "bbox": [
+          632,
+          610,
+          714,
+          955
+        ]
+      },
+      {
+        "label": "رقم أمر العمل / WORK ORDER NO.",
+        "bbox": [
+          714,
+          610,
+          891,
+          955
+        ]
+      }
+    ]
+  },
+  "signatures": [
+    {
+      "label": "الاستشاري / توقيع",
+      "bbox": [
+        420,
+        955,
+        938,
+        1090
+      ]
+    },
+    {
+      "label": "المهندس المختص / توقيع",
+      "bbox": [
+        420,
+        1091,
+        938,
+        1164
+      ]
+    },
+    {
+      "label": "ممثل PDC / توقيع",
+      "bbox": [
+        420,
+        1165,
+        938,
+        1238
+      ]
+    }
+  ],
+  "stamp": {
+    "preserved": true,
+    "description": "الختم وصورته مطبوعان في المصدر داخل الجزء الأيسر من صف الاستشاري؛ لا يُمسح أو يُغطى أو يُستبدل ولا يُضاف ختم آخر.",
+    "bbox": [
+      112,
+      974,
+      283,
+      1075
+    ],
+    "whole_stamp_row_bbox": [
+      54,
+      955,
+      420,
+      1090
+    ],
+    "preview_treatment": "No overlay is drawn over the stamp impression; mapped only as protected source content."
+  },
+  "printed_text_policy": "All printed wording, spelling, numbering, prefilled labels and artwork remain as in the source image; no text is replaced or corrected."
+}

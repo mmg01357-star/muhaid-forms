@@ -1,0 +1,390 @@
+{
+  "id": "meters-p10",
+  "name": "نموذج إجراء رقم (190) انتهاء التركيبات وإيصال الكهرباء لقاطع العداد",
+  "page": 10,
+  "collection": "نماذج العدادات - التخطيط والإنشاءات الشرق",
+  "source_raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-10.png",
+  "source_pdf": "/workspace/iscope-meter-form-prototype/templates/meters/page-10.pdf",
+  "raster": {
+    "width": 993,
+    "height": 1404,
+    "format": "PNG",
+    "coordinate_system": "pixel coordinates; origin at top-left; x increases right, y increases down; rect=[x,y,width,height], pixel units"
+  },
+  "printed_title": "نموذج إجراء رقم (190) إنتهاء التركيبات وإيصال الكهرباء لقاطع العداد",
+  "fields": [
+    {
+      "id": "location",
+      "label": "الموقع",
+      "type": "printed_label_and_answer_region",
+      "rect": [
+        315,
+        270,
+        479,
+        37
+      ]
+    },
+    {
+      "id": "request_number",
+      "label": "رقم الطلب",
+      "type": "printed_label_and_answer_region",
+      "rect": [
+        794,
+        270,
+        151,
+        37
+      ]
+    },
+    {
+      "id": "feed_source_number",
+      "label": "رقم مصدر التغذية",
+      "type": "printed_label_and_answer_region",
+      "rect": [
+        315,
+        307,
+        164,
+        35
+      ]
+    },
+    {
+      "id": "contractor_name",
+      "label": "اسم المقاول",
+      "type": "printed_label_and_answer_region",
+      "rect": [
+        794,
+        307,
+        151,
+        35
+      ]
+    },
+    {
+      "id": "criteria_statement_column",
+      "label": "البيان",
+      "type": "printed_table_column",
+      "rect": [
+        462,
+        371,
+        469,
+        381
+      ]
+    },
+    {
+      "id": "yes_column",
+      "label": "نعم",
+      "type": "printed_response_column",
+      "rect": [
+        381,
+        371,
+        81,
+        381
+      ]
+    },
+    {
+      "id": "no_column",
+      "label": "لا",
+      "type": "printed_response_column",
+      "rect": [
+        304,
+        371,
+        77,
+        381
+      ]
+    },
+    {
+      "id": "remarks_column",
+      "label": "ملاحظات",
+      "type": "printed_response_column",
+      "rect": [
+        62,
+        371,
+        242,
+        381
+      ]
+    },
+    {
+      "id": "contractor_representative",
+      "label": "مندوب المقاول: الاسم والتوقيع والتاريخ",
+      "type": "signature_name_date_row",
+      "rect": [
+        73,
+        879,
+        843,
+        76
+      ]
+    },
+    {
+      "id": "consultant_representative",
+      "label": "مندوب الاستشاري: الاسم والتوقيع والتاريخ",
+      "type": "signature_name_date_row",
+      "rect": [
+        73,
+        975,
+        843,
+        77
+      ]
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم والتوقيع والتاريخ",
+      "type": "signature_name_date_row",
+      "rect": [
+        73,
+        1071,
+        843,
+        77
+      ]
+    }
+  ],
+  "field_count": 11,
+  "criteria": [
+    {
+      "index": 1,
+      "text": "سلامة التوصيلات الكهربائية وسلامة العداد والصندوق.",
+      "rect": [
+        62,
+        420,
+        869,
+        44
+      ],
+      "answer_yes_rect": [
+        381,
+        420,
+        81,
+        44
+      ],
+      "answer_no_rect": [
+        304,
+        420,
+        77,
+        44
+      ],
+      "remarks_rect": [
+        62,
+        420,
+        242,
+        44
+      ]
+    },
+    {
+      "index": 2,
+      "text": "مناسبة ارتفاع العداد ويكون في وضع متوازن وغير مائل.",
+      "rect": [
+        62,
+        464,
+        869,
+        43
+      ],
+      "answer_yes_rect": [
+        381,
+        464,
+        81,
+        43
+      ],
+      "answer_no_rect": [
+        304,
+        464,
+        77,
+        43
+      ],
+      "remarks_rect": [
+        62,
+        464,
+        242,
+        43
+      ]
+    },
+    {
+      "index": 3,
+      "text": "وجود رقم عداد على الصندوق (باستخدام جهاز الترقيم).",
+      "rect": [
+        62,
+        507,
+        869,
+        44
+      ],
+      "answer_yes_rect": [
+        381,
+        507,
+        81,
+        44
+      ],
+      "answer_no_rect": [
+        304,
+        507,
+        77,
+        44
+      ],
+      "remarks_rect": [
+        62,
+        507,
+        242,
+        44
+      ]
+    },
+    {
+      "index": 4,
+      "text": "التأكد من توصيلات العداد (مباشر – محول التيار (C.T)).",
+      "rect": [
+        62,
+        551,
+        869,
+        43
+      ],
+      "answer_yes_rect": [
+        381,
+        551,
+        81,
+        43
+      ],
+      "answer_no_rect": [
+        304,
+        551,
+        77,
+        43
+      ],
+      "remarks_rect": [
+        62,
+        551,
+        242,
+        43
+      ]
+    },
+    {
+      "index": 5,
+      "text": "تختم العداد والصندوق.",
+      "rect": [
+        62,
+        594,
+        869,
+        43
+      ],
+      "answer_yes_rect": [
+        381,
+        594,
+        81,
+        43
+      ],
+      "answer_no_rect": [
+        304,
+        594,
+        77,
+        43
+      ],
+      "remarks_rect": [
+        62,
+        594,
+        242,
+        43
+      ]
+    },
+    {
+      "index": 6,
+      "text": "مطابقة سعة قاطع العداد مع السعة المعتمدة.",
+      "rect": [
+        62,
+        637,
+        869,
+        43
+      ],
+      "answer_yes_rect": [
+        381,
+        637,
+        81,
+        43
+      ],
+      "answer_no_rect": [
+        304,
+        637,
+        77,
+        43
+      ],
+      "remarks_rect": [
+        62,
+        637,
+        242,
+        43
+      ]
+    },
+    {
+      "index": 7,
+      "text": "مطابقة بيانات أمر العمل على الطبيعة والتأكد من انتهاء كامل أعمال التركيبات الكهربائية ووصول الكهرباء لقاطع عداد المشترك.",
+      "rect": [
+        62,
+        680,
+        869,
+        72
+      ],
+      "answer_yes_rect": [
+        381,
+        680,
+        81,
+        72
+      ],
+      "answer_no_rect": [
+        304,
+        680,
+        77,
+        72
+      ],
+      "remarks_rect": [
+        62,
+        680,
+        242,
+        72
+      ]
+    }
+  ],
+  "criteria_count": 7,
+  "signatures": [
+    {
+      "label": "مندوب المقاول",
+      "rect": [
+        73,
+        879,
+        843,
+        76
+      ]
+    },
+    {
+      "label": "مندوب الاستشاري",
+      "rect": [
+        73,
+        975,
+        843,
+        77
+      ]
+    },
+    {
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "rect": [
+        73,
+        1071,
+        843,
+        77
+      ]
+    }
+  ],
+  "signature_count": 3,
+  "project_label": {
+    "text": "الشركة السعودية للكهرباء",
+    "rect": [
+      392,
+      121,
+      205,
+      36
+    ]
+  },
+  "printed_stamp": {
+    "preserved": true,
+    "rect": [
+      413,
+      1177,
+      175,
+      103
+    ],
+    "position": "منتصف الجزء السفلي، أسفل صف توقيع PDC وفوق SEC-FORM-24",
+    "handling": "مصدر/طباعي محفوظ كما هو؛ لا حذف أو تغطية أو استبدال أو إضافة ختم. المعاينة تضع علامة توضيحية خارج حدود بصمة الختم ولا ترسم فوقها."
+  },
+  "printed_text_preservation": "الخريطة لا تُحرر أو تستبدل نصوص النموذج؛ تُحفظ التهجئات والأخطاء والترقيم كما في المصدر. عنوان المصدر يطبع «إنتهاء»؛ لا تصحيح إملائي.",
+  "notes": "تمثيل هندسي من الصورة؛ لا توجد بيانات خاصة فعلية مدخلة. لا توجد معايير غير السبعة الظاهرة، ولا تُستنتج خانة ختم معنونة."
+}

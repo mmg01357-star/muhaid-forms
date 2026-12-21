@@ -1,0 +1,332 @@
+{
+  "id": "meters-p05",
+  "name": "برنامج العمل الأسبوعي للمقاول (CONTRCTOR WEEKLY PROGRAM)",
+  "page": 5,
+  "collection": "نماذج العدادات - التخطيط والإنشاءات الشرق",
+  "source_image": "/tmp/muhaid-pdf-raster-check/meters/original/page-05.png",
+  "source_pdf_page": "/workspace/iscope-meter-form-prototype/templates/meters/page-5.pdf",
+  "raster": {
+    "width": 1020,
+    "height": 1320,
+    "format": "PNG",
+    "coordinate_system": "pixels; origin at top-left; x increases rightward, y increases downward; boxes are [x1,y1,x2,y2] with exclusive lower/right edges."
+  },
+  "printed_title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+  "fields": [
+    [
+      "contractor_name",
+      "اسم المقاول (Contractor)",
+      [
+        94,
+        113,
+        328,
+        204
+      ]
+    ],
+    [
+      "contractor_engineer",
+      "مهندس المقاول (Cont. Eng.)",
+      [
+        94,
+        205,
+        328,
+        313
+      ]
+    ],
+    [
+      "from_date",
+      "من تاريخ (From)",
+      [
+        328,
+        205,
+        692,
+        259
+      ]
+    ],
+    [
+      "to_date",
+      "إلى تاريخ (TO)",
+      [
+        328,
+        259,
+        692,
+        313
+      ]
+    ],
+    [
+      "row_number",
+      "الرقم (No.)",
+      [
+        868,
+        313,
+        919,
+        757
+      ]
+    ],
+    [
+      "work_order",
+      "رقم أمر العمل (W.O #)",
+      [
+        746,
+        386,
+        868,
+        757
+      ]
+    ],
+    [
+      "day",
+      "اليوم (Day)",
+      [
+        691,
+        386,
+        746,
+        757
+      ]
+    ],
+    [
+      "date",
+      "التاريخ (Date)",
+      [
+        633,
+        386,
+        691,
+        757
+      ]
+    ],
+    [
+      "location",
+      "الموقع (Location)",
+      [
+        555,
+        386,
+        633,
+        757
+      ]
+    ],
+    [
+      "substation_number",
+      "رقم المحطة (SUB NO.)",
+      [
+        470,
+        386,
+        555,
+        757
+      ]
+    ],
+    [
+      "receive_date",
+      "تاريخ التسليم للمقاول (RECEIVE DATE)",
+      [
+        328,
+        386,
+        470,
+        757
+      ]
+    ],
+    [
+      "length",
+      "الطول (LENGTH)",
+      [
+        254,
+        386,
+        328,
+        757
+      ]
+    ],
+    [
+      "work_description",
+      "وصف العمل (WORK DESCRIBTION)",
+      [
+        94,
+        386,
+        254,
+        757
+      ]
+    ],
+    [
+      "consultant_representative_signature",
+      "ممثل الاستشاري: الاسم والتوقيع",
+      [
+        94,
+        758,
+        919,
+        845
+      ]
+    ],
+    [
+      "pdc_representative_signature",
+      "ممثل PDC: الاسم والتوقيع؛ وتتضمن تسمية «الختم»",
+      [
+        94,
+        846,
+        919,
+        934
+      ]
+    ]
+  ],
+  "repeating_rows": {
+    "count": 7,
+    "box": [
+      94,
+      386,
+      919,
+      757
+    ],
+    "rows": [
+      {
+        "row": 1,
+        "printed_number": 1,
+        "box": [
+          94,
+          386,
+          919,
+          438
+        ]
+      },
+      {
+        "row": 2,
+        "printed_number": 2,
+        "box": [
+          94,
+          439,
+          919,
+          491
+        ]
+      },
+      {
+        "row": 3,
+        "printed_number": 3,
+        "box": [
+          94,
+          492,
+          919,
+          544
+        ]
+      },
+      {
+        "row": 4,
+        "printed_number": 4,
+        "box": [
+          94,
+          545,
+          919,
+          597
+        ]
+      },
+      {
+        "row": 5,
+        "printed_number": 5,
+        "box": [
+          94,
+          598,
+          919,
+          650
+        ]
+      },
+      {
+        "row": 6,
+        "printed_number": 6,
+        "box": [
+          94,
+          651,
+          919,
+          702
+        ]
+      },
+      {
+        "row": 7,
+        "printed_number": 7,
+        "box": [
+          94,
+          703,
+          919,
+          757
+        ]
+      }
+    ],
+    "column_field_ids": [
+      "row_number",
+      "work_order",
+      "day",
+      "date",
+      "location",
+      "substation_number",
+      "receive_date",
+      "length",
+      "work_description"
+    ]
+  },
+  "criteria": [],
+  "options": [],
+  "signatures": [
+    {
+      "label": "ممثل الاستشاري: الاسم والتوقيع",
+      "box": [
+        94,
+        758,
+        919,
+        845
+      ]
+    },
+    {
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم والتوقيع",
+      "box": [
+        94,
+        846,
+        919,
+        934
+      ]
+    }
+  ],
+  "stamp": {
+    "preserved_as_printed": true,
+    "marked_or_obscured": false,
+    "explicit_label_box": [
+      94,
+      846,
+      328,
+      934
+    ],
+    "printed_impression_region": [
+      421,
+      940,
+      592,
+      1042
+    ],
+    "description": "تسمية «الختم» المطبوعة ضمن صف PDC، وبصمة زرقاء مطبوعة في مستطيل مستقل عريض أسفل صفوف التوقيع وفوق FORM-SEC-04. البصمة أصل مطبوع محفوظ؛ لا تضاف بيانات ختم ولا تعديل."
+  },
+  "project_label": {
+    "text": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+    "region": [
+      691,
+      113,
+      919,
+      313
+    ]
+  },
+  "printed_form_code": {
+    "text": "FORM-SEC-04",
+    "region": [
+      94,
+      1063,
+      919,
+      1167
+    ]
+  },
+  "counts": {
+    "fields": 15,
+    "signatures": 2,
+    "criteria": 0
+  },
+  "validation": {
+    "catalog_field_count_matches": true,
+    "signature_count_matches": true,
+    "criteria_count_matches": true,
+    "all_boxes_within_raster": true,
+    "stamp_pixels_unaltered_in_preview": true
+  },
+  "notes": [
+    "احتُفظ بتهجئة CONTRCTOR وWORK DESCRIBTION كما تظهر في المصدر.",
+    "الختم المطبوع في المساحة المستقلة محفوظ كما هو؛ أُبقيت بصمته دون تراكب تمييز مرئي."
+  ]
+}

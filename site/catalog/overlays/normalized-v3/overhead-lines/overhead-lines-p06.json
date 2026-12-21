@@ -1,0 +1,2717 @@
+{
+  "schema_version": 3,
+  "id": "overhead-lines-p06",
+  "name": "نموذج فحص تفصيلي الخطوط الهوائية (المنفذة) (DETAILS OF OVERHEAD LINES (O/H))",
+  "page": 6,
+  "source_page_asset": "./templates/overhead-lines/page-6.pdf",
+  "coordinate_system": {
+    "width": 595.276,
+    "height": 841.89,
+    "origin": "top-left",
+    "units": "pdf_points",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "location",
+      "label_ar": "اسم الموقع",
+      "type": "text",
+      "box": [
+        40,
+        109,
+        197,
+        124
+      ],
+      "shared_key": "site",
+      "confidence": 0.94
+    },
+    {
+      "id": "work_order_no",
+      "label_ar": "رقم أمر العمل",
+      "type": "text",
+      "box": [
+        202,
+        109,
+        375,
+        124
+      ],
+      "shared_key": "workOrders",
+      "confidence": 0.94
+    },
+    {
+      "id": "contractor",
+      "label_ar": "اسم المقاول",
+      "type": "text",
+      "box": [
+        380,
+        89,
+        459,
+        112
+      ],
+      "shared_key": "contractor",
+      "confidence": 0.94
+    },
+    {
+      "id": "pole_number_1",
+      "label_ar": "رقم العمود 1",
+      "type": "text",
+      "box": [
+        296.6,
+        142,
+        306.4,
+        154.8
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "pole_number_2",
+      "label_ar": "رقم العمود 2",
+      "type": "text",
+      "box": [
+        307.6,
+        142,
+        318.4,
+        154.8
+      ],
+      "confidence": 0.96,
+      "writable": false
+    },
+    {
+      "id": "pole_number_3",
+      "label_ar": "رقم العمود 3",
+      "type": "text",
+      "box": [
+        319.6,
+        142,
+        329.4,
+        154.8
+      ],
+      "confidence": 0.96,
+      "writable": false
+    },
+    {
+      "id": "pole_number_4",
+      "label_ar": "رقم العمود 4",
+      "type": "text",
+      "box": [
+        330.6,
+        142,
+        340.4,
+        154.8
+      ],
+      "confidence": 0.96,
+      "writable": false
+    },
+    {
+      "id": "pole_number_5",
+      "label_ar": "رقم العمود 5",
+      "type": "text",
+      "box": [
+        341.6,
+        142,
+        351.4,
+        154.8
+      ],
+      "confidence": 0.96,
+      "writable": false
+    },
+    {
+      "id": "pole_number_6",
+      "label_ar": "رقم العمود 6",
+      "type": "text",
+      "box": [
+        352.6,
+        142,
+        362.4,
+        154.8
+      ],
+      "confidence": 0.96,
+      "writable": false
+    },
+    {
+      "id": "pole_number_7",
+      "label_ar": "رقم العمود 7",
+      "type": "text",
+      "box": [
+        363.6,
+        142,
+        373.4,
+        154.8
+      ],
+      "confidence": 0.96,
+      "writable": false
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": 1,
+      "response_id": "1",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 1,
+      "label": "نوع العمود حسب التصميم بمواصفات الشركة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            168.2,
+            306.4,
+            178.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              168.2,
+              306.4,
+              178.6
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            168.2,
+            306.4,
+            178.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              168.2,
+              306.4,
+              178.6
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            168.2,
+            306.4,
+            178.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              168.2,
+              306.4,
+              178.6
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 2,
+      "response_id": "2",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 2,
+      "label": "العمود مثبت بالعمق الصحيح؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            179.8,
+            306.4,
+            190.1
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              179.8,
+              306.4,
+              190.1
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            179.8,
+            306.4,
+            190.1
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              179.8,
+              306.4,
+              190.1
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            179.8,
+            306.4,
+            190.1
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              179.8,
+              306.4,
+              190.1
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 3,
+      "response_id": "3",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 3,
+      "label": "هل الخرسانة متجانسة وتم وضعها بالكميات والشكل الصحيح؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            191.3,
+            306.4,
+            210.0
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              191.3,
+              306.4,
+              210.0
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            191.3,
+            306.4,
+            210.0
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              191.3,
+              306.4,
+              210.0
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            191.3,
+            306.4,
+            210.0
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              191.3,
+              306.4,
+              210.0
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 4,
+      "response_id": "4",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 4,
+      "label": "هل تم تركيب ملحقات العمود حسب مواصفات الشركة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            211.2,
+            306.4,
+            221.5
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              211.2,
+              306.4,
+              221.5
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            211.2,
+            306.4,
+            221.5
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              211.2,
+              306.4,
+              221.5
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            211.2,
+            306.4,
+            221.5
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              211.2,
+              306.4,
+              221.5
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 5,
+      "response_id": "5",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 5,
+      "label": "هل العمود مستقيم وزاويته صحيحة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            222.7,
+            306.4,
+            232.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              222.7,
+              306.4,
+              232.6
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            222.7,
+            306.4,
+            232.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              222.7,
+              306.4,
+              232.6
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            222.7,
+            306.4,
+            232.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              222.7,
+              306.4,
+              232.6
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 6,
+      "response_id": "6",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 6,
+      "label": "تم إنهاء الردم والدك حسب مواصفات الشركة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            233.8,
+            306.4,
+            243.8
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              233.8,
+              306.4,
+              243.8
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            233.8,
+            306.4,
+            243.8
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              233.8,
+              306.4,
+              243.8
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            233.8,
+            306.4,
+            243.8
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              233.8,
+              306.4,
+              243.8
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 7,
+      "response_id": "7",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 7,
+      "label": "يحتاج العمود إلى قواعد خاصة وركبت بصورة صحيحة",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            245.0,
+            306.4,
+            264.0
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              245.0,
+              306.4,
+              264.0
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            245.0,
+            306.4,
+            264.0
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              245.0,
+              306.4,
+              264.0
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            245.0,
+            306.4,
+            264.0
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              245.0,
+              306.4,
+              264.0
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "not_applicable"
+    },
+    {
+      "printed_index": 8,
+      "response_id": "8",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 8,
+      "label": "تم ترقيم العمود مع وضع لوحة الخطر ومانع التسلق؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            265.2,
+            306.4,
+            283.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              265.2,
+              306.4,
+              283.9
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            265.2,
+            306.4,
+            283.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              265.2,
+              306.4,
+              283.9
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            265.2,
+            306.4,
+            283.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              265.2,
+              306.4,
+              283.9
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 9,
+      "response_id": "9",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 9,
+      "label": "عيوب العمود ضمن الحدود المقبولة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            285.1,
+            306.4,
+            295.4
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              285.1,
+              306.4,
+              295.4
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            285.1,
+            306.4,
+            295.4
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              285.1,
+              306.4,
+              295.4
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            285.1,
+            306.4,
+            295.4
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              285.1,
+              306.4,
+              295.4
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 10,
+      "response_id": "10",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 10,
+      "label": "العمود في مكان خطر؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            296.6,
+            306.4,
+            306.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              296.6,
+              306.4,
+              306.9
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            296.6,
+            306.4,
+            306.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              296.6,
+              306.4,
+              306.9
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            296.6,
+            306.4,
+            306.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              296.6,
+              306.4,
+              306.9
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "no"
+    },
+    {
+      "printed_index": 11,
+      "response_id": "11",
+      "show_printed_index": true,
+      "display_group": "الأعمدة",
+      "source_row": 11,
+      "label": "العمود يحتاج إلى حواجز حماية وركبت حسب مواصفات الشركة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            308.1,
+            306.4,
+            328.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              308.1,
+              306.4,
+              328.3
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            308.1,
+            306.4,
+            328.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              308.1,
+              306.4,
+              328.3
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            308.1,
+            306.4,
+            328.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              308.1,
+              306.4,
+              328.3
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "no"
+    },
+    {
+      "printed_index": 12,
+      "response_id": "12",
+      "show_printed_index": true,
+      "display_group": "الموصلات",
+      "source_row": 12,
+      "label": "الموصلات مدرعة ومربوطة بجميع العوازل بشكل صحيح؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            340.8,
+            306.4,
+            360.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              340.8,
+              306.4,
+              360.9
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            340.8,
+            306.4,
+            360.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              340.8,
+              306.4,
+              360.9
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            340.8,
+            306.4,
+            360.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              340.8,
+              306.4,
+              360.9
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 13,
+      "response_id": "13",
+      "show_printed_index": true,
+      "display_group": "الموصلات",
+      "source_row": 13,
+      "label": "نهايات الموصلات موصلة بشكل صحيح؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            362.1,
+            306.4,
+            372.5
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              362.1,
+              306.4,
+              372.5
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            362.1,
+            306.4,
+            372.5
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              362.1,
+              306.4,
+              372.5
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            362.1,
+            306.4,
+            372.5
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              362.1,
+              306.4,
+              372.5
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 14,
+      "response_id": "14",
+      "show_printed_index": true,
+      "display_group": "الموصلات",
+      "source_row": 14,
+      "label": "الموصلات مشدودة بالتساوي كما ينبغي وتم تحقيق الخلوص المطلوب؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            373.7,
+            306.4,
+            393.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              373.7,
+              306.4,
+              393.6
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            373.7,
+            306.4,
+            393.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              373.7,
+              306.4,
+              393.6
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            373.7,
+            306.4,
+            393.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              373.7,
+              306.4,
+              393.6
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 15,
+      "response_id": "15",
+      "show_printed_index": true,
+      "display_group": "الموصلات",
+      "source_row": 15,
+      "label": "وصلة منتصف المسافة أو النهاية الطرفية ضغطت جيداً؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            394.8,
+            306.4,
+            413.7
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              394.8,
+              306.4,
+              413.7
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            394.8,
+            306.4,
+            413.7
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              394.8,
+              306.4,
+              413.7
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            394.8,
+            306.4,
+            413.7
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              394.8,
+              306.4,
+              413.7
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "not_applicable"
+    },
+    {
+      "printed_index": 16,
+      "response_id": "16",
+      "show_printed_index": true,
+      "display_group": "الموصلات",
+      "source_row": 16,
+      "label": "حجم الموصل/الوصلة حسب التصميم؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            414.9,
+            306.4,
+            425.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              414.9,
+              306.4,
+              425.3
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            414.9,
+            306.4,
+            425.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              414.9,
+              306.4,
+              425.3
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            414.9,
+            306.4,
+            425.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              414.9,
+              306.4,
+              425.3
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 17,
+      "response_id": "17",
+      "show_printed_index": true,
+      "display_group": "الشداد",
+      "source_row": 17,
+      "label": "عازل الشداد بالموضع الصحيح؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            438.0,
+            306.4,
+            448.1
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              438.0,
+              306.4,
+              448.1
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            438.0,
+            306.4,
+            448.1
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              438.0,
+              306.4,
+              448.1
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            438.0,
+            306.4,
+            448.1
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              438.0,
+              306.4,
+              448.1
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 18,
+      "response_id": "18",
+      "show_printed_index": true,
+      "display_group": "الشداد",
+      "source_row": 18,
+      "label": "الشدادات مركبة كما ينبغي؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            449.3,
+            306.4,
+            459.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              449.3,
+              306.4,
+              459.6
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            449.3,
+            306.4,
+            459.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              449.3,
+              306.4,
+              459.6
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            449.3,
+            306.4,
+            459.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              449.3,
+              306.4,
+              459.6
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 19,
+      "response_id": "19",
+      "show_printed_index": true,
+      "display_group": "الشداد",
+      "source_row": 19,
+      "label": "هل تم وضع الخرسانة فوق قاعدة الشداد حسب المواصفات؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            460.8,
+            306.4,
+            479.7
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              460.8,
+              306.4,
+              479.7
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            460.8,
+            306.4,
+            479.7
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              460.8,
+              306.4,
+              479.7
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            460.8,
+            306.4,
+            479.7
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              460.8,
+              306.4,
+              479.7
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 20,
+      "response_id": "20",
+      "show_printed_index": true,
+      "display_group": "الشداد",
+      "source_row": 20,
+      "label": "الحواجز الحامية للشداد وحامي الشداد المشكل مركبة حسب مواصفات الشركة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            480.9,
+            306.4,
+            500.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              480.9,
+              306.4,
+              500.9
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            480.9,
+            306.4,
+            500.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              480.9,
+              306.4,
+              500.9
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            480.9,
+            306.4,
+            500.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              480.9,
+              306.4,
+              500.9
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 21,
+      "response_id": "21",
+      "show_printed_index": true,
+      "display_group": "الشداد",
+      "source_row": 21,
+      "label": "الشداد موصل مع التوصيلات الحديدية في العمود؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            502.1,
+            306.4,
+            511.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              502.1,
+              306.4,
+              511.9
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            502.1,
+            306.4,
+            511.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              502.1,
+              306.4,
+              511.9
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            502.1,
+            306.4,
+            511.9
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              502.1,
+              306.4,
+              511.9
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 22,
+      "response_id": "22",
+      "show_printed_index": true,
+      "display_group": "معدات",
+      "source_row": 22,
+      "label": "هل المحولات سليمة ومركبة بصورة صحيحة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            524.6,
+            306.4,
+            543.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              524.6,
+              306.4,
+              543.3
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            524.6,
+            306.4,
+            543.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              524.6,
+              306.4,
+              543.3
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            524.6,
+            306.4,
+            543.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              524.6,
+              306.4,
+              543.3
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 23,
+      "response_id": "23",
+      "show_printed_index": true,
+      "display_group": "معدات",
+      "source_row": 23,
+      "label": "العوازل/مفاتيح القواطع الكهربائية مركبة بأماكنها الصحيحة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            544.5,
+            306.4,
+            563.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              544.5,
+              306.4,
+              563.3
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            544.5,
+            306.4,
+            563.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              544.5,
+              306.4,
+              563.3
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            544.5,
+            306.4,
+            563.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              544.5,
+              306.4,
+              563.3
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 24,
+      "response_id": "24",
+      "show_printed_index": true,
+      "display_group": "معدات",
+      "source_row": 24,
+      "label": "العمليات الميكانيكية سهلة ومناسبة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            564.5,
+            306.4,
+            574.8
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              564.5,
+              306.4,
+              574.8
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            564.5,
+            306.4,
+            574.8
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              564.5,
+              306.4,
+              574.8
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            564.5,
+            306.4,
+            574.8
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              564.5,
+              306.4,
+              574.8
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 25,
+      "response_id": "25",
+      "show_printed_index": true,
+      "display_group": "معدات",
+      "source_row": 25,
+      "label": "وضعت مفاتيح القطع عند الارتفاع الصحيح؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            576.0,
+            306.4,
+            586.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              576.0,
+              306.4,
+              586.3
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            576.0,
+            306.4,
+            586.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              576.0,
+              306.4,
+              586.3
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            576.0,
+            306.4,
+            586.3
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              576.0,
+              306.4,
+              586.3
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 26,
+      "response_id": "26",
+      "show_printed_index": true,
+      "display_group": "معدات",
+      "source_row": 26,
+      "label": "خطافات حاملة الأحمال مجهزة في جميع مفاتيح القطع؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            587.5,
+            306.4,
+            597.8
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              587.5,
+              306.4,
+              597.8
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            587.5,
+            306.4,
+            597.8
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              587.5,
+              306.4,
+              597.8
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            587.5,
+            306.4,
+            597.8
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              587.5,
+              306.4,
+              597.8
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 27,
+      "response_id": "27",
+      "show_printed_index": true,
+      "display_group": "معدات",
+      "source_row": 27,
+      "label": "المكثف/المنظم للجهد/المجدد القاطع الذاتي/مانعات الصواعق/الفيوزات مركبة ومثبتة جيداً؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            599.0,
+            306.4,
+            627.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              599.0,
+              306.4,
+              627.6
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            599.0,
+            306.4,
+            627.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              599.0,
+              306.4,
+              627.6
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            599.0,
+            306.4,
+            627.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              599.0,
+              306.4,
+              627.6
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 28,
+      "response_id": "28",
+      "show_printed_index": true,
+      "display_group": "التأريض",
+      "source_row": 28,
+      "label": "هل تم تأريض الأعمدة حسب مواصفات الشركة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            640.3,
+            306.4,
+            650.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              640.3,
+              306.4,
+              650.6
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            640.3,
+            306.4,
+            650.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              640.3,
+              306.4,
+              650.6
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            640.3,
+            306.4,
+            650.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              640.3,
+              306.4,
+              650.6
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 29,
+      "response_id": "29",
+      "show_printed_index": true,
+      "display_group": "التأريض",
+      "source_row": 29,
+      "label": "هل تم تأريض المعدات حسب مواصفات الشركة؟",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            296.6,
+            651.8,
+            306.4,
+            662.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              651.8,
+              306.4,
+              662.6
+            ]
+          ],
+          "confidence": 0.96
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            296.6,
+            651.8,
+            306.4,
+            662.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              651.8,
+              306.4,
+              662.6
+            ]
+          ],
+          "export_text": "✗",
+          "font_size": 5.8,
+          "confidence": 0.96
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            296.6,
+            651.8,
+            306.4,
+            662.6
+          ],
+          "export_boxes": [
+            [
+              296.6,
+              651.8,
+              306.4,
+              662.6
+            ]
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.8,
+          "confidence": 0.96
+        }
+      ],
+      "default_value": "yes"
+    }
+  ],
+  "tables": [
+    {
+      "id": "pole_inspection_matrix",
+      "label": "علامات الفحص لكل رقم عمود — رمز مختصر مثل ✓ / ✗ / N/A",
+      "columns": [
+        {
+          "id": "pole_1",
+          "label": "رقم العمود 1",
+          "box": [
+            296.6,
+            167.0,
+            306.4,
+            664.0
+          ],
+          "writable": true,
+          "confidence": 0.96,
+          "font_size": 6.2
+        },
+        {
+          "id": "pole_2",
+          "label": "رقم العمود 2",
+          "box": [
+            307.6,
+            167.0,
+            318.4,
+            664.0
+          ],
+          "writable": true,
+          "confidence": 0.96,
+          "font_size": 6.2
+        },
+        {
+          "id": "pole_3",
+          "label": "رقم العمود 3",
+          "box": [
+            319.6,
+            167.0,
+            329.4,
+            664.0
+          ],
+          "writable": true,
+          "confidence": 0.96,
+          "font_size": 6.2
+        },
+        {
+          "id": "pole_4",
+          "label": "رقم العمود 4",
+          "box": [
+            330.6,
+            167.0,
+            340.4,
+            664.0
+          ],
+          "writable": true,
+          "confidence": 0.96,
+          "font_size": 6.2
+        },
+        {
+          "id": "pole_5",
+          "label": "رقم العمود 5",
+          "box": [
+            341.6,
+            167.0,
+            351.4,
+            664.0
+          ],
+          "writable": true,
+          "confidence": 0.96,
+          "font_size": 6.2
+        },
+        {
+          "id": "pole_6",
+          "label": "رقم العمود 6",
+          "box": [
+            352.6,
+            167.0,
+            362.4,
+            664.0
+          ],
+          "writable": true,
+          "confidence": 0.96,
+          "font_size": 6.2
+        },
+        {
+          "id": "pole_7",
+          "label": "رقم العمود 7",
+          "box": [
+            363.6,
+            167.0,
+            373.4,
+            664.0
+          ],
+          "writable": true,
+          "confidence": 0.96,
+          "font_size": 6.2
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "label": "1.0 POLES — Pole-Class pet design and SEC specification?",
+          "box": [
+            0,
+            168.2,
+            595.276,
+            178.6
+          ]
+        },
+        {
+          "index": 2,
+          "label": "1.0 POLES — Pole set to proper depth?",
+          "box": [
+            0,
+            179.8,
+            595.276,
+            190.1
+          ]
+        },
+        {
+          "index": 3,
+          "label": "1.0 POLES — Is the concrete homogeneous and laid in the correct quantities and shape?",
+          "box": [
+            0,
+            191.3,
+            595.276,
+            210.0
+          ]
+        },
+        {
+          "index": 4,
+          "label": "1.0 POLES — Pole framing according to SEC specification?",
+          "box": [
+            0,
+            211.2,
+            595.276,
+            221.5
+          ]
+        },
+        {
+          "index": 5,
+          "label": "1.0 POLES — Pole straight and properly oriented?",
+          "box": [
+            0,
+            222.7,
+            595.276,
+            232.6
+          ]
+        },
+        {
+          "index": 6,
+          "label": "1.0 POLES — Tamping and backfill as per SEC specification?",
+          "box": [
+            0,
+            233.8,
+            595.276,
+            243.8
+          ]
+        },
+        {
+          "index": 7,
+          "label": "1.0 POLES — Special foundation need and properly positioned?",
+          "box": [
+            0,
+            245.0,
+            595.276,
+            264.0
+          ]
+        },
+        {
+          "index": 8,
+          "label": "1.0 POLES — Pole number, danger plate and barbed wire installed?",
+          "box": [
+            0,
+            265.2,
+            595.276,
+            283.9
+          ]
+        },
+        {
+          "index": 9,
+          "label": "1.0 POLES — Pole defects within acceptable limit?",
+          "box": [
+            0,
+            285.1,
+            595.276,
+            295.4
+          ]
+        },
+        {
+          "index": 10,
+          "label": "1.0 POLES — Pole in hazardous location?",
+          "box": [
+            0,
+            296.6,
+            595.276,
+            306.9
+          ]
+        },
+        {
+          "index": 11,
+          "label": "1.0 POLES — Pole barriers installed as per design?",
+          "box": [
+            0,
+            308.1,
+            595.276,
+            328.3
+          ]
+        },
+        {
+          "index": 12,
+          "label": "2.0 CONDUCTORS — Conductors properly armoured and laid in all insulators?",
+          "box": [
+            0,
+            340.8,
+            595.276,
+            360.9
+          ]
+        },
+        {
+          "index": 13,
+          "label": "2.0 CONDUCTORS — Conductor properly terminated?",
+          "box": [
+            0,
+            362.1,
+            595.276,
+            372.5
+          ]
+        },
+        {
+          "index": 14,
+          "label": "2.0 CONDUCTORS — Conductor evenly and properly sagged; clearance achieved?",
+          "box": [
+            0,
+            373.7,
+            595.276,
+            393.6
+          ]
+        },
+        {
+          "index": 15,
+          "label": "2.0 CONDUCTORS — Mid-span joints and terminal lugs properly crimped?",
+          "box": [
+            0,
+            394.8,
+            595.276,
+            413.7
+          ]
+        },
+        {
+          "index": 16,
+          "label": "2.0 CONDUCTORS — Conductor/jumper as per design?",
+          "box": [
+            0,
+            414.9,
+            595.276,
+            425.3
+          ]
+        },
+        {
+          "index": 17,
+          "label": "3.0 GUY — Guy insulators properly positioned?",
+          "box": [
+            0,
+            438.0,
+            595.276,
+            448.1
+          ]
+        },
+        {
+          "index": 18,
+          "label": "3.0 GUY — Guys properly installed?",
+          "box": [
+            0,
+            449.3,
+            595.276,
+            459.6
+          ]
+        },
+        {
+          "index": 19,
+          "label": "3.0 GUY — Concrete placed over the GUY plate according to specifications?",
+          "box": [
+            0,
+            460.8,
+            595.276,
+            479.7
+          ]
+        },
+        {
+          "index": 20,
+          "label": "3.0 GUY — Guy protection barriers and preformed guy guard installed per SEC specification?",
+          "box": [
+            0,
+            480.9,
+            595.276,
+            500.9
+          ]
+        },
+        {
+          "index": 21,
+          "label": "3.0 GUY — Guy bonded with pole metalwork?",
+          "box": [
+            0,
+            502.1,
+            595.276,
+            511.9
+          ]
+        },
+        {
+          "index": 22,
+          "label": "4.0 EQUIPMENTS — Transformers perfect and properly installed?",
+          "box": [
+            0,
+            524.6,
+            595.276,
+            543.3
+          ]
+        },
+        {
+          "index": 23,
+          "label": "4.0 EQUIPMENTS — Isolators/ABS properly installed and positioned?",
+          "box": [
+            0,
+            544.5,
+            595.276,
+            563.3
+          ]
+        },
+        {
+          "index": 24,
+          "label": "4.0 EQUIPMENTS — Mechanical operation smooth and proper?",
+          "box": [
+            0,
+            564.5,
+            595.276,
+            574.8
+          ]
+        },
+        {
+          "index": 25,
+          "label": "4.0 EQUIPMENTS — Cutout mounted at proper height?",
+          "box": [
+            0,
+            576.0,
+            595.276,
+            586.3
+          ]
+        },
+        {
+          "index": 26,
+          "label": "4.0 EQUIPMENTS — Load-buster hooks provided in all cutouts?",
+          "box": [
+            0,
+            587.5,
+            595.276,
+            597.8
+          ]
+        },
+        {
+          "index": 27,
+          "label": "4.0 EQUIPMENTS — Capacitor/regulator/recloser/fuses/lightning arrestor properly installed and positioned?",
+          "box": [
+            0,
+            599.0,
+            595.276,
+            627.6
+          ]
+        },
+        {
+          "index": 28,
+          "label": "5.0 EARTHING — Pole earthing as per SEC specification?",
+          "box": [
+            0,
+            640.3,
+            595.276,
+            650.6
+          ]
+        },
+        {
+          "index": 29,
+          "label": "5.0 EARTHING — Equipment earthing as per SEC specification?",
+          "box": [
+            0,
+            651.8,
+            595.276,
+            662.6
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "consultant_representative",
+      "label": "اسم مهندس الاستشاري والتوقيع",
+      "name_box": [
+        203,
+        667,
+        458,
+        685
+      ],
+      "name_writable": true,
+      "signature_box": [
+        203,
+        686,
+        480,
+        725
+      ],
+      "signature_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_writable": true,
+      "signature_writable": true,
+      "name_box": [
+        209,
+        736,
+        368,
+        755
+      ],
+      "signature_box": [
+        65,
+        736,
+        150,
+        755
+      ]
+    }
+  ],
+  "project_label": {
+    "text": "دائرة التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      68,
+      667,
+      178,
+      725
+    ]
+  },
+  "verification_status": "complete_visual_calibration",
+  "unresolved": [
+    {
+      "label": "توقيع ممثل PDC (اختياري)",
+      "reason": "اسم وتوقيع PDC اختياريان؛ إذا أُدخلا في البيانات العامة يُطبعان داخل المساحات الآمنة المحددة، والفراغ لا يمنع التصدير."
+    }
+  ],
+  "calibration_note": "تمت معايرة خانات أرقام الأعمدة السبعة و29 صفًا في مصفوفة الفحص لكل عمود؛ بقي توقيع PDC اختياريًا وغير مفعّل. النص المطبوع والختم محفوظان.",
+  "criteria_layout": "grouped-grid",
+  "criteria_help": "تُطبق الإجابة المختارة على خانات الأعمدة السبعة في ملف النموذج الأصلي.",
+  "criteria_replaced_tables": [
+    "pole_inspection_matrix"
+  ],
+  "pdc_source_guides": {
+    "name": {
+      "box": [
+        209,
+        736,
+        368,
+        755
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    },
+    "signature": {
+      "box": [
+        65,
+        736,
+        150,
+        755
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    }
+  }
+}

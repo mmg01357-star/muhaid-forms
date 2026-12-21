@@ -1,0 +1,3115 @@
+{
+  "catalog_version": 2,
+  "source_note": "Approved source PDFs are preserved as lossless one-page assets. Source machine paths are not shipped. Each form links to its local overlay map; uncalibrated pages remain original-only.",
+  "collections": [
+    {
+      "id": "ops-maintenance",
+      "name": "1 - نماذج عمليات وصيانة",
+      "page_count": 7,
+      "page_range": "1-10",
+      "forms": [
+        {
+          "id": "ops-maintenance-p02",
+          "page": 2,
+          "name": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "printed_title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "classification": "نموذج",
+          "purpose": "بطاقة زيارة/تسليم موقع وتسجيل الملاحظات والتوقيعات.",
+          "source_page_asset": "./templates/ops-maintenance/page-2.pdf",
+          "fields": [
+            "دائرة (Div.)",
+            "الإدارة/Dep",
+            "رقم المغذي (FEEDER NO)",
+            "الموقع (LOCATION)",
+            "رقم أمر العمل (WORK ORDER NO.)",
+            "الاستشاري (CONSULTANT)",
+            "المقاول (CONTRACTOR)",
+            "تاريخ زيارة الموقع (SITE VISIT DATE)",
+            "التاريخ (Date)",
+            "الوقت (Time)",
+            "الملاحظات (Remarks)",
+            "المقاول/الاستشاري",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل المقاول",
+            "اسم ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "تاريخ زيارة الموقع",
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل المقاول",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "ملاحظة مطبوعة عن مسؤولية المقاول عن الكشف على الموقع حسب شروط العقد وضرورة التوقيع عند عدم وجود ملاحظات تعيق التنفيذ."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم المغذي",
+            "الموقع",
+            "رقم أمر العمل",
+            "المقاول والاستشاري",
+            "تاريخ الزيارة",
+            "الملاحظات"
+          ],
+          "shared_data_candidates": [
+            "الدائرة/الإدارة المطبوعة عمليات وصيانة الشرق والرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p02.json",
+          "active": true
+        },
+        {
+          "id": "ops-maintenance-p01",
+          "page": 1,
+          "name": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "printed_title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "classification": "نموذج",
+          "purpose": "قائمة فحص ميداني لمتطلبات السلامة والعمل بالموقع.",
+          "source_page_asset": "./templates/ops-maintenance/page-1.pdf",
+          "fields": [
+            "رقم تصريح العمل",
+            "رقم المشروع",
+            "الوقت",
+            "التاريخ",
+            "الإدارة/مكتب",
+            "اسم المفتش/الاستشاري",
+            "وصف العمل",
+            "المقاول",
+            "التقييم",
+            "البند",
+            "ملاحظات",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل شركة PDC",
+            "التوقيع"
+          ],
+          "criteria": [
+            "بطاقة التعميد والتأهيل متواجدة مع الموظف في موقع العمل لجميع الفئات (مصدر – مستلم – عامل مشارك) وسارية المفعول",
+            "هل يوجد نموذج فريق العمل للمقاول",
+            "إجراءات العمل الآمن تتوفر بموقع العمل باللغة التي يفهمها العاملون",
+            "تقييم المخاطر تتوفر بموقع العمل باللغة التي يفهمها العاملون",
+            "يوجد اجتماع ما قبل البدء في العمل (tool box talk) وموقع من جميع العاملين بالموقع",
+            "هل يوجد أجهزة فحص للتأكد من العزل",
+            "تصريح العمل موجود بموقع العمل ومكتمل بالشكل الصحيح",
+            "الالتزام بنظام إقفال السلامة المعتمدة بالشركة",
+            "الالتزام بالبطاقات التحذيرية",
+            "الالتزام بمسافة الخلوص الآمنة للخطوط الهوائية",
+            "المستلم موجود بموقع العمل",
+            "ارتداء ملابس الحماية من السقوط (حزام السلامة)",
+            "ارتداء ملابس/مهمات الوقاية الشخصية (صالحة ومطابقة للمواصفات) على حسب طبيعة العمل المنفذ",
+            "استخدام عدد يدوية معزولة",
+            "الالتزام بتسجيل الحمل الأقصى الآمن على معدات السلامة",
+            "المركبات مطابقة لمواصفات الشركة",
+            "سلامة المركبات المستخدمة (إطارات – تهريب زيوت – نظافة – ترتيب ...)",
+            "توفير طفايات حريق صالحة ومفحوصة",
+            "وجود (مسعف – مكافح حريق) مؤهل",
+            "توفير حقيبة إسعافات أولية كاملة",
+            "استخدام حواجز حماية سليمة",
+            "هل موقع اللوحات الإرشادية مناسب (هل تقع على بعد مناسب من منطقة العمل)",
+            "عدم التدخين بموقع العمل",
+            "وجود شعار الشركة على المعدات والمركبات",
+            "عدم إزالة المخلفات بعد الانتهاء من العمل",
+            "هل تم إضافة معدات تأريض كافية على المعدة بعد العزل للحماية من الكهرباء الراجعة"
+          ],
+          "options": [
+            "التقييم: نعم، لا، لا ينطبق (النص المستخرج لخانة لا ينطبق غير يقيني)"
+          ],
+          "date_time_fields": [
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة PDC"
+          ],
+          "stamps": [],
+          "project_label": "الرياض / عمليات وصيانة الشرق",
+          "notes": [
+            "لا يظهر رمز نموذج مؤكد."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم تصريح العمل",
+            "رقم المشروع",
+            "المفتش",
+            "التاريخ والوقت",
+            "وصف العمل",
+            "المقاول",
+            "التقييم والملاحظات"
+          ],
+          "shared_data_candidates": [
+            "المشروع/الدائرة عمليات وصيانة الشرق مطبوع صراحة"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p01.json",
+          "active": true
+        },
+        {
+          "id": "ops-maintenance-p04",
+          "page": 4,
+          "name": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "printed_title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "classification": "نموذج",
+          "purpose": "تقرير يومي لحضور المفتشين وأعمال الاستشاري ومتابعة أوامر العمل.",
+          "source_page_asset": "./templates/ops-maintenance/page-4.pdf",
+          "fields": [
+            "الدائرة (Div.)",
+            "الإدارة (Dep.)",
+            "اليوم (DAY)",
+            "التاريخ (DATE)",
+            "القسم (SECTION)",
+            "فترة التواجد (ATTEND. PERIOD)",
+            "المفتش (INSPECTOR)",
+            "نوع العمل (WORK TYPE)",
+            "المقاول (CONTRACTOR)",
+            "رقم المحطة (SUB. NO.)",
+            "الموقع (LOCATION)",
+            "رقم أمر العمل (WORK ORDER NO.)",
+            "اسم الاستشاري",
+            "المهندس المختص",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع",
+            "الختم"
+          ],
+          "criteria": [
+            "تمديد كابلات ض.ع / ض.م. (Cable laying L V / H V)",
+            "توصيلات ض.ع / ض.م. (Jointing termination L V / H V)",
+            "أعمال داخل المحطة (Inside S/S work)",
+            "صب خرسانة (Concreting)",
+            "تركيب معدات (Equipment installation)",
+            "زيارة موقع أمر العمل (New scheme site visiting)",
+            "حفريات وأعمال أخرى (Excavation and other work)"
+          ],
+          "options": [
+            "القسم: المشاريع / توصيلات المشتركين (PROJECTS / CUSTOMERS CON.)"
+          ],
+          "date_time_fields": [
+            "اليوم",
+            "التاريخ",
+            "فترة التواجد"
+          ],
+          "signatures": [
+            "الاستشاري/اسم الاستشاري",
+            "المهندس المختص",
+            "ممثل PDC"
+          ],
+          "stamps": [
+            "ختم شركة الاستشاريين (النص المستخرج غير واضح)"
+          ],
+          "project_label": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رمز مطبوع: FORM-SEC-03. جدول يحوي تسعة أسطر."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "بيانات كل أمر عمل وموقع ومحطة ومقاول ومفتش وفترة حضور"
+          ],
+          "shared_data_candidates": [
+            "الدائرة والإدارة المطبوعتان"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p04.json",
+          "active": true
+        },
+        {
+          "id": "ops-maintenance-p07",
+          "page": 7,
+          "name": "وصلات لحام * وصلات نهاية / (Splicing / Termination)",
+          "printed_title": "وصلات لحام * وصلات نهاية / (Splicing / Termination)",
+          "classification": "نموذج",
+          "purpose": "قائمة فحص تنفيذ وصلات اللحام والنهايات.",
+          "source_page_asset": "./templates/ops-maintenance/page-7.pdf",
+          "fields": [
+            "الدائرة (Div)",
+            "الإدارة (Dep)",
+            "المقاول (Contractor)",
+            "رقم أمر العمل (Work order No.)",
+            "Link",
+            "Equipment No.",
+            "رقم تسلسلي (S.No.)",
+            "الوصف (DESCRIPTION)",
+            "نعم (YES)",
+            "لا (NO)",
+            "ملاحظات (Remarks)",
+            "اسم مهندس الاستشاري",
+            "التوقيع",
+            "ممثل PDC"
+          ],
+          "criteria": [
+            "A. SPLICING: 1 Is Jointer Certificate valid?; 2 Joint bay acceptable?; 3 Tent provided acceptable?; 4 Cable set right?; 5 All measurements as per specifications?; 6 Removal of oversheath armor alright?; 7 Semicon removed properly?; 8 Semicon paint have applied?; 9 Sleeves crimped alright?; 10 All tubes shrunk as per specifications?; 11 All ground connections made properly?; 12 Outer cover shrunk properly?; 13 Is splicing I.D. fixed?; 14 Trench backfilled properly?",
+            "B. Termination: 1 Cable set up properly?; 2 Oversheath armour removed properly?; 3 Semico removed properly?; 4 Semicon paint have applied?; 5 All tubes shrunk as per specifications?; 6 Bushing cleaned properly?; 7 All connections tight and proper?; 8 Boots shrunk properly?; 9 Is termination I.D. fixed?; 10 Ground connection made properly?; 11 Has phase rotation been checked?; 12 Cover closed under supervision?"
+          ],
+          "options": [
+            "لكل بند: YES/NO (نعم/لا)"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "مهندس الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [],
+          "project_label": "عمليات وصيانة الشرق",
+          "notes": [
+            "رقم البند الإنجليزي في قسم Termination يتخطى بعض الأرقام، والترقيم العربي/الإنجليزي غير متطابق في مواضع؛ أوردت نصوص البنود لا أرقامها وحدها. رمز النموذج FORM-SEC-UG-10."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رابط الوصلة Link؛ رقم المعدة؛ إجابات البنود والملاحظات"
+          ],
+          "shared_data_candidates": [
+            "الدائرة والإدارة مطبوعتان"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p07.json",
+          "active": true
+        },
+        {
+          "id": "ops-maintenance-p06",
+          "page": 6,
+          "name": "أعمال الحفر وتمديد كابلات / Excavation & Cable Laying Work",
+          "printed_title": "أعمال الحفر وتمديد كابلات / Excavation & Cable Laying Work",
+          "classification": "نموذج",
+          "purpose": "قائمة فحص للحفريات وتمديد الكابلات.",
+          "source_page_asset": "./templates/ops-maintenance/page-6.pdf",
+          "fields": [
+            "الدائرة (Div.)",
+            "الإدارة (Dep.)",
+            "رقم المغذي (Feeder No.)",
+            "الموقع (Location)",
+            "رقم أمر العمل (Work Order No.)",
+            "المقاول (Contractor)",
+            "رقم (S.#)",
+            "الوصف (DESCRIPTION)",
+            "نعم/لا (YES/No)",
+            "البيان",
+            "ملاحظة (Remark)"
+          ],
+          "criteria": [
+            "1. Is trench as per municipality map of Right of Way?",
+            "2. Has excavation area been property barricaded and caution sign posted?",
+            "3. Is Contractor Signboard with municipality map available at site?",
+            "4. Are traffic and pedestrian movement provisions placed?",
+            "5. Is a trance dimensions as per specifications?",
+            "6. Is excavated material removed from site before cable laying?",
+            "7. Are enough manpower available?",
+            "8. Has damage been caused to any of the existing utilities? If yes has the relevant authority notified?",
+            "9. Is subsoil water being removed?",
+            "10. Are pipe laid as per specifications and ends capped properly?",
+            "11. Is sand placed on top and bottom of cable?",
+            "12. Are cable-end seals in good condition (cover the end of the cable)?",
+            "13. Have sufficient and appropriate cable roller been provided and property positioned?",
+            "14. Was any defect/damage noticed on cable, while lying?",
+            "15. Have the cables been laid in proper configuration & tight every 3-mts.",
+            "16. Is cable straightened after removed of rollers?",
+            "17. Are cables laid with proper spacing in between according SEC standards?",
+            "18. Has clearance been maintained from other utilities as per standard?",
+            "19. Have the newly cut cable-end been properly sealed (cover the end of cable)?",
+            "20. Is warning tape laid",
+            "21. Is trench backfilled",
+            "22. If the drilling is an exact drill, is the concrete is done?",
+            "23. Is trench asphalted",
+            "24. If the drilling is an exact drill, is the asphalt is scraped and returned?",
+            "25. Have you been back to work to what it was?"
+          ],
+          "options": [
+            "YES/No (نعم/لا)"
+          ],
+          "date_time_fields": [],
+          "signatures": [],
+          "stamps": [],
+          "project_label": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "النسخة الإنجليزية تحتفظ بالصياغة/الأخطاء المطبوعة كما استخرجت؛ بعض مقابلات العربية مشوشة. يوجد تنبيه مطبوع بأن الملاحظات الجوهرية التي تؤثر على جودة العمل وسلامة الأشخاص والمواد تستلزم إبلاغ الاستشاري لاتخاذ الإجراءات."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم المغذي والموقع وأمر العمل والمقاول والإجابات والملاحظات"
+          ],
+          "shared_data_candidates": [
+            "الدائرة والإدارة مطبوعتان"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p06.json",
+          "active": true
+        },
+        {
+          "id": "ops-maintenance-p08",
+          "page": 8,
+          "name": "تقرير تفتيش السلامة / Safety Inspection Report",
+          "printed_title": "تقرير تفتيش السلامة / (Safety Inspection Report)",
+          "classification": "نموذج",
+          "purpose": "تقرير تفتيش سلامة يوثق الفريق والنتائج والتوصيات والإجراءات والاستجابة.",
+          "source_page_asset": "./templates/ops-maintenance/page-8.pdf",
+          "fields": [
+            "الدائرة (Div.)",
+            "الإدارة (Dep.)",
+            "Report Number",
+            "Report Date",
+            "Area/Plant/Facility",
+            "نوع التفتيش (Type of Inspection)",
+            "Prepared By",
+            "Inspection Team (1–5)",
+            "Sent To",
+            "Response Date",
+            "توقيع معد التقرير",
+            "Email",
+            "توصيات (Recommendations)",
+            "الإجراء المتخذ (Action Taken)",
+            "Safety Application in Site",
+            "Remarks (if any)",
+            "ممثل الاستشاري",
+            "ممثل PDC",
+            "التوقيع"
+          ],
+          "criteria": [],
+          "options": [
+            "نوع التفتيش: Scheduled (مجدول)، Unscheduled (غير مجدول)"
+          ],
+          "date_time_fields": [
+            "Report Date",
+            "Response Date"
+          ],
+          "signatures": [
+            "معد التقرير",
+            "ممثل الاستشاري",
+            "ممثل PDC"
+          ],
+          "stamps": [],
+          "project_label": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رمز النموذج FORM-SEC-OH-22. حقول قائمة توصيات/إجراءات/تطبيق السلامة، مع مساحة ستة أسطر للبنود."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم التقرير، التواريخ، المنشأة، الفريق، الجهة المرسل إليها، الاستجابة والتوصيات والإجراء"
+          ],
+          "shared_data_candidates": [
+            "الدائرة والإدارة المطبوعتان"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p08.json",
+          "active": true
+        },
+        {
+          "id": "ops-maintenance-p10",
+          "page": 10,
+          "name": "دائرة عمليات وصيانة الشرق - قسم الطوارئ",
+          "printed_title": "دائرة عمليات وصيانة الشرق - قسم الطوارئ -",
+          "classification": "نموذج",
+          "purpose": "نموذج بيانات عطل وأعمال حفر/إصلاح مرتبطة به.",
+          "source_page_asset": "./templates/ops-maintenance/page-10.pdf",
+          "fields": [
+            "التاريخ",
+            "رقم العطل",
+            "رقم المحطة",
+            "الحي",
+            "المقاول",
+            "شرح طبيعة العطل",
+            "ملاحظات على العطل",
+            "نوع الحفر",
+            "الطول",
+            "العرض",
+            "العمق",
+            "الأسفلت: الطول، العرض",
+            "المواد المستخدمة",
+            "المؤقت/عدد المشتركين",
+            "عدد الطبات",
+            "مشرف المقاول",
+            "مشرف الاستشاري"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "التاريخ"
+          ],
+          "signatures": [],
+          "stamps": [],
+          "project_label": "دائرة عمليات وصيانة الشرق - قسم الطوارئ -",
+          "notes": [
+            "النص عربي مشوش جزئيًا في الاستخراج؛ لا يظهر عنوان/رمز نموذج مستقل أو خانة توقيع مؤكدة. الحقول مذكورة بحسب ما أمكن قراءته."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم العطل والمحطة والحي والمقاول ووصف العطل وأبعاد الحفر والمواد والأعداد"
+          ],
+          "shared_data_candidates": [
+            "اسم دائرة عمليات وصيانة الشرق مطبوع"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p10.json",
+          "active": true
+        },
+        {
+          "id": "ops-maintenance-p03",
+          "page": 3,
+          "name": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "printed_title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "classification": "نموذج",
+          "purpose": "جدول يومي لأعمال المقاول وأوامر العمل.",
+          "source_page_asset": "./templates/ops-maintenance/page-3.pdf",
+          "fields": [
+            "المقاول (CONTRACTOR)",
+            "مهندس المقاول (CONT.ENG)",
+            "الجوال (Mobile)",
+            "التوقيع (Sign)",
+            "اليوم (DATE)",
+            "رقم أمر العمل (W/O NO.)",
+            "نوع أمر العمل (W/O Type)",
+            "الموقع (Location)",
+            "رقم المحطة (S/S NO.)",
+            "اسم الاستشاري (Consultant Name)",
+            "الوقت (Time)",
+            "وصف العمل (Jop Descreption)",
+            "إجمالي طول الحفر (Exca. Length)",
+            "الاسم",
+            "التوقيع"
+          ],
+          "criteria": [
+            "تمديد كابلات ض.ع / ض.م. (Cable laying L V / H V)",
+            "توصيلات ض.ع / ض.م. (Jointing termination L V / H V)",
+            "أعمال داخل المحطة (Inside S/S work)",
+            "صب خرسانة (Concreting)",
+            "تركيب معدات (Equipment installation)",
+            "زيارة موقع أمر العمل (New scheme site visiting)",
+            "حفريات وأعمال أخرى (Excavation and other work)"
+          ],
+          "options": [],
+          "date_time_fields": [
+            "التاريخ/اليوم",
+            "الوقت"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رمز مطبوع: FORM-SEC-02. جدول إدخال مرقم من 1 إلى 8."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "سطر أمر العمل: رقمه ونوعه وموقعه ومحطته واستشاريه ووقته ووصفه وطول الحفر"
+          ],
+          "shared_data_candidates": [
+            "دائرة عمليات وصيانة الشرق وإدارة كهرباء الرياض مطبوعتان"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p03.json",
+          "active": false
+        },
+        {
+          "id": "ops-maintenance-p05",
+          "page": 5,
+          "name": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "printed_title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "classification": "نموذج",
+          "purpose": "تخطيط أسبوعي لأوامر العمل ومواعيد التسليم والتنفيذ.",
+          "source_page_asset": "./templates/ops-maintenance/page-5.pdf",
+          "fields": [
+            "اسم المقاول (Contractor)",
+            "مهندس المقاول (Cont. Eng.)",
+            "من تاريخ (From)",
+            "إلى تاريخ (TO)",
+            "رقم أمر العمل (W.O #)",
+            "اليوم (Day)",
+            "التاريخ (Date)",
+            "الموقع (Location)",
+            "رقم المحطة (SUB NO.)",
+            "تاريخ التسليم للمقاول (RECEIVE DATE)",
+            "الطول (LENGTH)",
+            "وصف العمل (WORK DESCRIBTION)",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل PDC",
+            "التوقيع",
+            "الختم"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "من تاريخ",
+            "إلى تاريخ",
+            "التاريخ",
+            "تاريخ التسليم للمقاول",
+            "اليوم"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم"
+          ],
+          "project_label": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رمز مطبوع: FORM-SEC-04. جدول مرقم 1–7. تهجئة العنوان الإنجليزي مطبوعة CONTRCTOR."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "سطر البرنامج الأسبوعي: أمر العمل واليوم والتاريخ والموقع والمحطة وتاريخ الاستلام والطول والوصف"
+          ],
+          "shared_data_candidates": [
+            "الدائرة والإدارة المطبوعتان"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p05.json",
+          "active": false
+        },
+        {
+          "id": "ops-maintenance-p09",
+          "page": 9,
+          "name": "نموذج متابعة مخالفات الموقع / Site Infraction Form",
+          "printed_title": "نموذج متابعة مخالفات الموقع / (Site Infraction Form)",
+          "classification": "نموذج",
+          "purpose": "متابعة مخالفات الموقع وفق قائمة فحص.",
+          "source_page_asset": "./templates/ops-maintenance/page-9.pdf",
+          "fields": [
+            "Div.name",
+            "Dep.name",
+            "Order name/رقم أمر العمل",
+            "Contractor name/اسم المقاول",
+            "S.N",
+            "Description/الوصف",
+            "Yes/No",
+            "ممثل الاستشاري",
+            "ممثل شركة PDC",
+            "التوقيع"
+          ],
+          "criteria": [
+            "1 EXCAVATION DONE AS PER SPECIFICATIONS",
+            "2 WORKSITE SECURED PROPERLY",
+            "3 CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE",
+            "4 BACKFILL MATERIAL AVAILABLE AT SITE",
+            "5 HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE",
+            "6 JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT)",
+            "7 LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES,GLOVES, ETC)",
+            "8 CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE",
+            "9 LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED",
+            "10 DANGER SIGNS POSTED AT REQUIRED PLACES",
+            "11 SUBSTATION DOOR AT WORKSITE LOCKED",
+            "12 WORK SCHEDULE FOLLOWED",
+            "13 JOINTER CERTIFICATES VALID"
+          ],
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة PDC"
+          ],
+          "stamps": [],
+          "project_label": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "الترقيم المطبوع ينتقل من 5 إلى 9 ثم يعيد 7–13؛ تم الاحتفاظ بترقيم الطباعة كما يظهر ولا تصحيحه. رمز النموذج SEC-FORM-26."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم أمر العمل، المقاول، إجابات المخالفات، التواقيع"
+          ],
+          "shared_data_candidates": [
+            "الدائرة والإدارة مطبوعتان"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/ops-maintenance/ops-maintenance-p09.json",
+          "active": false
+        }
+      ],
+      "collection_uncertainties": [
+        "الصفحة 1: خيار التقييم الثالث يبدو في الاستخراج النصي (لا ينطبق)، لكنه غير يقيني.",
+        "الصفحة 4: نص الختم/اسم الجهة قرب خانة الختم غير واضح.",
+        "الصفحة 6: بعض نصوص العربية غير موثوقة في الاستخراج؛ حفظت نص المعايير الإنجليزية كما ظهر.",
+        "الصفحة 7: ترقيم البنود الإنجليزية في قسم Termination متباين/متسلسل على نحو غير متطابق؛ لم يصحح.",
+        "الصفحة 10: تسميات بعض الحقول مشوشة؛ مثل المقروء دون استكمال تخميني."
+      ]
+    },
+    {
+      "id": "overhead-lines",
+      "name": "2- نماذج الخطوط الهوائية",
+      "page_count": 9,
+      "page_range": "1-9",
+      "forms": [
+        {
+          "id": "overhead-lines-p02",
+          "page": 2,
+          "name": "بطاقة تسليم الموقع للمقاول (SITE INSPECTION CARD)",
+          "printed_title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "classification": "نموذج مستقل؛ بطاقة تفتيش موقع",
+          "purpose": "توثيق زيارة/تسليم الموقع وتسجيل الملاحظات وأسماء ممثلي أطراف الموقع.",
+          "source_page_asset": "./templates/overhead-lines/page-2.pdf",
+          "fields": [
+            "الدائرة Div.",
+            "الإدارة Dep.",
+            "رقم المغذي FEEDER NO",
+            "الموقع LOCATION",
+            "رقم أمر العمل WORK ORDER NO.",
+            "الاستشاري CONSULTANT",
+            "المقاول CONTRACTOR",
+            "تاريخ زيارة الموقع SITE VISIT DATE",
+            "التاريخ Date",
+            "الوقت Time",
+            "الملاحظات Remarks",
+            "المقاول/الاستشاري",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل المقاول",
+            "اسم ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "تاريخ زيارة الموقع SITE VISIT DATE",
+            "التاريخ Date",
+            "الوقت Time"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل المقاول",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم الاستشاري؛ خانة مخصصة بأسفل يمين النموذج"
+          ],
+          "project_label": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+          "notes": [
+            "ملاحظة مطبوعة: حسب شروط العقد، الكشف على الموقع مسؤولية المقاول، ويجب توقيع النموذج من قبل الاستشاري / المقاول في حالة عدم وجود ملاحظات تعيق التنفيذ."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم المغذي، الموقع، رقم أمر العمل، الاستشاري، المقاول، تاريخ الزيارة، التاريخ والوقت، الملاحظات"
+          ],
+          "shared_data_candidates": [
+            "الدائرة المطبوعة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/overhead-lines/overhead-lines-p02.json"
+        },
+        {
+          "id": "overhead-lines-p01",
+          "page": 1,
+          "name": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "printed_title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "classification": "نموذج مستقل؛ تفتيش سلامة بموقع عمل",
+          "purpose": "تقييم متطلبات السلامة والامتثال في موقع العمل لجميع المشاريع.",
+          "source_page_asset": "./templates/overhead-lines/page-1.pdf",
+          "fields": [
+            "الإدارة / مكتب",
+            "اسم المفتش / الاستشاري",
+            "رقم تصريح العمل",
+            "رقم المشروع",
+            "التاريخ",
+            "الوقت",
+            "وصف العمل",
+            "المقاول",
+            "البند",
+            "التقييم",
+            "ملاحظات",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل شركة PDC",
+            "التوقيع (للاستشاري وPDC)"
+          ],
+          "criteria": [
+            "1 بطاقة التعميد والتأهيل متواجدة مع الموظف في موقع العمل لجميع الفئات (مصدر – مستلم – عامل مشارك) وسارية المفعول",
+            "2 هل يوجد نموذج فريق العمل للمقاول",
+            "3 إجراءات العمل الآمن تتوفر بموقع العمل باللغة التي يفهمها العاملون",
+            "4 تقييم المخاطر تتوفر بموقع العمل باللغة التي يفهمها العاملون",
+            "5 يوجد اجتماع ما قبل البدء في العمل (tool box talk) وموقع من جميع العاملين بالموقع",
+            "6 هل يوجد أجهزة فحص للتأكد من العزل",
+            "7 تصريح العمل موجود بموقع العمل ومكتمل بالشكل الصحيح",
+            "8 الالتزام بنظام إقفال السلامة المعتمدة بالشركة",
+            "9 الالتزام بالبطاقات التحذيرية",
+            "10 الالتزام بمسافة الخلوص الآمنة للخطوط الهوائية",
+            "11 المستلم موجود بموقع العمل",
+            "12 ارتداء ملابس الحماية من السقوط (حزام السلامة)",
+            "13 ارتداء ملابس – مهمات الوقاية الشخصية (صالحة ومطابقة للمواصفات) على حسب طبيعة العمل المنفذ",
+            "14 استخدام عدد يدوية معزولة",
+            "15 الالتزام بتسجيل الحمل الأقصى الآمن على معدات السلامة",
+            "16 المركبات مطابقة لمواصفات الشركة",
+            "17 سلامة المركبات المستخدمة (إطارات – تهريب زيوت – نظافة – ترتيب ...)",
+            "18 توفير طفايات حريق صالحة ومفحوصة",
+            "19 وجود (مسعف – مكافح حريق) مؤهل",
+            "20 توفير حقيبة إسعافات أولية كاملة",
+            "21 استخدام حواجز حماية سليمة",
+            "22 هل موقع اللوحات الإرشادية مناسب (هل تقع على بعد مناسب من منطقة العمل)",
+            "23 عدم التدخين بموقع العمل",
+            "24 وجود شعار الشركة على المعدات والمركبات",
+            "25 عدم إزالة المخلفات بعد الانتهاء من العمل",
+            "26 هل تم إضافة معدات تأريض كافية على المعدة بعد العزل للحماية من الكهرباء الراجعة"
+          ],
+          "options": [
+            "التقييم: نعم، لا، لا ينطبق"
+          ],
+          "date_time_fields": [
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة PDC"
+          ],
+          "stamps": [
+            "ختم مطبوع ظاهر في خانة الختم أسفل يسار الصفحة"
+          ],
+          "project_label": "الرياض / التخطيط والإنشاءات - الشرق",
+          "notes": [],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم تصريح العمل، رقم المشروع، التاريخ، الوقت، وصف العمل، المقاول، تقييم كل بند وملاحظاته"
+          ],
+          "shared_data_candidates": [
+            "اسم/جهة الإدارة المطبوعة: الرياض / التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/overhead-lines/overhead-lines-p01.json"
+        },
+        {
+          "id": "overhead-lines-p03",
+          "page": 3,
+          "name": "برنامج العمل اليومي للمقاول (REPORT FOR CONTRCTOR DAILY)",
+          "printed_title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "classification": "نموذج مستقل؛ برنامج العمل اليومي للمقاول",
+          "purpose": "جدول يومي لأعمال المقاول وأوامر العمل ومواقعها وتفاصيل الحفر.",
+          "source_page_asset": "./templates/overhead-lines/page-3.pdf",
+          "fields": [
+            "المقاول CONTRACTOR",
+            "م. المقاول CONT.ENG",
+            "الجوال Mobile",
+            "التوقيع Sign",
+            "اليوم DATE",
+            "التاريخ DATE",
+            "رقم أمر العمل W/O NO.",
+            "نوع أمر العمل W/O Type",
+            "الموقع Location",
+            "رقم المحطة S/S NO.",
+            "إجمالي طول الحفر Exca. Length",
+            "اسم الاستشاري Consultant Name",
+            "الوقت Time",
+            "وصف العمل Jop Descreption",
+            "الرقم No.",
+            "اسم الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع",
+            "الختم"
+          ],
+          "criteria": [],
+          "options": [
+            "أنواع العمل المطبوعة: Cable laying L V / H V؛ Jointing termination L V / H V؛ Inside S/S work؛ Concreting؛ Equipment installation؛ New scheme site visiting؛ Excavation and other work"
+          ],
+          "date_time_fields": [
+            "اليوم / التاريخ DATE",
+            "التاريخ DATE",
+            "الوقت Time"
+          ],
+          "signatures": [
+            "الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+          "notes": [
+            "عنوان الإنجليزية مطبوع بصيغة REPORT FOR CONTRCTOR DAILY؛ عنوان العمود Jop Descreption كما يظهر مطبوعًا."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم أمر العمل، نوعه، الموقع، رقم المحطة، طول الحفر، اسم الاستشاري، الوقت، وصف العمل"
+          ],
+          "shared_data_candidates": [
+            "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/overhead-lines/overhead-lines-p03.json"
+        },
+        {
+          "id": "overhead-lines-p04",
+          "page": 4,
+          "name": "برنامج العمل اليومي للاستشاري (DAILY REPORT FOR CONSULTANT)",
+          "printed_title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "classification": "نموذج مستقل؛ برنامج العمل اليومي للاستشاري",
+          "purpose": "تسجيل الأعمال اليومية للمفتش/الاستشاري ومدة الحضور حسب أوامر العمل والمواقع.",
+          "source_page_asset": "./templates/overhead-lines/page-4.pdf",
+          "fields": [
+            "الدائرة Div.",
+            "الإدارة Dep.",
+            "اليوم DAY",
+            "التاريخ DATE",
+            "القسم SECTION",
+            "رقم أمر العمل WORK ORDER NO.",
+            "الموقع LOCATION",
+            "رقم المحطة SUB. NO.",
+            "المقاول CONTRACTOR",
+            "نوع العمل WORK TYPE",
+            "المفتش INSPECTOR",
+            "فترة التواجد ATTEND. PERIOD",
+            "اسم الاستشاري",
+            "المهندس المختص",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع",
+            "الختم"
+          ],
+          "criteria": [],
+          "options": [
+            "القسم: PROJECTS أو CUSTOMERS CON.",
+            "أنواع العمل: Cable laying L V / H V؛ Jointing termination L V / H V؛ Inside S/S work؛ Concreting؛ Equipment installation؛ New scheme site visiting؛ Excavation and other work"
+          ],
+          "date_time_fields": [
+            "اليوم DAY",
+            "التاريخ DATE",
+            "فترة التواجد ATTEND. PERIOD"
+          ],
+          "signatures": [
+            "الاستشاري",
+            "المهندس المختص",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "خانة الختم بجانب التوقيعات أسفل الصفحة"
+          ],
+          "project_label": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+          "notes": [
+            "الترويسة تتضمن خياري القسم PROJECTS وCUSTOMERS CON.؛ الرسم الطباعي حولهما مشوش قليلًا."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم أمر العمل، الموقع، رقم المحطة، المقاول، نوع العمل، المفتش، فترة التواجد"
+          ],
+          "shared_data_candidates": [
+            "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/overhead-lines/overhead-lines-p04.json"
+        },
+        {
+          "id": "overhead-lines-p05",
+          "page": 5,
+          "name": "برنامج العمل الأسبوعي للمقاول (CONTRCTOR WEEKLY PROGRAM)",
+          "printed_title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "classification": "نموذج مستقل؛ برنامج أسبوعي للمقاول",
+          "purpose": "خطة أسبوعية للمقاول تربط أوامر العمل بالأيام والتواريخ والمواقع والأطوال وتاريخ التسليم.",
+          "source_page_asset": "./templates/overhead-lines/page-5.pdf",
+          "fields": [
+            "اسم المقاول Contractor",
+            "مهندس المقاول Cont. Eng.",
+            "من تاريخ From",
+            "إلى تاريخ TO",
+            "الدائرة Div.",
+            "رقم أمر العمل W.O #",
+            "اليوم Day",
+            "التاريخ Date",
+            "الموقع Location",
+            "رقم المحطة SUB NO.",
+            "تاريخ التسليم للمقاول RECEIVE DATE",
+            "الطول LENGTH",
+            "وصف العمل WORK DESCRIBTION",
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "الاسم",
+            "التوقيع",
+            "الختم"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "من تاريخ From",
+            "إلى تاريخ TO",
+            "التاريخ Date",
+            "تاريخ التسليم للمقاول RECEIVE DATE"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "خانة الختم ضمن توقيعات أسفل الصفحة"
+          ],
+          "project_label": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+          "notes": [
+            "الأخطاء الإملائية في العنوان الإنجليزي مطبوعة: CONTRCTOR وDESCRIBTION؛ نقلت كما هي."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم أمر العمل، اليوم، التاريخ، الموقع، رقم المحطة، تاريخ التسليم، الطول، وصف العمل"
+          ],
+          "shared_data_candidates": [
+            "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/overhead-lines/overhead-lines-p05.json"
+        },
+        {
+          "id": "overhead-lines-p06",
+          "page": 6,
+          "name": "نموذج فحص تفصيلي الخطوط الهوائية (المنفذة) (DETAILS OF OVERHEAD LINES (O/H))",
+          "printed_title": "نموذج فحص تفصيلي الخطوط الهوائية (المنفذة) / DETAILS OF OVERHEAD LINES (O/H)",
+          "classification": "نموذج مستقل؛ فحص تفصيلي للخطوط الهوائية المنفذة",
+          "purpose": "فحص تنفيذ مكونات الخطوط الهوائية وفق التصميم ومواصفات SEC.",
+          "source_page_asset": "./templates/overhead-lines/page-6.pdf",
+          "fields": [
+            "الدائرة Div.",
+            "الإدارة Dep.",
+            "اسم المقاول Contractor name",
+            "اسم الموقع Location name",
+            "رقم أمر العمل WO. No",
+            "أرقام الأعمدة pole numbers",
+            "الوصف Description",
+            "خانات تقييم/تسجيل على امتداد الأعمدة",
+            "اسم مهندس الاستشاري",
+            "التوقيع Sign",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع Sign"
+          ],
+          "criteria": [
+            "1.0 POLES: Pole-Class per design and SEC specification?; Pole set to proper depth?; Is the concrete homogeneous and has been laid in the correct quantities and shape.; Pole Framing according to SEC specification?; Pole straight and properly oriented?; Tamping and backfill as per SEC specification?; Special foundation need and properly positioned?; Pole number, danger plate and barbed wire installed?; Pole defects within acceptable limit?; Pole in hazardous location?; Pole barriers installed as per design?",
+            "2.0 CONDUCTORS: Conductors properly armoured and lied in all insulators?; Conductor lied properly terminated?; Conductor evenly and properly sagged and gated the clearance?; Mid Span joints & terminal lugs properly Crimped?; Conductor / jumper as per design?",
+            "3.0 GUY 1: Guy insulators properly positioned?; Guys properly installed?; Was the concrete placed over the GUY plate according to the specifications; Guy protection barriers and Preformed guy guard installed per SEC specification?; Guy bonded with pole metal works?",
+            "4.0 EQUIPMENTS: Are the transformers perfect and installed properly?; Isolators/ABS properly installed and positioned?; Mechanical operation smooth and proper?; Cutout mounted at proper height?; Load-buster hooks provided in all cutouts?; Capacitor / Regulator / Recloser/ Fuses; Lightning arrester properly installed and positioned?",
+            "5.0 EARTHING: Pole earthing as per SEC specification?; Equipment earthing as per SEC specification?"
+          ],
+          "options": [],
+          "date_time_fields": [],
+          "signatures": [
+            "مهندس الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم مطبوع في خانة يسار توقيع مهندس الاستشاري"
+          ],
+          "project_label": "دائرة التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+          "notes": [
+            "رقم النموذج المطبوع SEC-FORM-OH-13.",
+            "تهجئة/صياغة بنود الإنجليزية منقولة وفق المطبوع، بما فيها lied وgated وGUY 1؛ بعض المقابلات العربية مشوهة في استخراج النص. لا توجد خانات تاريخ أو وقت ظاهرة."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "اسم المقاول، الموقع، رقم أمر العمل، أرقام الأعمدة، نتائج الفحص لكل عمود"
+          ],
+          "shared_data_candidates": [
+            "الترويسة المطبوعة: دائرة التخطيط والإنشاءات - الشرق؛ إدارة الرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/overhead-lines/overhead-lines-p06.json"
+        },
+        {
+          "id": "overhead-lines-p07",
+          "page": 7,
+          "name": "نموذج فحص الأعمال الهوائية (List O.H. Inspection)",
+          "printed_title": "نموذج فحص الأعمال الهوائية (List O.H. Inspection)",
+          "classification": "نموذج مستقل؛ قائمة فحص الأعمال الهوائية",
+          "purpose": "قائمة فحص مرحلية للأعمال الهوائية تشمل الحفريات وتجهيز الأعمدة وشد الموصلات والتأريض والمعدات والاستلام النهائي.",
+          "source_page_asset": "./templates/overhead-lines/page-7.pdf",
+          "fields": [
+            "الدائرة Div.",
+            "الإدارة Dep.",
+            "حقول وصف ونتيجة نعم/لا لكل مجموعة فحص",
+            "الاسم والتوقيع لمهندس الاستشاري",
+            "الاستلام النهائي ACCEPTANCE FINAL",
+            "الوصف Description",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع Sign",
+            "ختم الاستشاري"
+          ],
+          "criteria": [
+            "الحفريات (Excavation): حفريات جهد منخفض (excavation L.V): العمق (Depth)، القطر (Diameter)، الصبة (concrete)، قاعدة العمود (Bear plate)، الحلية (coup). حفريات جهد متوسط (excavation M.V): العمق (Depth)، القطر (Diameter)، الصبة (concrete)، قاعدة العمود (Bear plate)، الحلية (coup).",
+            "تجهيز الأعمدة (تربيط) (Dressing): الأذرعة (X-arm)، العوارض (Brace)، العوازل (insulators)، مفرط أرضي (G.connection)، ورد مفتوح (Washer)، غطاء العمود (Pole cap).",
+            "مطابقة التركيب حسب جدول الأعمدة: الأعمدة (poles)، الموصلات (conductors)، ملاحظات.",
+            "شد الموصلات (TENSIONING OF CONDUCTORS): موصلات ض.م (Conductor L.V)، موصلات ض.ع (M.V Conductor)، قياس الارتخاء (Sag)، رولّات الشد (Roller)، محدد الفازات (phase indicator)، استخدام ماكينة (stringing machine)، تطبيط (strain clamp)، ملاحظات.",
+            "التأريض (GROUNDING): مرابط نقاط التأريض (connector)، نوعية سلك التأريض (copper wire)، حفريات التأريض (Drilling of E.R)، تأريض عالي (H.V grounding)، قياس التأريض (Meas.of Resis.)، تأريض منخفض (M.V.Grounding)، قضيب التأريض (G.Rod).",
+            "المحولات (TR) + الفيوزات (F.C.O) + مانعات الصواعق (L.A): سلامة المحول (TR Condition)، وضعية مانعة الصواعق (L.A)، الشدادات (Guys)، عمود سكينة (LBS)، ملاحظات.",
+            "الاستلام النهائي (ACCEPTANCE FINAL): المخلفات (Scrap Mat.)، مانع التسلق المحولات (Anti-Climbing)، لوحات التحذير (Danger Sign)، الترقيم (Pole Numbers)، الشكل العام (Over all)."
+          ],
+          "options": [
+            "نعم (yes)، لا (No) لكل خانات الفحص التي تعرضهما"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "اسم مهندس الاستشاري وتوقيعه (CONSULTANT ENG. NAME AND SIGN)",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)؛ التوقيع"
+          ],
+          "stamps": [
+            "ختم الاستشاري، أسفل يمين الصفحة"
+          ],
+          "project_label": "دائرة التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+          "notes": [
+            "رقم النموذج SEC-FORM-OH-14. قائمة الفحص منظّمة في مجموعات/أعمدة متجاورة ضمن صفحة واحدة، وليست صفحات منفصلة.",
+            "النص المستخرج لبعض مسميات البنود مشوش؛ تحفظ الصيغ الظاهرة مثل coup وG.connection وTENSIONING كما هي دون تصحيح. لا يظهر تاريخ أو وقت."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "نتائج كل عنصر، الوصف، الملاحظات، بيانات الاستلام النهائي"
+          ],
+          "shared_data_candidates": [
+            "دائرة التخطيط والإنشاءات - الشرق؛ إدارة الرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/overhead-lines/overhead-lines-p07.json"
+        },
+        {
+          "id": "overhead-lines-p08",
+          "page": 8,
+          "name": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "printed_title": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "classification": "نموذج مستقل؛ تقرير تفتيش السلامة",
+          "purpose": "توثيق تقرير تفتيش السلامة، فريق التفتيش، نوعه، النتائج والتوصيات والإجراءات والردود.",
+          "source_page_asset": "./templates/overhead-lines/page-8.pdf",
+          "fields": [
+            "الدائرة Div.",
+            "الإدارة Dep.",
+            "رقم التقرير Report Number",
+            "تاريخ التقرير Report Date",
+            "المنطقة/المحطة/المنشأة Area/Plant/Facility",
+            "نوع التفتيش Type of Inspection",
+            "أعد التقرير Prepared By",
+            "فريق التفتيش Inspection Team (1–5)",
+            "الجهة المرسل إليها التقرير Sent To",
+            "تاريخ رد الجهة Response Date",
+            "Safety Application in Site",
+            "Recommendations",
+            "Action Taken",
+            "Remarks (if any)",
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع"
+          ],
+          "criteria": [],
+          "options": [
+            "نوع التفتيش: مجدول Scheduled؛ غير مجدول Unscheduled"
+          ],
+          "date_time_fields": [
+            "تاريخ التقرير Report Date",
+            "تاريخ رد الجهة Response Date"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [],
+          "project_label": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+          "notes": [
+            "رقم النموذج المطبوع FORM-SEC-OH-22."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم وتاريخ التقرير، المنطقة/المنشأة، فريق التفتيش، نوع التفتيش، الجهة المرسل إليها، تاريخ الرد، تطبيق السلامة بالموقع، التوصيات، الإجراء المتخذ، الملاحظات"
+          ],
+          "shared_data_candidates": [
+            "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/overhead-lines/overhead-lines-p08.json"
+        },
+        {
+          "id": "overhead-lines-p09",
+          "page": 9,
+          "name": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "printed_title": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "classification": "نموذج مستقل؛ متابعة مخالفات الموقع",
+          "purpose": "متابعة مخالفات/اشتراطات موقع العمل لدى المقاول وتوثيق المطابقة بنعم/لا.",
+          "source_page_asset": "./templates/overhead-lines/page-9.pdf",
+          "fields": [
+            "الدائرة Div.name",
+            "الإدارة Dep.name",
+            "رقم أمر العمل Order name",
+            "اسم المقاول Contractor name",
+            "الرقم S.N",
+            "الوصف Description",
+            "خانات نعم/لا",
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع"
+          ],
+          "criteria": [
+            "1 EXCAVATION DONE AS PER SPECIFICATIONS",
+            "2 WORKSITE SECURED PROPERLY",
+            "3 CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE",
+            "4 BACKFILL MATERIAL AVAILABLE AT SITE",
+            "5 HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE",
+            "6 JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT)",
+            "7 LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES,GLOVES, ETC)",
+            "8 CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE",
+            "9 LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED",
+            "10 DANGER SIGNS POSTED AT REQUIRED PLACES",
+            "11 SUBSTATION DOOR AT WORKSITE LOCKED",
+            "12 WORK SCHEDULE FOLLOWED",
+            "13 JOINTER CERTIFICATES VALID"
+          ],
+          "options": [
+            "نعم (Yes)، لا (No)"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [],
+          "project_label": "دائرة التخطيط والإنشاءات - الشرق؛ إدارة الرياض",
+          "notes": [
+            "رقم النموذج المطبوع SEC-FORM-26. تسلسل الرقم المطبوع يعرض رقم 9 عند معيار JOINTBAY ثم رقم 7 للعمال ثم 8، 9، 10، 11، 12، 13؛ احتُفظ بترقيم المعايير كما ظهر دون إعادة ترقيم."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم أمر العمل، اسم المقاول، نتائج نعم/لا لكل معيار"
+          ],
+          "shared_data_candidates": [
+            "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/overhead-lines/overhead-lines-p09.json"
+        }
+      ],
+      "collection_uncertainties": [
+        "الصفحة 7: عدد من المقابلات العربية في استخراج النص غير سليم/مشوش بصريًا؛ العناصر المذكورة منقولة بحسب الكلمات المقروءة، وتبقى التسميات مثل G.connection وcoup وstrain clamp بحاجة إلى الرجوع للأصل عند الحاجة إلى ضبط حرفي أدق.",
+        "الصفحة 6: بعض الألفاظ الإنجليزية مطبوعة/مستخرجة بتهجئة غير معيارية، ومنها lied وgated وGUY 1؛ لم تُصحح.",
+        "الصفحة 9: أرقام بعض صفوف المعايير غير متسقة في المصدر (الرقم 9 مكرر بينما تسلسل الجدول يقفز من 6 إلى 9 ثم 7)، لذلك تم الإبقاء على الترقيم الظاهر دون اختلاق تصحيح.",
+        "لم يظهر نص رسمي صريح واحد يعرّف اسم مشروع موحد لكل النماذج؛ أُثبتت ترويسة الدائرة/الإدارة المتكررة كبيانات مشتركة مرشحة فقط، بينما تبقى معرفات الأوامر والمواقع والمقاولين والتواريخ ونتائج الفحص خاصة بالسجل/النموذج."
+      ]
+    },
+    {
+      "id": "excavation-cables",
+      "name": "3- نماذج الحفر والتمديد",
+      "page_count": 10,
+      "page_range": "1-10",
+      "forms": [
+        {
+          "id": "excavation-cables-p02",
+          "page": 2,
+          "name": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "printed_title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "classification": "form",
+          "purpose": "تسجيل زيارة/تسليم الموقع والملاحظات وتوثيق إقرار الأطراف.",
+          "source_page_asset": "./templates/excavation-cables/page-2.pdf",
+          "fields": [
+            "Div./الدائرة",
+            "Dep./الإدارة",
+            "رقم المغذي/FEEDER NO",
+            "الموقع/LOCATION",
+            "رقم أمر العمل/WORK ORDER NO.",
+            "الاستشاري/CONSULTANT",
+            "المقاول/CONTRACTOR",
+            "تاريخ زيارة الموقع/SITE VISIT DATE",
+            "ملاحظات/Remarks",
+            "التاريخ/Date",
+            "الوقت/Time",
+            "ممثل الاستشاري",
+            "ممثل المقاول",
+            "ممثل شركة الكهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "تاريخ زيارة الموقع",
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل المقاول",
+            "ممثل شركة الكهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم الاستشاري (موضع مطبوع أسفل التوقيعات)"
+          ],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "ملاحظة مطبوعة تفيد بأن الكشف على الموقع مسؤولية المقاول حسب شروط العقد، ويلزم توقيع النموذج من الاستشاري/المقاول عند عدم وجود ملاحظات تعيق التنفيذ."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "ملاحظات الزيارة وتوقيعات ممثلي الزيارة"
+          ],
+          "shared_data_candidates": [
+            "رقم المغذي/الموقع/أمر العمل/المقاول (مرشحو بيانات مشتركة فقط؛ لا دليل تعبئة موحد)"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p02.json"
+        },
+        {
+          "id": "excavation-cables-p01",
+          "page": 1,
+          "name": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "printed_title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "classification": "form",
+          "purpose": "تفتيش سلامة ومطابقة موقع العمل وفق 26 بندًا مطبوعًا.",
+          "source_page_asset": "./templates/excavation-cables/page-1.pdf",
+          "fields": [
+            "رقم تصريح العمل",
+            "رقم المشروع",
+            "الوقت",
+            "التاريخ",
+            "الإدارة/مكتب",
+            "اسم المفتش/الاستشاري",
+            "وصف العمل",
+            "المقاول",
+            "البند",
+            "التقييم",
+            "ملاحظات",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل شركة PDC"
+          ],
+          "criteria": [
+            "1 بطاقة التعميد والتأهيل متواجدة مع الموظف في موقع العمل لجميع الفئات (مصدر – مستلم – عامل مشارك) وسارية المفعول",
+            "2 هل يوجد نموذج فريق العمل للمقاول",
+            "3 إجراءات العمل الآمن متوفرة بموقع العمل باللغة التي يفهمها العاملون",
+            "4 تقييم المخاطر متوفر بموقع العمل باللغة التي يفهمها العاملون",
+            "5 يوجد اجتماع ما قبل البدء في العمل (tool box talk) وموقع من جميع العاملين بالموقع",
+            "6 هل يوجد أجهزة فحص للتأكد من العزل",
+            "7 تصريح العمل موجود بموقع العمل ومكتمل بالشكل الصحيح",
+            "8 الالتزام بنظام إقفال السلامة المعتمدة بالشركة",
+            "9 الالتزام بالبطاقات التحذيرية",
+            "10 الالتزام بمسافة الوصول الآمنة للخطوط الهوائية",
+            "11 المستلم موجود بموقع العمل",
+            "12 ارتداء ملابس الحماية من السقوط (حزام السلامة)",
+            "13 ارتداء ملابس/مهمات الوقاية الشخصية (صالحة ومطابقة للمواصفات) على حسب طبيعة العمل المنفذ",
+            "14 استخدام عدد يدوية معزولة",
+            "15 الالتزام بتسجيل الحمل الأقصى الآمن على معدات السلامة",
+            "16 المركبات مطابقة لمواصفات الشركة",
+            "17 سلامة المركبات المستخدمة (إطارات – تهريب زيوت – نظافة – ترتيب ...) ",
+            "18 توفير طفايات حريق صالحة ومفحوصة",
+            "19 وجود (مسعف – مكافح حريق) مؤهل",
+            "20 توفير حقيبة إسعافات أولية كاملة",
+            "21 استخدام حواجز حماية سليمة",
+            "22 هل موقع اللوحات الإرشادية مناسب (هل تقع على بعد مناسب من منطقة العمل)",
+            "23 عدم التدخين بموقع العمل",
+            "24 وجود شعار الشركة على المعدات والمركبات",
+            "25 عدم إزالة المخلفات بعد الانتهاء من العمل",
+            "26 هل تمت إضافة معدات تأريض كافية على المعدة بعد العزل للحماية من الكهرباء الراجعة"
+          ],
+          "options": [
+            "نعم",
+            "لا",
+            "لا ينطبق (قراءة OCR محتملة)"
+          ],
+          "date_time_fields": [
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "التوقيع؛ ممثل الاستشاري",
+            "التوقيع؛ ممثل شركة PDC"
+          ],
+          "stamps": [],
+          "project_label": "التخطيط والإنشاءات - الشرق",
+          "notes": [
+            "يوجد ختم/اعتماد مطبوع قرب نهاية جدول التقييم؛ النص مستخرج مشوش."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "بند التقييم، نتيجته وملاحظته؛ التاريخ والوقت؛ بيانات المفتش/المشروع/العمل"
+          ],
+          "shared_data_candidates": [
+            "رقم المشروع/أمر العمل والمقاول والموقع تظهر بصيغ مشابهة في عدة نماذج، لكن لا يوجد دليل على تعبئتها مرة واحدة مشتركة."
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p01.json"
+        },
+        {
+          "id": "excavation-cables-p03",
+          "page": 3,
+          "name": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "printed_title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "classification": "form",
+          "purpose": "سجل يومي لأعمال المقاول بحسب أوامر العمل.",
+          "source_page_asset": "./templates/excavation-cables/page-3.pdf",
+          "fields": [
+            "المقاول/CONTRACTOR",
+            "مهندس المقاول/CONT.ENG",
+            "الجوال/Mobile",
+            "التوقيع/Sign",
+            "التاريخ/DATE",
+            "اليوم",
+            "رقم أمر العمل/W.O NO.",
+            "نوع أمر العمل/W.O Type",
+            "الموقع/Location",
+            "رقم المحطة/S/S NO.",
+            "اسم الاستشاري/Consultant Name",
+            "الوقت/Time",
+            "وصف العمل/Jop Descreption",
+            "إجمالي طول الحفر/Exca. Length",
+            "صفوف بيانات مرقمة 1–8"
+          ],
+          "criteria": [],
+          "options": [
+            "Cable laying L V / H V",
+            "Jointing termination L V / H V",
+            "Inside S/S work",
+            "Concreting",
+            "Equipment installation",
+            "New scheme site visiting",
+            "Excavation and other work"
+          ],
+          "date_time_fields": [
+            "التاريخ",
+            "اليوم",
+            "الوقت"
+          ],
+          "signatures": [
+            "الاستشاري (الاسم والتوقيع)",
+            "ممثل شركة الكهرباء السعودية لتطوير المشاريع (PDC) (التوقيع)"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رقم النموذج المطبوع FORM-SEC-02. الاسم الإنجليزي المطبوع يظهر CONTRCTOR DAILY مع خطأ إملائي في CONTRCTOR."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "كل صف: أمر عمل، نوعه، موقعه، محطته، استشاريه، وقت ووصف العمل وطول الحفر"
+          ],
+          "shared_data_candidates": [
+            "اسم المقاول، الموقع، رقم أمر العمل والمحطة أسماء مرشحة فقط"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p03.json"
+        },
+        {
+          "id": "excavation-cables-p04",
+          "page": 4,
+          "name": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "printed_title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "classification": "form",
+          "purpose": "تقرير يومي للاستشاري عن الأعمال وفترة حضور المفتش.",
+          "source_page_asset": "./templates/excavation-cables/page-4.pdf",
+          "fields": [
+            "Div./الدائرة",
+            "Dep./الإدارة",
+            "اليوم/DAY",
+            "القسم/SECTION",
+            "التاريخ/DATE",
+            "صفوف العمل 1–9: رقم أمر العمل، الموقع، رقم المحطة/SUB. NO.، المقاول، نوع العمل/WORK TYPE، المفتش/INSPECTOR، فترة التواجد/ATTEND. PERIOD",
+            "اسم الاستشاري",
+            "المهندس المختص",
+            "ممثل PDC",
+            "التوقيع"
+          ],
+          "criteria": [],
+          "options": [
+            "□ PROJECTS",
+            "□ CUSTOMERS CON.",
+            "Cable laying L V / H V",
+            "Jointing termination L V / H V",
+            "Inside S/S work",
+            "Concreting",
+            "Equipment installation",
+            "New scheme site visiting",
+            "Excavation and other work"
+          ],
+          "date_time_fields": [
+            "اليوم",
+            "التاريخ",
+            "فترة التواجد"
+          ],
+          "signatures": [
+            "التوقيع؛ الاستشاري",
+            "التوقيع؛ ممثل شركة الكهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رقم النموذج المطبوع FORM-SEC-03. رأس القسم ثنائي الاختيار كما يظهر مطبوعًا."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "بيانات العمل والمفتش وفترة حضوره لكل صف"
+          ],
+          "shared_data_candidates": [
+            "الموقع، أمر العمل، المحطة، المقاول مرشحو بيانات مشتركة فقط"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p04.json"
+        },
+        {
+          "id": "excavation-cables-p05",
+          "page": 5,
+          "name": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "printed_title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "classification": "form",
+          "purpose": "خطة أسبوعية مجدولة لأعمال المقاول.",
+          "source_page_asset": "./templates/excavation-cables/page-5.pdf",
+          "fields": [
+            "اسم المقاول/Contractor",
+            "مهندس المقاول/Cont. Eng.",
+            "من تاريخ/From",
+            "إلى تاريخ/TO",
+            "صفوف مرقمة 1–7: الرقم، رقم أمر العمل/W.O #، اليوم/Day، التاريخ/Date، الموقع/Location، رقم المحطة/SUB NO.، تاريخ التسليم للمقاول/RECEIVE DATE، الطول/LENGTH، وصف العمل/WORK DESCRIBTION",
+            "ممثل الاستشاري (الاسم والتوقيع)",
+            "ممثل PDC (الاسم والتوقيع)"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "From date",
+            "TO date",
+            "تاريخ لكل سجل",
+            "يوم لكل سجل",
+            "تاريخ التسليم للمقاول"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة الكهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "موضع ختم بجانب ممثل PDC"
+          ],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رقم النموذج المطبوع FORM-SEC-04. النص الإنجليزي المطبوع CONTRCTOR وWORK DESCRIBTION كما هو، مع أخطاء مطبعية ظاهرة."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم الأمر، اليوم، التاريخ، الموقع، المحطة، تاريخ الاستلام، الطول ووصف العمل"
+          ],
+          "shared_data_candidates": [
+            "المقاول، أمر العمل، الموقع والمحطة مرشحات دون إثبات ربط مشترك"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p05.json"
+        },
+        {
+          "id": "excavation-cables-p06",
+          "page": 6,
+          "name": "أعمال الحفر وتمديد الكوابل / Excavation & Cable Laying Work",
+          "printed_title": "أعمال الحفر وتمديد الكوابل / Excavation & Cable Laying Work",
+          "classification": "form",
+          "purpose": "قائمة فحص لأعمال الحفر وتمديد الكوابل من 25 بندًا.",
+          "source_page_asset": "./templates/excavation-cables/page-6.pdf",
+          "fields": [
+            "Div./الدائرة",
+            "Feeder No./رقم المغذي",
+            "Location/الموقع",
+            "Work Order No./رقم أمر العمل",
+            "Contractor/المقاول",
+            "جدول S.#، Description، YES/No، البيان، الرقم",
+            "Remark/ملاحظة",
+            "اسم مهندس الاستشاري",
+            "ممثل PDC",
+            "التوقيع",
+            "التاريخ",
+            "ختم الاستشاري"
+          ],
+          "criteria": [
+            "1 Is trench as per municipality map of ‘Right of Way’?",
+            "2 Has excavation area been property barricaded and caution sign posted?",
+            "3 Is Contractor Signboard with municipality map available at site?",
+            "4 Are traffic and pedestrian movement provisions placed?",
+            "5 Is a trance dimensions as per specifications?",
+            "6 Is excavated material removed from site before cable laying?",
+            "7 Are enough manpower available?",
+            "8 Has damage been caused to any of the existing utilities? If yes has the relevant authority notified?",
+            "9 Is subsoil water being removed?",
+            "10 Are pipe laid as per specifications and ends capped properly?",
+            "11 Is sand placed on top and bottom of cable?",
+            "12 Are cable-end seals in good condition (cover the end of cable)?",
+            "13 Have sufficient and appropriate cable roller been provided and property positioned?",
+            "14 Was any defect/damage noticed on cable, while lying?",
+            "15 Have the cables been laid in proper configuration & tight every 3-mts.",
+            "16 Is cable straightened after removed of rollers?",
+            "17 Are cables laid with proper spacing in between according SEC standards?",
+            "18 Has clearance been maintained from other utilities as per standard?",
+            "19 Have the newly cut cable-end been properly sealed (cover the end of cable)?",
+            "20 Is warning tape laid",
+            "21 Is trench backfilled",
+            "22 If the drilling is an exact drill, is the concrete is done?",
+            "23 Is trench asphalted",
+            "24 If the drilling is an exact drill, is the asphalt is scraped and returned?",
+            "25 Have you been back to work to what it was?"
+          ],
+          "options": [
+            "YES",
+            "No"
+          ],
+          "date_time_fields": [
+            "التاريخ (عند التوقيع)"
+          ],
+          "signatures": [
+            "Consultant Eng. Name/التوقيع",
+            "PDC/التوقيع"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رقم النموذج FORM-SEC-05. النص الإنجليزي المطبوع في البند 5 هو ‘trance dimensions’، والبند 13 ‘property positioned’؛ أُبقيا كما طُبعا. يورد النص ملاحظة حول الإبلاغ وإيقاف أمر العمل إذا كانت الملاحظة جوهرية مؤثرة على الجودة والسلامة."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "الإجابة والملاحظة لكل بند؛ التوقيعات والتاريخ"
+          ],
+          "shared_data_candidates": [
+            "المغذي، الموقع، أمر العمل والمقاول مرشحو تعريف مشترك غير مثبتين"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p06.json"
+        },
+        {
+          "id": "excavation-cables-p07",
+          "page": 7,
+          "name": "لوحة التوزيع / MINIPILLAR",
+          "printed_title": "لوحة التوزيع / MINIPILLAR",
+          "classification": "form",
+          "purpose": "فحص تركيب لوحة التوزيع وتوصيلاتها وإعادة الموقع.",
+          "source_page_asset": "./templates/excavation-cables/page-7.pdf",
+          "fields": [
+            "Location",
+            "Order No.",
+            "Contractor",
+            "Feeder No.",
+            "Remarks (if any)",
+            "اسم مهندس الاستشاري",
+            "التوقيع",
+            "ممثل PDC والتوقيع",
+            "ختم الاستشاري"
+          ],
+          "criteria": [
+            "1 Is foundation installed correctly?",
+            "2 Location of MP foundation: 20cm away from bldg. boundary wall?",
+            "2.2 According to project drawing?",
+            "3 Is MP door and locks OK?",
+            "4 All four bolts are properly fixed and tightened?",
+            "5 No damage to MP body and painting?",
+            "6 Grounding of MP as per SEC standard?",
+            "7 Termination of cable inside MP with proper connection?",
+            "8 Connections checked for tightness?",
+            "9 Color sequence inside MP checked",
+            "10 MP number and Monogram and danger signs is stenciled?",
+            "11 Circuit numbers are stenciled?",
+            "12 Site cleared and reinstatement done?"
+          ],
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "اسم مهندس الاستشاري والتوقيع",
+            "ممثل شركة الكهرباء السعودية لتطوير المشاريع (PDC) والتوقيع"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رقم النموذج FORM-SEC-07. ترقيم البنود يتضمن 2.1 لمعلومة ابتعاد القاعدة 20 سم، ثم 2.2 لمطابقة مخطط المشروع؛ وقراءة العربية لبعضها متأثرة بتشوه الترميز."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "نتيجة وملاحظات الفحص لكل بند"
+          ],
+          "shared_data_candidates": [
+            "الموقع، الأمر، المقاول، المغذي مرشحو بيانات مشتركة بلا دليل كافٍ"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p07.json"
+        },
+        {
+          "id": "excavation-cables-p08",
+          "page": 8,
+          "name": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "printed_title": "تقرير تفتيش السلامة / Safety Inspection Report",
+          "classification": "form",
+          "purpose": "توثيق تفتيش السلامة والتوصيات والإجراء المتخذ والرد.",
+          "source_page_asset": "./templates/excavation-cables/page-8.pdf",
+          "fields": [
+            "Report Number/رقم التقرير",
+            "Date/تاريخ التقرير",
+            "Area/Plant/Facility/المنطقة أو المحطة أو المنشأة",
+            "Prepared By/أعد التقرير",
+            "Inspection Team/فريق التفتيش",
+            "Type of Inspection/نوع التفتيش",
+            "Sent To/الجهة المرسل إليها التقرير",
+            "Response Date/تاريخ رد الجهة",
+            "جدول Safety Application in Site/تطبيق السلامة في الموقع، Recommendations/التوصيات، Action Taken/الإجراء المتخذ (صفوف 1–6)",
+            "Remarks (if any)"
+          ],
+          "criteria": [],
+          "options": [
+            "Scheduled/مجدول",
+            "Unscheduled/غير مجدول"
+          ],
+          "date_time_fields": [
+            "تاريخ التقرير",
+            "تاريخ رد الجهة"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة الكهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رقم النموذج FORM-SEC-OH-22."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم التقرير، النتائج والتوصيات والإجراء والرد"
+          ],
+          "shared_data_candidates": [
+            "المنشأة/المنطقة فقط مرشحة لمرجع مشترك دون إثبات"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p08.json"
+        },
+        {
+          "id": "excavation-cables-p09",
+          "page": 9,
+          "name": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "printed_title": "نموذج متابعة مخالفات الموقع / Site Infraction Form",
+          "classification": "form",
+          "purpose": "متابعة مخالفات موقع العمل بإجابات نعم/لا.",
+          "source_page_asset": "./templates/excavation-cables/page-9.pdf",
+          "fields": [
+            "Div.name/الدائرة",
+            "Dep.name/الإدارة",
+            "Order name/رقم أمر العمل",
+            "Contractor name/اسم المقاول",
+            "جدول S.N، Description، نعم/لا",
+            "ممثل الاستشاري (التوقيع)",
+            "ممثل PDC (التوقيع)"
+          ],
+          "criteria": [
+            "1 EXCAVATION DONE AS PER SPECIFICATIONS",
+            "2 WORKSITE SECURED PROPERLY",
+            "3 CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE",
+            "4 BACKFILL MATERIAL AVAILABLE AT SITE",
+            "5 HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE",
+            "9 JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT)",
+            "7 LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES,GLOVES, ETC)",
+            "8 CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE",
+            "9 LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED",
+            "10 DANGER SIGNS POSTED AT REQUIRED PLACES",
+            "11 SUBSTATION DOOR AT WORKSITE LOCKED",
+            "12 WORK SCHEDULE FOLLOWED",
+            "13 JOINTER CERTIFICATES VALID"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل PDC"
+          ],
+          "stamps": [],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رقم النموذج SEC-FORM-26. الترقيم المطبوع يبدو 1–5 ثم 9، 7، 8، 9، 10–13؛ حُفظ دون تصحيح أو إعادة ترتيب. بند jointbay مطبوع بالرقم 9 وبند إضاءة الطرق أيضًا 9."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "إجابة نعم/لا لكل مخالفة"
+          ],
+          "shared_data_candidates": [
+            "الدائرة والإدارة وأمر العمل والمقاول مرشحو بيانات مشتركة غير مثبتين"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p09.json"
+        },
+        {
+          "id": "excavation-cables-p10",
+          "page": 10,
+          "name": "نموذج القياس (MEASUREMENT SHEET)",
+          "printed_title": "نموذج القياس / MEASUREMENT SHEET",
+          "classification": "form",
+          "purpose": "تسجيل قياسات الحفر والطبقات وتمديد الكابل والأعمال الملحقة.",
+          "source_page_asset": "./templates/excavation-cables/page-10.pdf",
+          "fields": [
+            "From point…to …point/من نقطة … إلى نقطة …",
+            "SOIL CLASS./نوعية التربة",
+            "EXCAVATION: WIDTH، LENGTH، DEPTH",
+            "ASPHALT: LENGTH، WIDTH",
+            "TILES: LENGTH، WIDTH",
+            "R.C. PIPE/تمديد مواسير",
+            "HV/LV JOINTS/وصلات ض.ع/ض.م",
+            "سعة القاطع الرئيسي",
+            "رقم المحطة",
+            "مكتب/دائرة",
+            "SIZE OF CABLE/مقاس الكابلات",
+            "L. IN TRENCH/طول الكابل بالحفرية",
+            "THRU JOINTS/الطول داخل الوصلة",
+            "LOOP/طول الكابل الظاهر",
+            "TOTAL/الطول الكلي للكابل",
+            "EXPOSE & RELAY/الكشف والتمديد",
+            "MARKER TAPE/شريط التحذير",
+            "TERMINATION/النهايات",
+            "INSULATED E/C/نهايات معزولة",
+            "EARTH ROD/قضيب تأريض",
+            "COM. CONS. & OTHER WORKS/ملاحظات وتركيبات وأعمال أخرى",
+            "عدد العدادات",
+            "رقم الطلب",
+            "ممثل المقاول",
+            "مهندس الاستشاري",
+            "ممثل PDC",
+            "توقيعات (ثلاث خانات)",
+            "ختم الاستشاري",
+            "صفوف مرقمة 1–9"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [],
+          "signatures": [
+            "ممثل المقاول (الاسم)",
+            "مهندس الاستشاري (الاسم)",
+            "ممثل PDC (الاسم)",
+            "ثلاث خانات توقيع مطبوعة"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "رقم النموذج SEC-FORM-28. الصفحة جدول قياس/تسجيل وليست قائمة فحص. لا يظهر حقل تاريخ أو وقت واضح في النص المستخرج."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "القياسات والأطوال والكميات في كل صف"
+          ],
+          "shared_data_candidates": [
+            "رقم الطلب والمحطة والدائرة مرشحو مرجع مشترك؛ لا دليل على تعبئتها المشتركة"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/excavation-cables/excavation-cables-p10.json"
+        }
+      ],
+      "collection_uncertainties": [
+        "لم تظهر صفحات غلاف أو فواصل أو صفحات فارغة أو نسخ مكررة؛ الصفحات العشر كلها نماذج مستقلة ذات عناوين/محتويات مميزة.",
+        "تشوه استخراج/ترميز بعض النص العربي؛ عند ظهور تعارض أو قراءة غير مؤكدة تم الاكتفاء بما يمكن تمييزه ووضع ملاحظة على الصفحة، دون استكمال تخميني.",
+        "في الصفحة 1 قراءة خيار التقييم غير واضحة؛ لا ينطبق احتمال غير مؤكد.",
+        "في الصفحة 7 بند 2.1 الخاص بإزاحة 20 سم ظاهر في النص لكن ترقيمه يقرأ بصريًا كفرع من البند 2؛ تفاصيل صياغة العربية غير يقينية.",
+        "في الصفحة 9 ترقيم البنود مكرر/غير متتابع كما هو موضح ولم يتم إصلاحه.",
+        "الصفحة 10 لا يظهر لها حقل تاريخ/وقت واضح في استخراج النص."
+      ]
+    },
+    {
+      "id": "meters",
+      "name": "4- نماذج العدادات",
+      "page_count": 10,
+      "page_range": "1-11",
+      "forms": [
+        {
+          "id": "meters-p02",
+          "page": 2,
+          "name": "بطاقة تسليم الموقع للمقاول (SITE INSPECTION CARD)",
+          "printed_title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "classification": "نموذج مستقل",
+          "purpose": "توثيق زيارة/تسليم موقع العمل وملاحظاته وتوقيعات الأطراف.",
+          "source_page_asset": "./templates/meters/page-2.pdf",
+          "fields": [
+            "رقم المغذي (FEEDER NO)",
+            "الموقع (LOCATION)",
+            "رقم أمر العمل (WORK ORDER NO.)",
+            "الاستشاري (CONSULTANT)",
+            "المقاول (CONTRACTOR)",
+            "تاريخ زيارة الموقع (SITE VISIT DATE)",
+            "التاريخ (Date)",
+            "الوقت (Time)",
+            "الملاحظات (Remarks)",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل المقاول",
+            "اسم ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع لكل ممثل"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "تاريخ زيارة الموقع",
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل المقاول",
+            "ممثل شركة PDC"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "الرياض / التخطيط والإنشاءات - الشرق؛ دائرة/إدارة كهرباء الرياض",
+          "notes": [
+            "تنبيه مطبوع: حسب شروط العقد، الكشف على الموقع مسؤولية المقاول، ويجب توقيع النموذج من قبل الاستشاري/المقاول في حالة عدم وجود ملاحظات تعيق التنفيذ."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم المغذي",
+            "رقم أمر العمل",
+            "الموقع",
+            "تاريخ الزيارة",
+            "الملاحظات",
+            "الأسماء والتوقيعات"
+          ],
+          "shared_data_candidates": [
+            "الرياض / التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p02.json"
+        },
+        {
+          "id": "meters-p01",
+          "page": 1,
+          "name": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "printed_title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "classification": "نموذج تفتيش مستقل",
+          "purpose": "تقييم السلامة والالتزام في موقع العمل عبر قائمة تحقق من 26 بندًا.",
+          "source_page_asset": "./templates/meters/page-1.pdf",
+          "fields": [
+            "رقم تصريح العمل",
+            "رقم المشروع",
+            "الوقت",
+            "التاريخ",
+            "الإدارة/مكتب",
+            "اسم المفتش/الاستشاري",
+            "وصف العمل",
+            "المقاول",
+            "التقييم",
+            "البند",
+            "ملاحظات",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل شركة PDC",
+            "التوقيع لكل ممثل"
+          ],
+          "criteria": [
+            "بطاقة التعميد والتأهيل متواجدة مع الموظف في موقع العمل لجميع الفئات (مصدر – مستلم – عامل مشارك) وسارية المفعول",
+            "هل يوجد نموذج فريق العمل للمقاول",
+            "إجراءات العمل الآمن تتوفر بموقع العمل باللغة التي يفهمها العاملون",
+            "تقييم المخاطر تتوفر بموقع العمل باللغة التي يفهمها العاملون",
+            "يوجد اجتماع ما قبل البدء في العمل (tool box talk) وموقع من جميع العاملين بالموقع",
+            "هل يوجد أجهزة فحص للتأكد من العزل",
+            "تصريح العمل موجود بموقع العمل ومكتمل بالشكل الصحيح",
+            "الالتزام بنظام إقفال السلامة المعتمدة بالشركة",
+            "الالتزام بالبطاقات التحذيرية",
+            "الالتزام بمسافة الوصـل الآمنة للخطوط الهوائية [لفظ OCR غير واضح]",
+            "المستلم موجود بموقع العمل",
+            "ارتداء ملابس الحماية من السقوط (حزام السلامة)",
+            "ارتداء ملابس/مهمات الوقاية الشخصية (صالحة ومطابقة للمواصفات) حسب طبيعة العمل المنفذ",
+            "استخدام عدد يدوية معزولة",
+            "الالتزام بتسجيل الحمل الأقصى الآمن على معدات السلامة",
+            "المركبات مطابقة لمواصفات الشركة",
+            "سلامة المركبات المستخدمة (إطارات – تهريب زيوت – نظافة – ترتيب ...)",
+            "توفير طفايات حريق صالحة ومفحوصة",
+            "وجود (مسعف – مكافح حريق) مؤهل",
+            "توفير حقيبة إسعافات أولية كاملة",
+            "استخدام حواجز حماية سليمة",
+            "هل موقع اللوحات الإرشادية مناسب (هل تقع على بعد مناسب من منطقة العمل)",
+            "عدم التدخين بموقع العمل",
+            "وجود شعار الشركة على المعدات والمركبات",
+            "عدم إزالة المخلفات بعد الانتهاء من العمل",
+            "هل تم إضافة معدات تأريض كافية على المعدة بعد العزل للحماية من الكهرباء الراجعة"
+          ],
+          "options": [
+            "التقييم: نعم / لا ينطبق (خانات التقييم ظاهرة بصيغة نعم ولا ينطبق؛ تتطلب المراجعة البصرية لتثبيت النص الدقيق)",
+            "ملاحظات"
+          ],
+          "date_time_fields": [
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "توقيع ممثل الاستشاري",
+            "توقيع ممثل شركة PDC"
+          ],
+          "stamps": [],
+          "project_label": "الرياض / التخطيط والإنشاءات - الشرق (إدارة/مكتب)",
+          "notes": [
+            "لا يظهر رقم نموذج مطبوع بوضوح."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم تصريح العمل",
+            "رقم المشروع",
+            "المفتش",
+            "وصف العمل",
+            "المقاول",
+            "التقييم والملاحظات لكل بند"
+          ],
+          "shared_data_candidates": [
+            "المشروع/الدائرة المطبوع: الرياض / التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p01.json"
+        },
+        {
+          "id": "meters-p03",
+          "page": 3,
+          "name": "برنامج العمل اليومي للمقاول (REPORT FOR CONTRCTOR DAILY)",
+          "printed_title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "classification": "نموذج مستقل",
+          "purpose": "تسجيل الأعمال اليومية للمقاول وسجلات أوامر العمل والفرق والأعمال المنفذة.",
+          "source_page_asset": "./templates/meters/page-3.pdf",
+          "fields": [
+            "المقاول (CONTRACTOR)",
+            "مهندس المقاول (CONT.ENG)",
+            "الجوال (Mobile)",
+            "التوقيع (Sign)",
+            "اليوم",
+            "التاريخ (DATE)",
+            "رقم",
+            "رقم أمر العمل (W/O NO.)",
+            "نوع أمر العمل (W/O Type)",
+            "الموقع (Location)",
+            "رقم المحطة (S/S NO.)",
+            "إجمالي طول الحفر (Exca. Length)",
+            "اسم الاستشاري (Consultant Name)",
+            "الوقت (Time)",
+            "وصف العمل (Jop Descreption)",
+            "اسم الاستشاري",
+            "اسم الممثل والتوقيع"
+          ],
+          "criteria": [],
+          "options": [
+            "أنواع العمل: Cable laying L V / H V؛ Jointing termination L V / H V؛ Inside S/S work؛ Concreting؛ Equipment installation؛ New scheme site visiting؛ Excavation and other work"
+          ],
+          "date_time_fields": [
+            "اليوم",
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "الاستشاري (اسم وتوقيع)",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) (توقيع)"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "الرياض / التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "التهجئة الإنجليزية للمطبوع كما ظهرت: CONTRCTOR، CONTRCTOR DAILY، Jop Descreption."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "أمر العمل ونوعه، الموقع، المحطة، طول الحفر، اسم الاستشاري، الوقت، وصف العمل"
+          ],
+          "shared_data_candidates": [
+            "الإدارة/الدائرة: الرياض / التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p03.json"
+        },
+        {
+          "id": "meters-p04",
+          "page": 4,
+          "name": "برنامج العمل اليومي للاستشاري (DAILY REPORT FOR CONSULTANT)",
+          "printed_title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "classification": "نموذج مستقل",
+          "purpose": "تسجيل حضور المفتشين والأعمال اليومية للاستشاري حسب أمر العمل والموقع.",
+          "source_page_asset": "./templates/meters/page-4.pdf",
+          "fields": [
+            "اليوم (DAY)",
+            "التاريخ (DATE)",
+            "القسم: المشاريع / توصيلات المشتركين (SECTION: PROJECTS / CUSTOMERS CON.)",
+            "فترة التواجد (ATTEND. PERIOD)",
+            "المفتش (INSPECTOR)",
+            "نوع العمل (WORK TYPE)",
+            "المقاول (CONTRACTOR)",
+            "رقم المحطة (SUB. NO.)",
+            "الموقع (LOCATION)",
+            "رقم أمر العمل (WORK ORDER NO.)",
+            "اسم الاستشاري",
+            "المهندس المختص",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيعات"
+          ],
+          "criteria": [],
+          "options": [
+            "القسم: المشاريع / توصيلات المشتركين",
+            "أنواع العمل: Cable laying L V / H V؛ Jointing termination L V / H V؛ Inside S/S work؛ Concreting؛ Equipment installation؛ New scheme site visiting؛ Excavation and other work"
+          ],
+          "date_time_fields": [
+            "اليوم",
+            "التاريخ",
+            "فترة التواجد"
+          ],
+          "signatures": [
+            "الاستشاري (توقيع)",
+            "المهندس المختص (توقيع)",
+            "ممثل PDC (توقيع)"
+          ],
+          "stamps": [
+            "ختم شركة الاستشاري"
+          ],
+          "project_label": "الرياض / التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [],
+          "uncertainties": [],
+          "per_record_fields": [
+            "فترة التواجد والمفتش ونوع العمل والمقاول والمحطة والموقع ورقم أمر العمل"
+          ],
+          "shared_data_candidates": [
+            "الرياض / التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p04.json"
+        },
+        {
+          "id": "meters-p05",
+          "page": 5,
+          "name": "برنامج العمل الأسبوعي للمقاول (CONTRCTOR WEEKLY PROGRAM)",
+          "printed_title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "classification": "نموذج مستقل",
+          "purpose": "جدولة أعمال المقاول خلال فترة أسبوعية/مدى زمني محدد.",
+          "source_page_asset": "./templates/meters/page-5.pdf",
+          "fields": [
+            "اسم المقاول (Contractor)",
+            "مهندس المقاول (Cont. Eng.)",
+            "من تاريخ (From)",
+            "إلى تاريخ (TO)",
+            "الرقم (No.)",
+            "رقم أمر العمل (W.O #)",
+            "اليوم (Day)",
+            "التاريخ (Date)",
+            "الموقع (Location)",
+            "رقم المحطة (SUB NO.)",
+            "تاريخ التسليم للمقاول (RECEIVE DATE)",
+            "الطول (LENGTH)",
+            "وصف العمل (WORK DESCRIBTION)",
+            "ممثل الاستشاري: الاسم والتوقيع",
+            "ممثل PDC: الاسم والتوقيع"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "من تاريخ",
+            "إلى تاريخ",
+            "التاريخ",
+            "اليوم",
+            "تاريخ التسليم للمقاول"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم بجوار بيانات ممثل PDC"
+          ],
+          "project_label": "الرياض / التخطيط والإنشاءات - الشرق؛ إدارة كهرباء الرياض",
+          "notes": [
+            "المطبوع الإنجليزي به تهجئة CONTRCTOR وWORK DESCRIBTION كما يظهران."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "بيانات كل أمر عمل من الرقم واليوم والتاريخ حتى وصف العمل والطول"
+          ],
+          "shared_data_candidates": [
+            "الرياض / التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p05.json"
+        },
+        {
+          "id": "meters-p06",
+          "page": 6,
+          "name": "تركيب العداد (ج م) / نموذج تركيب عداد عادي (LV METER INSTALLATION)",
+          "printed_title": "تركيب العداد (ج م) / نموذج تركيب عداد عادي / LV METER INSTALLATION",
+          "classification": "نموذج مستقل",
+          "purpose": "فحص تركيب عداد عادي أو عداد محول تيار والتحقق من مطابقة التركيب.",
+          "source_page_asset": "./templates/meters/page-6.pdf",
+          "fields": [
+            "نوع العداد: عداد ميكانيكي أو إلكتروني / عداد محول تيار (CT METER)",
+            "الإدارة: كهرباء الرياض",
+            "الدائرة: التخطيط والإنشاءات - الشرق",
+            "الموقع",
+            "رقم أمر العمل (Work Order No.)",
+            "المقاول",
+            "رقم التسلسل",
+            "الوصف",
+            "نعم (YES)",
+            "لا (NO)",
+            "ملاحظات",
+            "اسم الاستشاري",
+            "توقيع الاستشاري",
+            "ممثل PDC والتوقيع"
+          ],
+          "criteria": [
+            "Meter/CT meter boxes are leveled at correct height and installed securely.",
+            "Ground rod installed & connected to meter box/CT box as per standard.",
+            "Customer ground wires are bonded with neutral.",
+            "All cables and internal wiring of meter boxes/CT boxes are connected tightly.",
+            "Plates for customer number / flat shop Nos/source of supply & CT meter tags are installed.",
+            "Temporary KWH meter is removed.",
+            "Phase rotation of SEC incomer is checked.",
+            "M/F is completed.",
+            "CT polarity and secondary wiring continuity are checked."
+          ],
+          "options": [
+            "نوع العداد: عداد ميكانيكي أو إلكتروني / عداد محول تيار",
+            "لكل بند: YES / NO"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "الاستشاري (الاسم والتوقيع)",
+            "ممثل PDC (التوقيع)"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "إدارة كهرباء الرياض؛ دائرة التخطيط والإنشاءات - الشرق",
+          "notes": [
+            "ملاحظة مطبوعة بالإنجليزية: Comments: The installation has been sealed and locked as per Standard."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "الموقع، رقم أمر العمل، المقاول، إجابات الفحص وملاحظاته"
+          ],
+          "shared_data_candidates": [
+            "إدارة كهرباء الرياض؛ دائرة التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p06.json"
+        },
+        {
+          "id": "meters-p07",
+          "page": 7,
+          "name": "نموذج إجراء رقم (200) إدخال بيانات العدادات",
+          "printed_title": "نموذج إجراء رقم (200) إدخال بيانات العدادات",
+          "classification": "نموذج مستقل",
+          "purpose": "إدخال بيانات مجموعة عدادات مرتبطة بطلب/محطة/مغذٍ.",
+          "source_page_asset": "./templates/meters/page-7.pdf",
+          "fields": [
+            "الاستشاري",
+            "الشركة المحايدة/مهندسون استشاريون",
+            "القسم",
+            "مكتب خدمات",
+            "رئيسي",
+            "سعة القاطع",
+            "رقم المغذي",
+            "عدد العدادات",
+            "رقم المحطة",
+            "رقم الطلب",
+            "جدول 15 سجلاً: نوع الطلب، رقم الاشتراك، نوع المكان، السعة المعتمدة، رقم العداد، عدد الخانات، قراءة عند التركيب، قراءة الخلع السابقة، سعة محولات التيار، معامل الضرب، رقم القاطع، المصنع، تاريخ الصنع",
+            "اسم مندوب المقاول",
+            "اسم الاستشاري",
+            "ممثل PDC",
+            "اسم مدخل البيانات على النظام",
+            "الوظيفة",
+            "الرقم",
+            "تاريخ الإدخال",
+            "التوقيعات"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "تاريخ الصنع (لكل عداد)",
+            "تاريخ الإدخال"
+          ],
+          "signatures": [
+            "مندوب المقاول",
+            "الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "مدخل البيانات على النظام"
+          ],
+          "stamps": [],
+          "project_label": "إدارة كهرباء الرياض؛ التخطيط والإنشاءات - الشرق (يظهر في سياق النماذج المحيطة، نص مشروع هذه الصفحة غير مقروء يقينًا)",
+          "notes": [
+            "حقول رأس الصفحة المشوشة OCR جزئيًا؛ لا تُستنتج منها بيانات إضافية."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "بيانات العداد الثلاث عشرة المذكورة أعلاه، بما فيها تاريخ الصنع"
+          ],
+          "shared_data_candidates": [
+            "رقم الطلب، رقم المحطة، رقم المغذي، عدد العدادات وسعة القاطع تخص مجموعة الإدخال، لا كل صف عداد."
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p07.json"
+        },
+        {
+          "id": "meters-p08",
+          "page": 8,
+          "name": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "printed_title": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "classification": "نموذج مستقل",
+          "purpose": "إعداد تقرير التفتيش وإحالة التوصيات والإجراءات والردود.",
+          "source_page_asset": "./templates/meters/page-8.pdf",
+          "fields": [
+            "رقم التقرير (Report Number)",
+            "تاريخ التقرير (Report Date)",
+            "المنطقة/المحطة/المنشأة (Area/Plant/Facility)",
+            "أعد التقرير (Prepared By)",
+            "نوع التفتيش (Type of Inspection)",
+            "جهة إرسال التقرير (Sent To)",
+            "تاريخ رد الجهة (Response Date)",
+            "البريد الإلكتروني (Email)",
+            "مصفوفة: أحداث تطبيق السلامة بالميدان / التوصيات / الإجراء المتخذ (Safety Application in Site / Recommendations / Action Taken)",
+            "ملاحظات (if any)",
+            "ممثل الاستشاري",
+            "ممثل PDC",
+            "التوقيعات"
+          ],
+          "criteria": [],
+          "options": [
+            "نوع التفتيش: مجدول (Scheduled) / غير مجدول (Unscheduled)"
+          ],
+          "date_time_fields": [
+            "تاريخ التقرير",
+            "تاريخ رد الجهة"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [],
+          "project_label": "إدارة كهرباء الرياض؛ دائرة التخطيط والإنشاءات - الشرق",
+          "notes": [
+            "صفوف نموذجية مرقمة من 1 إلى 6 في جدول أحداث السلامة، ولا يوجد نص معايير مطبوع داخلها."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم التقرير، المنشأة، الأحداث والتوصيات والإجراءات، المراسلات والردود"
+          ],
+          "shared_data_candidates": [
+            "بيانات الإدارة/الدائرة المطبوعة الرياض / التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p08.json"
+        },
+        {
+          "id": "meters-p09",
+          "page": 9,
+          "name": "صحيفة قياس للعدادات (Measurements sheet for Meters)",
+          "printed_title": "صحيفة قياس للعدادات (Measurements sheet for Meters)",
+          "classification": "نموذج مستقل",
+          "purpose": "حصر كميات الأعمال والمواد المتعلقة بأعمال العدادات ضمن أمر عمل وموقع.",
+          "source_page_asset": "./templates/meters/page-9.pdf",
+          "fields": [
+            "رقم أمر العمل (Work Order No.)",
+            "الموقع (Location)",
+            "الدائرة (Div)",
+            "جدول ثلاثي أعمدة وصف/كمية/المادة المستخدمة؛ يتضمن أوصاف الأعمال والمواد المعروضة أدناه",
+            "ملاحظات (Remarks if any)",
+            "ممثل الاستشاري والتوقيع",
+            "ممثل PDC والتوقيع"
+          ],
+          "criteria": [],
+          "options": [
+            "المواد: صندوق عداد؛ صندوق عدادين؛ صندوق 4 عدادات؛ قاطع 20 أمبير؛ 30 أمبير؛ 40 أمبير؛ 50 أمبير؛ 70 أمبير؛ 100 أمبير؛ 125 أمبير؛ 150 أمبير؛ 200 أمبير؛ 250 أمبير؛ 300 أمبير؛ 400 أمبير؛ 500 أمبير؛ 600 أمبير؛ 800 أمبير؛ لحام 300 مم²؛ 185 مم²؛ 120 مم²؛ 50 مم²؛ صندوق خدمة 400 أمبير؛ صندوق خدمة 200 أمبير؛ أخرى",
+            "أوصاف الأعمال (يمين): تركيب وتوصيل عداد أي مقاس بالترقيم؛ تركيب وتوصيل عداد محول تيار أي مقاس بالترقيم؛ تركيب وتوصيل صندوق خدمة بعدادين أي مقاس بالترقيم؛ تركيب وتوصيل صندوق خدمة بأربعة عدادات أي مقاس بالترقيم؛ تركيب صندوق خدمة بعداد واحد أي مقاس بدون ترقيم؛ تركيب صندوق خدمة بعداد محول تيار أي مقاس بدون ترقيم؛ تركيب صندوق خدمة بعدادين أو أربعة في صندوق واحد أي مقاس بدون ترقيم؛ تركيب قاطع للعداد فقط؛ تجميع فقطع عداد أي مقاس (تركيب عداد في لوحة)؛ تركيب صندوق خدمة حتى 200 أمبير؛ تركيب صندوق خدمة أكبر من 200 وحتى 400 أمبير؛ توريد وتركيب لوحة ترقيم العدادات في مصدر التغذية؛ تركيب لوحة ترقيم العدادات في الشقق/المحلات؛ توريد/صنع وتركيب براوز لحمل عداد مؤقت؛ تبديل عداد قائم بجديد مع التوصيل؛ تبديل عداد قائم بجديد نوع محول تيار؛ تبديل القاطع جهد منخفض أي مقاس؛ تبديل عداد/عدادات إلى 2 أو 4 داخل صندوق واحد؛ ربط/تركيب نهايات كابل هوائي أي مقاس؛ تركيب نهاية طرفية لكابل أرضي 4 القلب حتى 185 مم²",
+            "أوصاف الأعمال (وسط): تبديل فيوز داخل صندوق بقاطع تيار أوتوماتيكي؛ تغيير مكان عداد نوع تيار مباشر وتوصيلة أي مقاس؛ تغيير مكان عداد نوع محول تيار مع التوصيل أي مقاس؛ تغيير مكان عدادين نوع تيار مباشر مع التوصيل أي مقاس؛ تغيير مكان 4 عدادات نوع تيار مباشر مع التوصيل أي مقاس؛ إزالة براوز ولوحة عدادات مركبة وسد الفتحات؛ إزالة عداد أي نوع/مقاس ويشمل محولات التيار؛ إزالة 2 عداد؛ إزالة 4 عدادات؛ إزالة لوحة أكثر من 4 عدادات؛ إزالة عداد مركب داخل جدار مع إصلاح الفجوات؛ إزالة لوحة توزيع صغيرة مع التوصيلات؛ إزالة صندوق خدمة والتوصيلات؛ إزالة قاعدة خرسانية/ألياف زجاجية للوحة توزيع؛ إزالة البراوز الحديدي للعداد؛ توصيل كابل ضغط متوسط لمحطة معينة حتى 300 مم²؛ عمل وصلة مستقيمة لكابل ضغط متوسط 4 القلب حتى 185 مم²؛ عمل وصلة مستقيمة لكابل ضغط متوسط 4 القلب أكبر من 185 مم²؛ تبديل لوحة توزيع صغيرة؛ إزالة كابل ضغط متوسط جميع المقاسات؛ تركيب نهاية طرفية لكابل ضغط متوسط 4 القلب أكبر من 185 مم²؛ توصيل كابل ضغط متوسط يشمل 300 مم² مع تمرير الكابل بالمحطة؛ أخرى",
+            "ملاحظة: بعض ألفاظ أوصاف الأعمال غير مستقرة في استخراج النص، خصوصًا الألفاظ التقنية القصيرة؛ رُصدت قدر الإمكان دون إعادة صياغة النص المطبوع."
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [],
+          "project_label": "إدارة كهرباء الرياض؛ دائرة التخطيط والإنشاءات - الشرق",
+          "notes": [
+            "تظهر خانات وصف/كمية/المادة المستخدمة المتكررة. بعض تفاصيل النص في قائمة الأوصاف تتطلب مطابقة الصورة عالية الدقة."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "وصف العمل والكمية والمادة المستخدمة لكل بند"
+          ],
+          "shared_data_candidates": [
+            "الدائرة المطبوعة: التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p09.json"
+        },
+        {
+          "id": "meters-p10",
+          "page": 10,
+          "name": "نموذج إجراء رقم (190) انتهاء التركيبات وإيصال الكهرباء لقاطع العداد",
+          "printed_title": "نموذج إجراء رقم (190) انتهاء التركيبات وإيصال الكهرباء لقاطع العداد",
+          "classification": "نموذج مستقل",
+          "purpose": "الإقرار بفحص انتهاء التركيبات وإيصال الكهرباء إلى قاطع العداد.",
+          "source_page_asset": "./templates/meters/page-10.pdf",
+          "fields": [
+            "الموقع",
+            "رقم الطلب",
+            "رقم مصدر التغذية",
+            "اسم المقاول",
+            "البيان",
+            "نعم",
+            "لا",
+            "ملاحظات",
+            "مندوب المقاول: الاسم والتوقيع والتاريخ",
+            "مندوب الاستشاري: الاسم والتوقيع والتاريخ",
+            "ممثل PDC: الاسم والتوقيع والتاريخ"
+          ],
+          "criteria": [
+            "سلامة التوصيلات الكهربائية وسلامة العداد والصندوق.",
+            "مناسبة ارتفاع العداد ويكون على وضع متوازن وغير مائل.",
+            "وجود رقم عداد على الصندوق (باستخدام جهاز الترقيم).",
+            "التأكد من توصيلات العداد (مباشر – محول التيار (C.T)).",
+            "تختم العداد والصندوق.",
+            "مطابقة سعة قاطع العداد مع السعة المعتمدة.",
+            "مطابقة بيانات أمر العمل على الطبيعة والتأكد من انتهاء كامل أعمال التركيبات الكهربائية ووصول الكهرباء لقاطع عداد المشترك."
+          ],
+          "options": [
+            "لكل بيان: نعم / لا",
+            "ملاحظات"
+          ],
+          "date_time_fields": [
+            "تاريخ مندوب المقاول",
+            "تاريخ مندوب الاستشاري",
+            "تاريخ ممثل PDC"
+          ],
+          "signatures": [
+            "مندوب المقاول",
+            "مندوب الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [],
+          "project_label": "الشركة السعودية للكهرباء",
+          "notes": [
+            "النص التوضيحي المطبوع يفيد بأن عدم اختيار «لا» يعني انتهاء كامل أعمال التركيبات بما فيها تركيب العداد وإمكان استفادة المشترك من الخدمة بعد إنهاء إجراءات العزل الحراري؛ أجزاء من النص مستخرجة OCR مع تشوهات."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "إجابات المعايير وملاحظاتها والتوقيعات والتواريخ"
+          ],
+          "shared_data_candidates": [
+            "رقم الطلب ورقم مصدر التغذية يخصان نموذج الإنهاء المحدد، ولا يُدمجان مع حقول نماذج أخرى."
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p10.json"
+        },
+        {
+          "id": "meters-p11",
+          "page": 11,
+          "name": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "printed_title": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "classification": "نموذج مستقل",
+          "purpose": "متابعة الالتزام بمتطلبات الموقع والحفر والسلامة عبر 13 بندًا بنعم/لا.",
+          "source_page_asset": "./templates/meters/page-11.pdf",
+          "fields": [
+            "الإدارة (Dep.name)",
+            "الدائرة (Div.name)",
+            "رقم أمر العمل (Order name)",
+            "اسم المقاول (Contractor name)",
+            "م (S.N)",
+            "الوصف (Description)",
+            "نعم (Yes)",
+            "لا (No)",
+            "ممثل الاستشاري والتوقيع",
+            "ممثل شركة PDC والتوقيع"
+          ],
+          "criteria": [
+            "EXCAVATION DONE AS PER SPECIFICATIONS / تمت الحفريات وفق المواصفات الفنية.",
+            "WORKSITE SECURED PROPERLY / تم تسوير الموقع بحواجز الحماية حسب مواصفات الشركة.",
+            "CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE / توجد لوحة معدنية موضحاً عليها شعار الشركة واسم المقاول وصورة من فسح العمل.",
+            "BACKFILL MATERIAL AVAILABLE AT SITE / توجد مواد الدفان المطلوبة في الموقع.",
+            "HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE / تم إزالة مخلفات الحفر من الموقع.",
+            "JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT) / جاهزية حفرة الوصلات مع وجود الخيمة (رش الماء، وعمق الحفر أسفل الكابل 25 سم إضافي).",
+            "LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES, GLOVES, ETC) / العمال مزودون بأدوات السلامة الشخصية (قبعات، أحذية، قفازات، إلخ).",
+            "CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE / العمال يرتدون الزي الموحد.",
+            "LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED / إحاطة الحفريات بالشوارع الرئيسية بالإنارة المطلوبة.",
+            "DANGER SIGNS POSTED AT REQUIRED PLACES / وجود لوحات التحذير حسب نوع العمل وفي المكان المطلوب.",
+            "SUBSTATION DOOR AT WORKSITE LOCKED / تم إغلاق باب المحطة المطلوب العمل عليها وقفله بعد الانتهاء من العمل.",
+            "WORK SCHEDULE FOLLOWED / الالتزام بمواعيد برنامج العمل.",
+            "JOINTER CERTIFICATES VALID / بطاقات التعميد (اللحام) سارية المفعول."
+          ],
+          "options": [
+            "نعم (Yes) / لا (No) لكل بند"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [],
+          "project_label": "إدارة كهرباء الرياض؛ دائرة التخطيط والإنشاءات - الشرق",
+          "notes": [
+            "ترقيم البنود في النص المستخرج يتضمن تكرار الرقم 9 وإغفال/اضطراب أرقام؛ البنود ذاتها مدرجة وفق ترتيب الصفحة دون تصحيح الترقيم."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم أمر العمل، المقاول، نتيجة كل بند"
+          ],
+          "shared_data_candidates": [
+            "الإدارة والدائرة المطبوعة: الرياض / التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v2/meters-p11.json",
+          "active": false
+        }
+      ],
+      "collection_uncertainties": [
+        "الصفحة 1: خانات التقييم تظهر مشوشة OCR؛ نقلت بند «لا ينطبق» بحذر ولم أفترض خيارات إضافية.",
+        "الصفحة 1: لفظ معيار مسافة الخطوط الهوائية مشوه جزئيًا في النص المستخرج.",
+        "الصفحة 7: بعض حقول الرأس والجهة/القسم مشوشة؛ لا يمكن الجزم بقراءة بعضها عبر OCR.",
+        "الصفحة 9: بعض أوصاف الأعمال ذات المصطلحات الفنية لا تُقرأ بثقة من استخراج النص؛ تمت الإشارة إلى ذلك في الملاحظات وعدم الجزم بالألفاظ الملتبسة.",
+        "الصفحة 10: أجزاء من عنوان الإجراء والنص التوضيحي شديدة التشوه OCR، فيما رقم الإجراء (190) والعنوان العام مقروءان.",
+        "الصفحة 11: أرقام البنود في النسخة المستخرجة متكررة/غير متسلسلة بوضوح؛ النصوص مرتبة بحسب ظهورها دون تصحيح رسمي.",
+        "لا توجد صفحة غلاف أو فاصل أو صفحة فارغة ظاهرة؛ جميع الصفحات الإحدى عشرة تحتوي نماذج مختلفة."
+      ]
+    },
+    {
+      "id": "stations",
+      "name": "5- نماذج المحطات",
+      "page_count": 12,
+      "page_range": "1-12",
+      "forms": [
+        {
+          "id": "stations-p02",
+          "page": 2,
+          "name": "بطاقة تسليم الموقع للمقاول (SITE INSPECTION CARD)",
+          "printed_title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "classification": "نموذج مستقل",
+          "purpose": "توثيق معاينة/تسليم موقع المقاول وملاحظات الزيارة وتوقيعات الأطراف.",
+          "source_page_asset": "./templates/stations/page-2.pdf",
+          "fields": [
+            "Div.",
+            "الإدارة/الدائرة والقسم",
+            "رقم المغذي (FEEDER NO)",
+            "الموقع (LOCATION)",
+            "رقم أمر العمل (WORK ORDER NO.)",
+            "الاستشاري (CONSULTANT)",
+            "المقاول (CONTRACTOR)",
+            "تاريخ زيارة الموقع (SITE VISIT DATE)",
+            "التاريخ (Date)",
+            "الوقت (Time)",
+            "الملاحظات (Remarks)",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل المقاول",
+            "اسم ممثل شركة الكهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "تاريخ زيارة الموقع",
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل المقاول",
+            "ممثل شركة PDC"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "دائرة التخطيط والإنشاءات - الشرق؛ الرياض؛ إدارة كهرباء",
+          "notes": [
+            "ملاحظة مطبوعة: حسب شروط العقد، الكشف على الموقع مسؤولية المقاول، ويجب توقيع النموذج من قبل الاستشاري/المقاول في حالة عدم وجود ملاحظات تعيق التنفيذ."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "الموقع",
+            "رقم المغذي",
+            "رقم أمر العمل",
+            "تاريخ الزيارة",
+            "الملاحظات",
+            "أسماء وتواقيع الممثلين"
+          ],
+          "shared_data_candidates": [
+            "الإدارة/الدائرة: الرياض، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p02.json"
+        },
+        {
+          "id": "stations-p01",
+          "page": 1,
+          "name": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "printed_title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "classification": "نموذج مستقل",
+          "purpose": "تقييم التزام وسلامة موقع العمل عبر قائمة فحص نعم/لا وملاحظات.",
+          "source_page_asset": "./templates/stations/page-1.pdf",
+          "fields": [
+            "رقم تصريح العمل",
+            "رقم المشروع",
+            "اسم المفتش/الاستشاري",
+            "الوقت",
+            "التاريخ",
+            "وصف العمل",
+            "المقاول",
+            "البند",
+            "التقييم",
+            "ملاحظات",
+            "اسم ممثل الاستشاري",
+            "اسم ممثل شركة PDC",
+            "التوقيع"
+          ],
+          "criteria": [
+            "بطاقة التعميد والتأهيل متواجدة مع الموظف في موقع العمل لجميع الفئات (مصدر – مستلم – عامل مشارك) وسارية المفعول؛ هل يوجد نموذج فريق العمل للمقاول؛ إجراءات العمل الآمن متوفرة بموقع العمل باللغة التي يفهمها العاملون؛ تقييم المخاطر متوفر بموقع العمل باللغة التي يفهمها العاملون؛ اجتماع ما قبل البدء في العمل (tool box talk) وموقع من جميع العاملين بالموقع؛ هل يوجد أجهزة فحص للتأكد من العزل؛ تصريح العمل موجود بموقع العمل ومكتمل بالشكل الصحيح؛ الالتزام بنظام إقفال السلامة المعتمدة بالشركة؛ الالتزام بالبطاقات التحذيرية؛ الالتزام بمسافة الخلوص الآمنة للخطوط الهوائية؛ المستلم موجود بموقع العمل؛ ارتداء ملابس الحماية من السقوط (حزام السلامة)؛ ارتداء ملابس ومهمات الوقاية الشخصية صالحة ومطابقة للمواصفات حسب طبيعة العمل المنفذ؛ استخدام عدد يدوية معزولة؛ الالتزام بتسجيل الحمل الأقصى الآمن على معدات السلامة؛ المركبات مطابقة لمواصفات الشركة؛ سلامة المركبات المستخدمة (إطارات، تهريب زيوت، نظافة، ترتيب...)؛ توفير طفايات حريق صالحة ومفحوصة؛ وجود (مسعف – مكافح حريق) مؤهل؛ توفير حقيبة إسعافات أولية كاملة؛ استخدام حواجز حماية سليمة؛ هل موقع اللوحات الإرشادية مناسب/على بعد مناسب من منطقة العمل؛ عدم التدخين بموقع العمل؛ وجود شعار الشركة على المعدات والمركبات؛ عدم إزالة المخلفات بعد الانتهاء من العمل؛ هل تمت إضافة معدات تأريض كافية على المعدة بعد العزل للحماية من الكهرباء الراجعة"
+          ],
+          "options": [
+            "نعم",
+            "لا",
+            "لا ينطبق (النص المطبوع مشوش جزئياً)"
+          ],
+          "date_time_fields": [
+            "التاريخ",
+            "الوقت"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة PDC"
+          ],
+          "stamps": [],
+          "project_label": "الرياض / التخطيط والإنشاءات - الشرق",
+          "notes": [
+            "عنوان رقم الصفحة والنص الصغير مشوشان جزئياً؛ لا يوجد رقم نموذج ظاهر."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم تصريح العمل",
+            "رقم المشروع",
+            "اسم المفتش",
+            "التاريخ والوقت",
+            "وصف العمل",
+            "المقاول",
+            "نتائج البنود",
+            "الملاحظات"
+          ],
+          "shared_data_candidates": [
+            "هوية المشروع/المنطقة: الرياض، التخطيط والإنشاءات - الشرق (مطبوعة في ترويسة الصفحة)"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p01.json"
+        },
+        {
+          "id": "stations-p03",
+          "page": 3,
+          "name": "برنامج العمل اليومي للمقاول (REPORT FOR CONTRACTOR DAILY)",
+          "printed_title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRACTOR DAILY",
+          "classification": "نموذج مستقل",
+          "purpose": "تسجيل برنامج/أنشطة المقاول اليومية وبيانات أوامر العمل.",
+          "source_page_asset": "./templates/stations/page-3.pdf",
+          "fields": [
+            "نوع العمل",
+            "المقاول",
+            "مهندس المقاول (CONT. ENG)",
+            "الجوال (Mobile)",
+            "التوقيع (Sign)",
+            "اليوم/التاريخ (DATE)",
+            "رقم أمر العمل (W/O NO.)",
+            "نوع أمر العمل (W/O Type)",
+            "الموقع (Location)",
+            "رقم المحطة (S/S NO.)",
+            "إجمالي طول الحفر (Exca. Length)",
+            "اسم الاستشاري (Consultant Name)",
+            "الوقت (Time)",
+            "وصف العمل (Job Description)",
+            "الاسم",
+            "التوقيع"
+          ],
+          "criteria": [],
+          "options": [
+            "Cable laying L V / H V – تمديد كابلات ض.ع/ض.م",
+            "Jointing termination L V / H V – توصيلات ض.ع/ض.م",
+            "Inside S/S work – أعمال داخل المحطة",
+            "Concreting – صب خرسانة",
+            "Equipment installation – تركيب معدات",
+            "New scheme site visiting – زيارة موقع أمر العمل",
+            "Excavation and other work – حفريات وأعمال أخرى"
+          ],
+          "date_time_fields": [
+            "التاريخ/اليوم",
+            "الوقت"
+          ],
+          "signatures": [
+            "الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "دائرة التخطيط والإنشاءات - الشرق؛ الرياض؛ إدارة كهرباء",
+          "notes": [
+            "النموذج يحمل الرمز FORM-SEC-02."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "أوامر العمل، المواقع، المحطات، وصف العمل، الوقت، الأطوال"
+          ],
+          "shared_data_candidates": [
+            "الترويسة: الرياض، إدارة كهرباء، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p03.json"
+        },
+        {
+          "id": "stations-p04",
+          "page": 4,
+          "name": "برنامج العمل اليومي للاستشاري (DAILY REPORT FOR CONSULTANT)",
+          "printed_title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "classification": "نموذج مستقل",
+          "purpose": "تقرير يومي عن حضور المفتشين وأعمال المواقع وأوامر العمل.",
+          "source_page_asset": "./templates/stations/page-4.pdf",
+          "fields": [
+            "اليوم (DAY)",
+            "التاريخ (DATE)",
+            "القسم (SECTION): PROJECTS / CUSTOMERS CON.",
+            "رقم أمر العمل (WORK ORDER NO.)",
+            "الموقع (LOCATION)",
+            "رقم المحطة (SUB. NO.)",
+            "المقاول (CONTRACTOR)",
+            "نوع العمل (WORK TYPE)",
+            "المفتش (INSPECTOR)",
+            "فترة التواجد (ATTEND. PERIOD)",
+            "اسم الاستشاري",
+            "المهندس المختص",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع",
+            "الختم"
+          ],
+          "criteria": [],
+          "options": [
+            "Cable laying L V / H V – تمديد كابلات ض.ع/ض.م",
+            "Jointing termination L V / H V – توصيلات ض.ع/ض.م",
+            "Inside S/S work – أعمال داخل المحطة",
+            "Concreting – صب خرسانة",
+            "Equipment installation – تركيب معدات",
+            "New scheme site visiting – زيارة موقع أمر العمل",
+            "Excavation and other work – حفريات وأعمال أخرى",
+            "PROJECTS",
+            "CUSTOMERS CON."
+          ],
+          "date_time_fields": [
+            "اليوم",
+            "التاريخ",
+            "فترة التواجد"
+          ],
+          "signatures": [
+            "الاستشاري",
+            "المهندس المختص",
+            "ممثل شركة PDC"
+          ],
+          "stamps": [
+            "ختم/ختم الاستشاري"
+          ],
+          "project_label": "دائرة التخطيط والإنشاءات - الشرق؛ الرياض؛ إدارة كهرباء",
+          "notes": [
+            "النموذج يحمل الرمز FORM-SEC-03؛ أحرف بعض العناوين العربية مشوشة في النص المستخرج."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "أوامر العمل والمواقع والمحطات والمقاول ونوع العمل والمفتش وفترة الحضور"
+          ],
+          "shared_data_candidates": [
+            "الترويسة: الرياض، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p04.json"
+        },
+        {
+          "id": "stations-p05",
+          "page": 5,
+          "name": "برنامج العمل الأسبوعي للمقاول (CONTRCTOR WEEKLY PROGRAM كما طبع بالإنجليزية)",
+          "printed_title": "برنامج العمل الأسبوعي للمقاول / CONTRACTOR WEEKLY PROGRAM",
+          "classification": "نموذج مستقل",
+          "purpose": "تخطيط برنامج المقاول الأسبوعي وتوثيق الأعمال المنفذة/المستلمة.",
+          "source_page_asset": "./templates/stations/page-5.pdf",
+          "fields": [
+            "اسم المقاول (Contractor)",
+            "مهندس المقاول (Cont. Eng.)",
+            "من تاريخ (From)",
+            "إلى تاريخ (To)",
+            "رقم (No.)",
+            "رقم أمر العمل (W.O #)",
+            "اليوم (Day)",
+            "التاريخ (Date)",
+            "الموقع (Location)",
+            "رقم المحطة (SUB NO.)",
+            "تاريخ التسليم للمقاول (RECEIVE DATE)",
+            "الطول (LENGTH)",
+            "وصف العمل (WORK DESCRIBTION)",
+            "ممثل الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "الاسم",
+            "التوقيع",
+            "الختم"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [
+            "من تاريخ",
+            "إلى تاريخ",
+            "اليوم",
+            "التاريخ",
+            "تاريخ التسليم للمقاول"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة PDC"
+          ],
+          "stamps": [
+            "ختم قرب حقول ممثل PDC"
+          ],
+          "project_label": "الرياض؛ إدارة كهرباء؛ دائرة التخطيط والإنشاءات - الشرق",
+          "notes": [
+            "النموذج يحمل الرمز FORM-SEC-04. العنوان الإنجليزي مطبوع بصيغة CONTRACTOR WEEKLY PROGRAM مع خطأ CONTRCTOR."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "بيانات كل أمر عمل وموقع ومحطة وتاريخ وطول ووصف"
+          ],
+          "shared_data_candidates": [
+            "الترويسة: الرياض، إدارة كهرباء، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p05.json"
+        },
+        {
+          "id": "stations-p06",
+          "page": 6,
+          "name": "قواعد المحطات (Substation Foundation)",
+          "printed_title": "قواعد المحطات / Substation Foundation",
+          "classification": "نموذج مستقل",
+          "purpose": "قائمة فحص تنفيذ قاعدة المحطة ومطابقتها لمتطلبات SEC.",
+          "source_page_asset": "./templates/stations/page-6.pdf",
+          "fields": [
+            "رقم أمر العمل (Order No.)",
+            "رقم المغذي (Feeder No.)",
+            "الموقع (Location)",
+            "المقاول (Contractor)",
+            "الرقم التسلسلي",
+            "الوصف/البيان (DESCRIPTION)",
+            "ملاحظات (إذا وجدت)",
+            "اسم مهندس الاستشاري",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "التوقيع"
+          ],
+          "criteria": [
+            "1. Is package unit location demarcation done by SEC and contractor surveyor?",
+            "In case of unavailability of profile please make sure of following:",
+            "2.1 Is excavation depth 80 cm?",
+            "2.2 Is excavated place leveled?",
+            "2.3 Is shuttering as per specification so as the level of foundation to be 30 cm more than municipality proposed level?",
+            "2.4 Is the foundation done as per SEC specification?",
+            "2.5 Is black bitumen paint for waterproofing applied?",
+            "2.6 Is contractor name engraved?"
+          ],
+          "options": [
+            "YES",
+            "NO",
+            "نعم",
+            "لا"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "مهندس الاستشاري",
+            "ممثل PDC"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "الرياض؛ دائرة التخطيط والإنشاءات - الشرق؛ إدارة كهرباء",
+          "notes": [
+            "النموذج يحمل الرمز FORM-SEC-06."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم أمر العمل",
+            "المغذي",
+            "الموقع",
+            "المقاول",
+            "نتائج الفحص",
+            "الملاحظات"
+          ],
+          "shared_data_candidates": [
+            "الترويسة: الرياض، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p06.json"
+        },
+        {
+          "id": "stations-p07",
+          "page": 7,
+          "name": "تأريض المحطات (Substation Earthing)",
+          "printed_title": "تأريض المحطات / Substation Earthing",
+          "classification": "نموذج مستقل",
+          "purpose": "فحص تركيب وربط وقياس تأريض المحطة.",
+          "source_page_asset": "./templates/stations/page-7.pdf",
+          "fields": [
+            "Div.",
+            "الموقع (Location)",
+            "رقم أمر العمل (Work Order No.)",
+            "المقاول (Contractor)",
+            "الرقم التسلسلي",
+            "الوصف (DESCRIPTION)",
+            "ملاحظات (إذا وجدت)",
+            "اسم مهندس الاستشاري",
+            "ممثل PDC",
+            "التوقيع"
+          ],
+          "criteria": [
+            "1. Is Earthing Rod depth 50 cm from ground level according to SEC standard?",
+            "2. Is Earth Rod properly drive?",
+            "3. Is Earth Rods interconnected properly?",
+            "4. Is Compaction around earth plate done properly?",
+            "5. Is Earthing value as per SEC standard (Less than 5 OHM)? (No water insert during the measurement)",
+            "6. Is Main Earthing Cable checked without any damage and without connector?",
+            "7. Are all equipment and doors interconnected with earthing?"
+          ],
+          "options": [
+            "YES",
+            "NO",
+            "نعم",
+            "لا"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "مهندس الاستشاري",
+            "ممثل PDC"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ الرياض؛ إدارة كهرباء",
+          "notes": [
+            "النموذج يحمل الرمز FORM-SEC-UG-08؛ عنوان العربية مستخلص جزئياً بسبب تداخل الحروف."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "الموقع",
+            "رقم أمر العمل",
+            "المقاول",
+            "قيم الفحص ونتائجه",
+            "الملاحظات"
+          ],
+          "shared_data_candidates": [
+            "الترويسة: الرياض، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p07.json"
+        },
+        {
+          "id": "stations-p08",
+          "page": 8,
+          "name": "فحص محطة التوزيع الفرعي والمعدات الكهربائية (Substation and Electrical Equipment inspection)",
+          "printed_title": "فحص محطة التوزيع الفرعي والمعدات الكهربائية / Substation and Electrical Equipment inspection",
+          "classification": "نموذج مستقل",
+          "purpose": "فحص محطة ومعدات كهربائية وفق أقسام الغرفة ومعدات الجهد المتوسط والمحول ولوحة الجهد المنخفض ومؤشر العطل الأرضي.",
+          "source_page_asset": "./templates/stations/page-8.pdf",
+          "fields": [
+            "دائرة (Div)",
+            "الإدارة (Dep)",
+            "المقاول (Contractor)",
+            "رقم أمر العمل (Work order No.)",
+            "الرقم التسلسلي",
+            "الوصف (DESCRIPTION)",
+            "ملاحظات (إذا وجدت)",
+            "اسم مهندس الاستشاري",
+            "التوقيع"
+          ],
+          "criteria": [
+            "1.0 Substation Room: 1.1 Is S/S Lighting installation satisfactory?; 1.2 Is S/S clean & clear of excess materials?; 1.3 Do all doors open & close without difficulty?; 1.4 Are all metal works grounded as in standard?; 1.5 Is company monogram & Substation number printed on door?; 1.6 Are guard barriers fitted per drawings?; 1.7 Is all cable entry holes (HV & LV) sealed?; 1.8 Are Padlocks fitted at all designated points?; 1.9 Are all cable trenches covered as in standard?; 1.10 Are all equipment numbers monograms and danger plates installed?",
+            "2.0 MV-RMU Switchgear: 2.1 Is RMU/Switch fixed level and security?; 2.2 Are Gas correct?; 2.3 Is it free from leaks?; 2.5 Are MV Switches numbered?; 2.6 Are MV Switch labeling accord to other S/S?; 2.8 Is mechanical operation correct?; 2.9 Is foundation damaged/cracked?",
+            "3.0 Transformers (package, subunit): 3.1 Is Oil level correct & no oil leak?; 3.2 Is LV neutral grounding as in standard?; 3.3 Does T/F primary & secondary voltage match SEC voltage Standard?; 3.4 Does temperature gauge been checked?; 3.5 Is foundation not damaged?",
+            "4.0 LV Panel: 4.1 Is panel installed level and securely?; 4.2 Are the LV cable correctly terminated?; 4.3 Are circuit numbers displayed correctly?; 4.4 Are danger plates/monograms mounted?; 4.5 Are level circuits fused correctly?; 4.6 Is LV neutral grounding as per?; 4.7 Is the foundation good?",
+            "5.0 Earth-Fault Indicator: 5.1 Is E.F.I correctly installed?; 5.2 Is E.F.I tested?"
+          ],
+          "options": [
+            "YES",
+            "NO",
+            "نعم",
+            "لا"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "مهندس الاستشاري",
+            "ممثل PDC"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "الرياض؛ دائرة التخطيط والإنشاءات - الشرق؛ إدارة كهرباء",
+          "notes": [
+            "تسلسل الترقيم المطبوع لبعض بنود MV-RMU غير متصل (مثل 2.3 ثم 2.5، و2.6 ثم 2.8)؛ أدرجت البنود الظاهرة فقط دون استكمال أو تصحيح.",
+            "قراءة ترقيم العربية في بعض البنود معكوسة/مشوشة؛ المرجع الأوضح هو الترقيم الإنجليزي."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "المقاول",
+            "رقم أمر العمل",
+            "نتائج كل بند",
+            "الملاحظات"
+          ],
+          "shared_data_candidates": [
+            "الترويسة: الرياض، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p08.json"
+        },
+        {
+          "id": "stations-p09",
+          "page": 9,
+          "name": "وصلات لحام + وصلات نهاية (Splicing / Termination)",
+          "printed_title": "وصلات لحام + وصلات نهاية / (Splicing / Termination)",
+          "classification": "نموذج مستقل",
+          "purpose": "فحص خطوات تنفيذ وصلات اللحام والنهايات الكهربائية.",
+          "source_page_asset": "./templates/stations/page-9.pdf",
+          "fields": [
+            "المقاول",
+            "رقم أمر العمل",
+            "A. SPLICING: Link",
+            "B. Termination: Equipment No.",
+            "الرقم التسلسلي",
+            "الوصف",
+            "ملاحظات (إذا وجدت)",
+            "اسم مهندس الاستشاري",
+            "ممثل PDC",
+            "التوقيع"
+          ],
+          "criteria": [
+            "A. SPLICING: 1 Is Jointer Certificate valid?; 2 Joint bay acceptable?; 3 Tent provided acceptable?; 4 Cable set right?; 5 All measurements as per specifications?; 6 Removal of oversheath armor alright?; 7 Semicon removed properly?; 8 Semicon paint have applied?; 9 Sleeves crimped alright?; 10 All tubes shrunk as per specifications?; 11 All ground connections made properly?; 12 Outer cover shrunk properly?; 13 Is splicing I.D. fixed?; 14 Trench backfilled properly?",
+            "B. Termination: 1 Cable set up properly?; 2 Oversheath armour removed properly?; 3 Semico removed properly?; 4 Semicon paint have applied?; 6 All tubes shrunk as per specifications?; 7 Bushing cleaned properly?; 8 All connections tight and proper?; 9 Boots shrunk properly?; 10 Is termination I.D. fixed?; 11 Ground connection made properly?; 12 Has phase rotation been checked?; 13 Cover closed under supervision?"
+          ],
+          "options": [
+            "YES",
+            "NO",
+            "نعم",
+            "لا"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "مهندس الاستشاري",
+            "ممثل PDC"
+          ],
+          "stamps": [],
+          "project_label": "الرياض؛ دائرة التخطيط والإنشاءات - الشرق؛ إدارة كهرباء",
+          "notes": [
+            "الرمز FORM-SEC-UG-10. في قسم Termination يظهر ترقيم إنجليزي فيه قفزات، والعربي مرقم 1–12؛ حفظت نص البنود حسب الظاهر دون تصحيح."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "المقاول وأمر العمل والرابط/رقم المعدة ونتائج البنود والملاحظات"
+          ],
+          "shared_data_candidates": [
+            "الترويسة: الرياض، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p09.json"
+        },
+        {
+          "id": "stations-p10",
+          "page": 10,
+          "name": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "printed_title": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "classification": "نموذج مستقل",
+          "purpose": "توثيق عمليات تفتيش السلامة والنتائج والتوصيات والإجراءات والردود.",
+          "source_page_asset": "./templates/stations/page-10.pdf",
+          "fields": [
+            "دائرة (Div.)",
+            "إدارة (Dep.)",
+            "رقم التقرير (Report Number)",
+            "تاريخ التقرير (Report Date)",
+            "المنطقة/المحطة/المنشأة (Area/Plant/Facility)",
+            "نوع التفتيش (Type of Inspection)",
+            "أعد التقرير (Prepared By)",
+            "فريق التفتيش (Inspection Team)",
+            "الجهة المرسل إليها التقرير (Sent To)",
+            "تاريخ رد الجهة (Response Date)",
+            "Safety Application in Site",
+            "Recommendations",
+            "Action Taken",
+            "ملاحظات (if any)",
+            "ممثل الاستشاري",
+            "ممثل PDC",
+            "التوقيع"
+          ],
+          "criteria": [
+            "أحداث تطبيق السلامة في الموقع (Safety Application in Site)؛ التوصيات (Recommendations)؛ الإجراء المتخذ (Action Taken)"
+          ],
+          "options": [
+            "مجدول (Scheduled)",
+            "غير مجدول (Unscheduled)"
+          ],
+          "date_time_fields": [
+            "تاريخ التقرير",
+            "تاريخ رد الجهة"
+          ],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل PDC"
+          ],
+          "stamps": [],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ الرياض؛ إدارة كهرباء",
+          "notes": [
+            "النموذج يحمل الرمز FORM-SEC-OH-22. توجد خمس خانات مرقمة لفريق التفتيش وستة أسطر لبيانات تطبيق السلامة/التوصيات/الإجراء."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم/تاريخ التقرير، المنطقة، نوع التفتيش، الفريق، الجهة والرد، البنود والإجراءات"
+          ],
+          "shared_data_candidates": [
+            "الترويسة: الرياض، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p10.json"
+        },
+        {
+          "id": "stations-p11",
+          "page": 11,
+          "name": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "printed_title": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "classification": "نموذج مستقل",
+          "purpose": "رصد مخالفات ومتطلبات حالة موقع العمل بنعم/لا.",
+          "source_page_asset": "./templates/stations/page-11.pdf",
+          "fields": [
+            "دائرة (Div.name)",
+            "إدارة (Dep.name)",
+            "رقم أمر العمل (Order name)",
+            "اسم المقاول (contractor name)",
+            "الرقم التسلسلي (S.N)",
+            "الوصف (Description)",
+            "ملاحظات/نعم/لا",
+            "ممثل الاستشاري",
+            "ممثل شركة PDC",
+            "التوقيع"
+          ],
+          "criteria": [
+            "1 EXCAVATION DONE AS PER SPECIFICATIONS؛ 2 WORKSITE SECURED PROPERLY؛ 3 CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE؛ 4 BACKFILL MATERIAL AVAILABLE AT SITE؛ 5 HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE؛ 9 JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT)؛ 7 LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES,GLOVES, ETC)؛ 8 CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE؛ 9 LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED؛ 10 DANGER SIGNS POSTED AT REQUIRED PLACES؛ 11 SUBSTATION DOOR AT WORKSITE LOCKED؛ 12 WORK SCHEDULE FOLLOWED؛ 13 JOINTER CERTIFICATES VALID"
+          ],
+          "options": [
+            "YES",
+            "NO",
+            "نعم",
+            "لا"
+          ],
+          "date_time_fields": [],
+          "signatures": [
+            "ممثل الاستشاري",
+            "ممثل شركة PDC"
+          ],
+          "stamps": [],
+          "project_label": "الرياض؛ دائرة التخطيط والإنشاءات - الشرق",
+          "notes": [
+            "الترقيم الظاهر يكرر الرقم 9 للبندين الخاصين بحفرة الوصلة وبإنارة الحفريات؛ لا تصحيح مفترض. يظهر ترتيب البنود كما هو مطبوع، بما فيه انتقال 5 إلى 9 ثم 7–13. الرمز غير ظاهر."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "أمر العمل، المقاول، نتائج البنود، الملاحظات والتوقيعات"
+          ],
+          "shared_data_candidates": [
+            "الترويسة: الرياض، التخطيط والإنشاءات - الشرق"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p11.json"
+        },
+        {
+          "id": "stations-p12",
+          "page": 12,
+          "name": "نموذج القياس (MEASUREMENT SHEET)",
+          "printed_title": "نموذج القياس (MEASUREMENT SHEET)",
+          "classification": "نموذج مستقل",
+          "purpose": "تسجيل قياسات الأعمال المنفذة بما فيها الحفر والأسفلت والبلاط والكابلات والتوصيلات والأعمال الأخرى.",
+          "source_page_asset": "./templates/stations/page-12.pdf",
+          "fields": [
+            "الإدارة",
+            "رقم المحطة",
+            "سعة القاطع الرئيسي",
+            "رقم الطلب",
+            "عدد العدادات",
+            "من نقطة ... إلى نقطة...",
+            "نوعية التربة (SOIL CLASS.)",
+            "العرض (WIDTH)",
+            "الطول (LENGTH)",
+            "العمق (DEPTH)",
+            "قياسات الحفريات (EXCAVATION)",
+            "قياسات الإسفلت (ASPHALT)",
+            "قياسات البلاط/الأرضيات (TILES)",
+            "تمديد مواسير R.C. PIPE",
+            "وصلات HV/LV JOINTS",
+            "قياس الكابلات: مقاس الكابلات، طول الكابل بالحفرية، الطول داخل الوصلة، LOOP، TOTAL",
+            "تمديد الكابل (CABLE LAYING): كشف وتمديد، RELAY، MARKER TAPE، TERMINATION، INSULATED E/C، EARTH ROD",
+            "ملاحظات وتركيبات وأعمال أخرى (CONS. & OTHER WORKS)",
+            "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+            "اسم مهندس الاستشاري",
+            "اسم مندوب المقاول",
+            "التوقيع"
+          ],
+          "criteria": [],
+          "options": [],
+          "date_time_fields": [],
+          "signatures": [
+            "مهندس الاستشاري",
+            "مندوب المقاول",
+            "ممثل PDC"
+          ],
+          "stamps": [
+            "ختم الاستشاري"
+          ],
+          "project_label": "التخطيط والإنشاءات - الشرق؛ الرياض",
+          "notes": [
+            "الرمز SEC-FORM-28. الصفحة نموذج قياس جدولي ممتد؛ لا يظهر عنوان مستقل لكل قياس خارج التصنيفات والحقول المذكورة."
+          ],
+          "uncertainties": [],
+          "per_record_fields": [
+            "رقم المحطة والطلب، المسار، أنواع وكميات القياس، القياسات، الأعمال والتواقيع"
+          ],
+          "shared_data_candidates": [
+            "الإدارة/المنطقة: التخطيط والإنشاءات - الشرق، الرياض"
+          ],
+          "overlay_asset": "./catalog/overlays/normalized-v3/stations/stations-p12.json"
+        }
+      ],
+      "collection_uncertainties": [
+        "الصفحة 1: تسمية خيار التقييم الأخير مشوشة جزئياً؛ لم تُستبدل بخيار مستنتج.",
+        "الصفحة 8: بعض النصوص العربية وأرقام البنود مشوشة/معكوسة في الاستخراج؛ أدرجت نص المعايير الإنجليزية الواضح فقط.",
+        "الصفحة 9: توجد فروق ترقيم بين النسخة الإنجليزية والعربية في قسم النهايات؛ لا يمكن الجزم هل هي أخطاء طباعة أم OCR.",
+        "الصفحة 11: ترقيم البنود يقفز ويتكرر ظاهرياً؛ تم الإبقاء عليه كما هو دون توحيد.",
+        "الصفحة 12: بعض الخانات العربية مقلوبة/مشوشة في الاستخراج، وقياسات النموذج معروضة كجدول متعدد الصفوف لا كحقول منفصلة واضحة."
+      ]
+    }
+  ]
+}

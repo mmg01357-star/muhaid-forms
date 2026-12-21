@@ -1,0 +1,533 @@
+{
+  "schema_version": 3,
+  "id": "ops-maintenance-p04",
+  "name": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+  "page": 4,
+  "coordinate_system": {
+    "width": 993,
+    "height": 1404,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "day",
+      "label_ar": "اليوم",
+      "type": "text",
+      "box": [
+        115,
+        185,
+        475,
+        246
+      ],
+      "confidence": 0.97,
+      "derived": "weekday-ar",
+      "writable": true
+    },
+    {
+      "id": "date",
+      "label_ar": "التاريخ",
+      "type": "date",
+      "box": [
+        358,
+        273,
+        476,
+        294
+      ],
+      "render_segments": [
+        {
+          "value": "year_suffix",
+          "box": [
+            359,
+            273,
+            387,
+            294
+          ]
+        },
+        {
+          "value": "month",
+          "box": [
+            396,
+            273,
+            429,
+            294
+          ]
+        },
+        {
+          "value": "day",
+          "box": [
+            442,
+            273,
+            476,
+            294
+          ]
+        }
+      ],
+      "confidence": 0.95,
+      "writable": true
+    },
+    {
+      "id": "section_projects",
+      "label_ar": "المشاريع / PROJECTS",
+      "type": "checkbox",
+      "box": [
+        824,
+        209,
+        834,
+        218
+      ],
+      "render_boxes": [
+        [
+          824,
+          209,
+          834,
+          218
+        ],
+        [
+          746,
+          281,
+          753,
+          288
+        ]
+      ],
+      "confidence": 0.98,
+      "writable": true
+    },
+    {
+      "id": "section_customers",
+      "label_ar": "توصيلات المشتركين / CUSTOMERS CON.",
+      "type": "checkbox",
+      "box": [
+        735,
+        209,
+        744,
+        218
+      ],
+      "render_boxes": [
+        [
+          735,
+          209,
+          744,
+          218
+        ],
+        [
+          870,
+          281,
+          877,
+          288
+        ]
+      ],
+      "confidence": 0.98,
+      "writable": true
+    },
+    {
+      "id": "attendance-period",
+      "label_ar": "فترة التواجد (ATTEND. PERIOD)",
+      "type": "text",
+      "box": [
+        55,
+        611,
+        206,
+        954
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "inspector",
+      "label_ar": "المفتش (INSPECTOR)",
+      "type": "text",
+      "box": [
+        208,
+        611,
+        335,
+        954
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "work-type",
+      "label_ar": "نوع العمل (WORK TYPE)",
+      "type": "text",
+      "box": [
+        337,
+        611,
+        419,
+        954
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "contractor",
+      "label_ar": "المقاول (CONTRACTOR)",
+      "type": "text",
+      "box": [
+        421,
+        611,
+        539,
+        954
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "sub-no",
+      "label_ar": "رقم المحطة (SUB. NO.)",
+      "type": "text",
+      "box": [
+        541,
+        611,
+        631,
+        954
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "location",
+      "label_ar": "الموقع (LOCATION)",
+      "type": "text",
+      "box": [
+        633,
+        611,
+        713,
+        954
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "work-order-no",
+      "label_ar": "رقم أمر العمل (WORK ORDER NO.)",
+      "type": "text",
+      "box": [
+        715,
+        611,
+        890,
+        954
+      ],
+      "confidence": 0.98,
+      "writable": false
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": 1,
+      "label": "تمديد كابلات ض.ع / ض.م. (Cable laying L V / H V)",
+      "options": []
+    },
+    {
+      "printed_index": 2,
+      "label": "توصيلات ض.ع / ض.م. (Jointing termination L V / H V)",
+      "options": []
+    },
+    {
+      "printed_index": 3,
+      "label": "أعمال داخل المحطة (Inside S/S work)",
+      "options": []
+    },
+    {
+      "printed_index": 4,
+      "label": "صب خرسانة (Concreting)",
+      "options": []
+    },
+    {
+      "printed_index": 5,
+      "label": "تركيب معدات (Equipment installation)",
+      "options": []
+    },
+    {
+      "printed_index": 6,
+      "label": "زيارة موقع أمر العمل (New scheme site visiting)",
+      "options": []
+    },
+    {
+      "printed_index": 7,
+      "label": "حفريات وأعمال أخرى (Excavation and other work)",
+      "options": []
+    }
+  ],
+  "tables": [
+    {
+      "id": "daily-work-orders",
+      "label": "بيانات أوامر العمل اليومية",
+      "columns": [
+        {
+          "id": "attendance-period",
+          "label": "فترة التواجد (ATTEND. PERIOD)",
+          "box": [
+            54,
+            611,
+            207,
+            955
+          ],
+          "writable": true,
+          "confidence": 0.98
+        },
+        {
+          "id": "inspector",
+          "label": "المفتش (INSPECTOR)",
+          "box": [
+            207,
+            611,
+            336,
+            955
+          ],
+          "writable": true,
+          "confidence": 0.98
+        },
+        {
+          "id": "work-type",
+          "label": "نوع العمل (WORK TYPE)",
+          "box": [
+            336,
+            611,
+            420,
+            955
+          ],
+          "writable": true,
+          "confidence": 0.98
+        },
+        {
+          "id": "contractor",
+          "label": "المقاول (CONTRACTOR)",
+          "box": [
+            420,
+            611,
+            540,
+            955
+          ],
+          "writable": true,
+          "confidence": 0.98
+        },
+        {
+          "id": "sub-no",
+          "label": "رقم المحطة (SUB. NO.)",
+          "box": [
+            540,
+            611,
+            632,
+            955
+          ],
+          "writable": true,
+          "confidence": 0.98
+        },
+        {
+          "id": "location",
+          "label": "الموقع (LOCATION)",
+          "box": [
+            632,
+            611,
+            714,
+            955
+          ],
+          "writable": true,
+          "confidence": 0.98
+        },
+        {
+          "id": "work-order-no",
+          "label": "رقم أمر العمل (WORK ORDER NO.)",
+          "box": [
+            714,
+            611,
+            891,
+            955
+          ],
+          "writable": true,
+          "confidence": 0.98
+        },
+        {
+          "id": "printed-index",
+          "label": "م",
+          "box": [
+            891,
+            611,
+            938,
+            955
+          ],
+          "writable": false
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            54,
+            611,
+            938,
+            649
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            54,
+            649,
+            938,
+            687
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            54,
+            687,
+            938,
+            726
+          ]
+        },
+        {
+          "index": 4,
+          "box": [
+            54,
+            726,
+            938,
+            764
+          ]
+        },
+        {
+          "index": 5,
+          "box": [
+            54,
+            764,
+            938,
+            802
+          ]
+        },
+        {
+          "index": 6,
+          "box": [
+            54,
+            802,
+            938,
+            840
+          ]
+        },
+        {
+          "index": 7,
+          "box": [
+            54,
+            840,
+            938,
+            879
+          ]
+        },
+        {
+          "index": 8,
+          "box": [
+            54,
+            879,
+            938,
+            917
+          ]
+        },
+        {
+          "index": 9,
+          "box": [
+            54,
+            917,
+            938,
+            955
+          ]
+        }
+      ]
+    }
+  ],
+  "activity_choices": {
+    "field_id": "daily_work_activities",
+    "label": "أنشطة العمل اليومية",
+    "selection": "multiple",
+    "overlay_note": "تُعرض الأنشطة السبعة كخيارات مستقلة؛ عند اختيار النشاط تُرسم علامة صح زرقاء في المساحة البيضاء يسار وصفه العربي في PDF.",
+    "options": [
+      { "value": "activity_1", "label": "تمديد كابلات ض.ع / ض.م. (Cable laying L V / H V)", "box": [548, 327, 620, 351] },
+      { "value": "activity_2", "label": "توصيلات ض.ع / ض.م. (Jointing termination L V / H V)", "box": [548, 356, 620, 380] },
+      { "value": "activity_3", "label": "أعمال داخل المحطة (Inside S/S work)", "box": [548, 385, 620, 409] },
+      { "value": "activity_4", "label": "صب خرسانة (Concreting)", "box": [548, 414, 620, 438] },
+      { "value": "activity_5", "label": "تركيب معدات (Equipment installation)", "box": [548, 443, 620, 467] },
+      { "value": "activity_6", "label": "زيارة موقع أمر العمل (New scheme site visiting)", "box": [548, 472, 620, 496] },
+      { "value": "activity_7", "label": "حفريات وأعمال أخرى (Excavation and other work)", "box": [548, 501, 620, 525] }
+    ]
+  },
+  "signatures": [
+    {
+      "id": "consultant-specialist-engineer",
+      "label": "المهندس المختص",
+      "name_box": [
+        430,
+        1092,
+        770,
+        1164
+      ],
+      "name_writable": true,
+      "signature_box": [
+        60,
+        1092,
+        350,
+        1164
+      ],
+      "signature_writable": true
+    },
+    {
+      "id": "pdc-representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_box": [
+        430,
+        1172,
+        720,
+        1227
+      ],
+      "name_writable": true,
+      "signature_box": [
+        70,
+        1172,
+        350,
+        1227
+      ],
+      "signature_writable": true
+    }
+  ],
+  "project_label": {
+    "text": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      111,
+      973,
+      282,
+      1077
+    ]
+  },
+  "unresolved": [
+    {
+      "label": "المشروع/الإدارة: الرياض وعمليات وصيانة الشرق",
+      "reason": "النص الأزرق ظاهر في ترويسة مقسمة ومحاذٍ لتسميات أخرى؛ لا يمكن تمييز صندوق استبدال خالٍ دون المساس بالنص المطبوع، لذلك لا يُحدد صندوق ولا يُسمح بالاستبدال."
+    },
+    {
+      "label": "خانة الختم المطبوعة",
+      "reason": "الختم مرئي مطبوعًا داخل الخانة أسفل يسار الجدول ويُحفظ كما هو؛ لا تُنشأ مساحة لإضافة ختم آخر ولا يُغطى الختم."
+    },
+    {
+      "label": "تسمية المشروع",
+      "reason": "لم تُعاير منطقة الاستبدال لهذه النسخة المطبوعة؛ سيبقى النص الأصلي كما هو."
+    },
+    {
+      "label": "مواضع عُطّلت وفق المراجعة البصرية",
+      "reason": "عُطّلت العناصر غير الآمنة أو غير المعايرة المحددة في تقرير المراجعة؛ لم تُغيّر إحداثيات الصفحة أو PDF الأصلي أو الختم."
+    }
+  ],
+  "source_page_asset": "./templates/ops-maintenance/page-4.pdf",
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/ops-maintenance.md#page-4-activities-pdc-follow-up-2026-12-16",
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/ops-maintenance.md",
+    "fields": [],
+    "signatures": {},
+    "criteria": []
+  }
+}

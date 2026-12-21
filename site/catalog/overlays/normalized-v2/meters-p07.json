@@ -1,0 +1,607 @@
+{
+  "schema_version": 2,
+  "id": "meters-p07",
+  "name": "نموذج إجراء رقم (200) إدخال بيانات العدادات",
+  "page": 7,
+  "coordinate_system": {
+    "width": 1404,
+    "height": 993,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "request_number",
+      "label_ar": "رقم الطلب",
+      "type": "text",
+      "box": [
+        1145,
+        140,
+        1298,
+        159
+      ],
+      "confidence": 0.94,
+      "writable": true,
+      "shared_key": "workOrders"
+    },
+    {
+      "id": "station_number",
+      "label_ar": "رقم المحطة",
+      "type": "text",
+      "box": [
+        734,
+        140,
+        1080,
+        159
+      ],
+      "confidence": 0.94,
+      "writable": true,
+      "auto_source": [
+        {
+          "form_id": "meters-p05",
+          "table_id": "weekly_work_schedule",
+          "column_id": "sub_no",
+          "row_index": 1
+        },
+        {
+          "form_id": "meters-p04",
+          "table_id": "daily-work-orders",
+          "column_id": "sub-no",
+          "row_index": 1
+        },
+        {
+          "form_id": "meters-p03",
+          "table_id": "daily_work_orders",
+          "column_id": "substation_number",
+          "row_index": 1
+        }
+      ]
+    },
+    {
+      "id": "meter_count",
+      "label_ar": "عدد العدادات",
+      "type": "text",
+      "box": [
+        508,
+        140,
+        660,
+        159
+      ],
+      "confidence": 0.94,
+      "writable": true
+    },
+    {
+      "id": "feeder_number",
+      "label_ar": "رقم المغذي",
+      "type": "text",
+      "box": [
+        348,
+        141,
+        446,
+        159
+      ],
+      "confidence": 0.94,
+      "writable": true,
+      "auto_source": [
+        {
+          "form_id": "meters-p02",
+          "field_id": "feeder_no"
+        }
+      ]
+    },
+    {
+      "id": "main_breaker_capacity",
+      "label_ar": "سعة القاطع الرئيسي",
+      "type": "text",
+      "box": [
+        48,
+        141,
+        249,
+        159
+      ],
+      "confidence": 0.94,
+      "writable": true
+    },
+    {
+      "id": "contractor_sign_date",
+      "label_ar": "تاريخ توقيع مندوب المقاول",
+      "type": "date",
+      "box": [
+        90,
+        790,
+        388,
+        818
+      ],
+      "confidence": 0.96,
+      "writable": true,
+      "shared_key": "visitDate"
+    },
+    {
+      "id": "consultant_sign_date",
+      "label_ar": "تاريخ توقيع الاستشاري",
+      "type": "date",
+      "box": [
+        90,
+        836,
+        388,
+        864
+      ],
+      "confidence": 0.96,
+      "writable": true,
+      "shared_key": "visitDate"
+    },
+    {
+      "id": "pdc_sign_date",
+      "label_ar": "تاريخ توقيع ممثل PDC",
+      "type": "date",
+      "box": [
+        90,
+        882,
+        388,
+        910
+      ],
+      "confidence": 0.94,
+      "writable": true
+    },
+    {
+      "id": "data_entry_name",
+      "label_ar": "اسم مدخل البيانات على النظام",
+      "type": "text",
+      "box": [
+        742,
+        928,
+        1146,
+        955
+      ],
+      "confidence": 0.96,
+      "writable": true
+    },
+    {
+      "id": "data_entry_employee_number",
+      "label_ar": "الرقم الوظيفي لمدخل البيانات",
+      "type": "text",
+      "box": [
+        516,
+        928,
+        651,
+        955
+      ],
+      "confidence": 0.96,
+      "writable": true
+    },
+    {
+      "id": "data_entry_date",
+      "label_ar": "تاريخ إدخال البيانات",
+      "type": "date",
+      "box": [
+        127,
+        928,
+        282,
+        955
+      ],
+      "confidence": 0.94,
+      "writable": true
+    }
+  ],
+  "criteria": [],
+  "tables": [
+    {
+      "id": "meter_records",
+      "label": "بيانات العدادات",
+      "columns": [
+        {
+          "id": "serial",
+          "label": "م",
+          "box": [
+            1341,
+            254,
+            1364,
+            769
+          ],
+          "writable": false
+        },
+        {
+          "id": "request_type",
+          "label": "نوع الطلب",
+          "box": [
+            1266,
+            254,
+            1339,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "subscription_number",
+          "label": "رقم الاشتراك",
+          "box": [
+            1150,
+            254,
+            1264,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "location_type",
+          "label": "نوع المكان",
+          "box": [
+            1089,
+            254,
+            1148,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "previous_capacity",
+          "label": "السعة السابقة",
+          "box": [
+            1028,
+            254,
+            1087,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "approved_capacity",
+          "label": "السعة المعتمدة",
+          "box": [
+            968,
+            254,
+            1026,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "meter_number",
+          "label": "رقم العداد",
+          "box": [
+            739,
+            254,
+            966,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "meter_power_capacity",
+          "label": "سعة «قوة» العداد",
+          "box": [
+            693,
+            254,
+            737,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "digit_count",
+          "label": "عدد الخانات",
+          "box": [
+            655,
+            254,
+            691,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "installation_reading",
+          "label": "القراءة عند التركيب",
+          "box": [
+            610,
+            254,
+            653,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "previous_removal_reading",
+          "label": "قراءة الخلع السابقة",
+          "box": [
+            513,
+            254,
+            608,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "voltage",
+          "label": "الجهد",
+          "box": [
+            452,
+            254,
+            511,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "current_transformer_capacity",
+          "label": "سعة محولات التيار",
+          "box": [
+            391,
+            254,
+            450,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "multiplication_factor",
+          "label": "معامل الضرب",
+          "box": [
+            353,
+            254,
+            389,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "breaker_number",
+          "label": "رقم القاطع",
+          "box": [
+            124,
+            254,
+            351,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "manufacturer_number",
+          "label": "رقم المصنع",
+          "box": [
+            86,
+            254,
+            122,
+            769
+          ],
+          "writable": true
+        },
+        {
+          "id": "manufacture_date",
+          "label": "تاريخ الصنع",
+          "box": [
+            49,
+            254,
+            84,
+            769
+          ],
+          "writable": true
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            48,
+            254,
+            1365,
+            286
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            48,
+            288,
+            1365,
+            320
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            48,
+            322,
+            1365,
+            355
+          ]
+        },
+        {
+          "index": 4,
+          "box": [
+            48,
+            357,
+            1365,
+            389
+          ]
+        },
+        {
+          "index": 5,
+          "box": [
+            48,
+            391,
+            1365,
+            424
+          ]
+        },
+        {
+          "index": 6,
+          "box": [
+            48,
+            426,
+            1365,
+            459
+          ]
+        },
+        {
+          "index": 7,
+          "box": [
+            48,
+            461,
+            1365,
+            493
+          ]
+        },
+        {
+          "index": 8,
+          "box": [
+            48,
+            495,
+            1365,
+            528
+          ]
+        },
+        {
+          "index": 9,
+          "box": [
+            48,
+            530,
+            1365,
+            562
+          ]
+        },
+        {
+          "index": 10,
+          "box": [
+            48,
+            564,
+            1365,
+            597
+          ]
+        },
+        {
+          "index": 11,
+          "box": [
+            48,
+            599,
+            1365,
+            631
+          ]
+        },
+        {
+          "index": 12,
+          "box": [
+            48,
+            633,
+            1365,
+            666
+          ]
+        },
+        {
+          "index": 13,
+          "box": [
+            48,
+            668,
+            1365,
+            701
+          ]
+        },
+        {
+          "index": 14,
+          "box": [
+            48,
+            703,
+            1365,
+            735
+          ]
+        },
+        {
+          "index": 15,
+          "box": [
+            48,
+            737,
+            1365,
+            769
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "contractor_representative",
+      "label": "اسم وتوقيع مندوب المقاول",
+      "name_box": [
+        742,
+        790,
+        1146,
+        818
+      ],
+      "signature_box": [
+        456,
+        790,
+        651,
+        818
+      ],
+      "signature_writable": true,
+      "name_writable": true
+    },
+    {
+      "id": "consultant",
+      "label": "اسم وتوقيع الاستشاري",
+      "name_box": [
+        742,
+        836,
+        1146,
+        864
+      ],
+      "signature_box": [
+        456,
+        836,
+        651,
+        864
+      ],
+      "signature_writable": true,
+      "name_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_box": [
+        742,
+        882,
+        1146,
+        910
+      ],
+      "signature_box": [
+        456,
+        882,
+        651,
+        910
+      ],
+      "signature_writable": true,
+      "name_writable": true
+    }
+  ],
+  "project_label": {
+    "text": "الرياض (نص مطبوع ثابت)",
+    "box": [
+      1230,
+      116,
+      1264,
+      132
+    ],
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true
+  },
+  "unresolved": [
+    {
+      "label": "توقيع مدخل البيانات",
+      "reason": "لا يُجمع ولا يُنشأ له عنصر إدخال وفق توجيه المالك؛ حقول الاسم والرقم الوظيفي والتاريخ في خلايا مستقلة مقاسة."
+    }
+  ],
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/meters.md",
+    "fields": [],
+    "signatures": {
+      "data_entry": [
+        "signature"
+      ]
+    },
+    "criteria": []
+  },
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/meters.md#page-7-follow-up-2026-12-15"
+}

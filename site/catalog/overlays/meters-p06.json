@@ -1,0 +1,317 @@
+{
+  "id": "meters-p06",
+  "name": "تركيب العداد (ج م) / نموذج تركيب عداد عادي (LV METER INSTALLATION)",
+  "page": 6,
+  "raster": {
+    "path": "/tmp/muhaid-pdf-raster-check/meters/original/page-06.png",
+    "width": 1020,
+    "height": 1320,
+    "coordinate_system": "pixel coordinates; origin top-left; x increases right, y increases down; rectangle format [x1,y1,x2,y2], x2/y2 exclusive"
+  },
+  "printed_text_policy": "Preserve all source wording, spelling, errors, item numbering, code and bilingual print; overlays are metadata only.",
+  "field_count": 14,
+  "fields": [
+    {
+      "key": "meter_type",
+      "label": "نوع العداد وخياراه المطبوعان: M/E METER أو CT METER",
+      "rect": [
+        0,
+        178,
+        979,
+        250
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "department_riyadh",
+      "label": "إدارة كهرباء: الرياض (مطبوع)",
+      "rect": [
+        511,
+        250,
+        969,
+        280
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "division_east_planning",
+      "label": "الدائرة: التخطيط والإنشاءات - الشرق (مطبوع)",
+      "rect": [
+        39,
+        250,
+        510,
+        280
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "location",
+      "label": "الموقع",
+      "rect": [
+        511,
+        281,
+        969,
+        312
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "work_order_no",
+      "label": "رقم أمر العمل / Work Order No.",
+      "rect": [
+        39,
+        281,
+        510,
+        344
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "contractor",
+      "label": "المقاول",
+      "rect": [
+        511,
+        312,
+        969,
+        344
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "serial_number",
+      "label": "رقم التسلسل / S.No.",
+      "rect": [
+        910,
+        345,
+        969,
+        860
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "description_english",
+      "label": "DESCRIPTION / المعايير الإنجليزية",
+      "rect": [
+        120,
+        345,
+        450,
+        860
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "yes_answer_column",
+      "label": "نعم / YES: خلايا الإجابة",
+      "rect": [
+        450,
+        374,
+        510,
+        860
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "no_answer_column",
+      "label": "لا / NO: خلايا الإجابة",
+      "rect": [
+        510,
+        374,
+        570,
+        860
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "description_arabic",
+      "label": "الوصف العربي",
+      "rect": [
+        571,
+        345,
+        910,
+        860
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "consultant_name_signature",
+      "label": "اسم الاستشاري والتوقيع والتاريخ",
+      "rect": [
+        511,
+        891,
+        969,
+        955
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "pdc_signature",
+      "label": "ممثل PDC / التوقيع",
+      "rect": [
+        39,
+        955,
+        969,
+        987
+      ],
+      "printed_or_answer_region": true
+    },
+    {
+      "key": "advisor_name_and_sign_comment",
+      "label": "Advisor name / Sign (ضمن التعليق المطبوع)",
+      "rect": [
+        39,
+        988,
+        969,
+        1051
+      ],
+      "printed_or_answer_region": true
+    }
+  ],
+  "criteria_count": 9,
+  "criteria": [
+    {
+      "index": 1,
+      "printed_text_en": "Meter/CT meter boxes are leveled at correct height and installed securely.",
+      "rect": [
+        39,
+        436,
+        969,
+        488
+      ]
+    },
+    {
+      "index": 2,
+      "printed_text_en": "Ground rod installed & connected to meter box/CT box as per standard.",
+      "rect": [
+        39,
+        488,
+        969,
+        539
+      ]
+    },
+    {
+      "index": 3,
+      "printed_text_en": "Customer ground wires are bonded with neutral.",
+      "rect": [
+        39,
+        539,
+        969,
+        591
+      ]
+    },
+    {
+      "index": 4,
+      "printed_text_en": "All cables and internal wiring of meter boxes/CT boxes are connected tightly.",
+      "rect": [
+        39,
+        591,
+        969,
+        643
+      ]
+    },
+    {
+      "index": 5,
+      "printed_text_en": "Plates for customer number / flat shop Nos/source of supply & CT meter tags are installed.",
+      "rect": [
+        39,
+        643,
+        969,
+        714
+      ]
+    },
+    {
+      "index": 6,
+      "printed_text_en": "Temporary KWH meter is removed.",
+      "rect": [
+        39,
+        714,
+        969,
+        745
+      ]
+    },
+    {
+      "index": 7,
+      "printed_text_en": "Phase rotation of SEC incomer is checked.",
+      "rect": [
+        39,
+        745,
+        969,
+        777
+      ]
+    },
+    {
+      "index": 8,
+      "printed_text_en": "M/F is completed.",
+      "rect": [
+        39,
+        777,
+        969,
+        808
+      ]
+    },
+    {
+      "index": 9,
+      "printed_text_en": "CT polarity and secondary wiring continuity are checked.",
+      "rect": [
+        39,
+        808,
+        969,
+        860
+      ]
+    }
+  ],
+  "signature_count": 2,
+  "signatures": [
+    {
+      "label": "الاستشاري: الاسم والتوقيع والتاريخ",
+      "rect": [
+        511,
+        891,
+        969,
+        955
+      ]
+    },
+    {
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): التوقيع",
+      "rect": [
+        39,
+        955,
+        969,
+        987
+      ]
+    }
+  ],
+  "project_label": {
+    "text": "إدارة كهرباء الرياض؛ دائرة التخطيط والإنشاءات - الشرق",
+    "rects": [
+      [
+        511,
+        250,
+        969,
+        280
+      ],
+      [
+        39,
+        250,
+        510,
+        280
+      ]
+    ],
+    "printed": true
+  },
+  "stamp": {
+    "present": true,
+    "preserved_as_is": true,
+    "description": "ختم الاستشاري مطبوع أسفل تسمية الختم في الشريط الأخير؛ لا إضافة أو محو أو تغطية.",
+    "rect": [
+      418,
+      1123,
+      594,
+      1228
+    ]
+  },
+  "validation_notes": [
+    "The 14 indexed fields and 9 criteria are represented; two signature groups are mapped.",
+    "Every rectangle is within 1020×1320. The preview uses thin outlines only and omits the stamp zone to keep its imprint unobscured.",
+    "No private data was entered."
+  ]
+}

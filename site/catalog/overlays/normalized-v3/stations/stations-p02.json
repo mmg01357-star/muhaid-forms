@@ -1,0 +1,287 @@
+{
+  "schema_version": 3,
+  "id": "stations-p02",
+  "name": "بطاقة تسليم الموقع للمقاول (SITE INSPECTION CARD)",
+  "page": 2,
+  "coordinate_system": {
+    "width": 993,
+    "height": 1404,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "feeder_no",
+      "label_ar": "رقم المغذي (FEEDER NO)",
+      "type": "text",
+      "box": [
+        55,
+        248,
+        412,
+        270
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "location",
+      "label_ar": "الموقع (LOCATION)",
+      "type": "text",
+      "box": [
+        416,
+        248,
+        657,
+        270
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "work_order_no",
+      "label_ar": "رقم أمر العمل (WORK ORDER NO.)",
+      "type": "text",
+      "box": [
+        661,
+        248,
+        937,
+        270
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "contractor",
+      "label_ar": "المقاول (CONTRACTOR)",
+      "type": "text",
+      "box": [
+        350,
+        315,
+        830,
+        341
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "site_visit_date",
+      "label_ar": "تاريخ زيارة الموقع (SITE VISIT DATE)",
+      "type": "date",
+      "box": [
+        55,
+        392,
+        800,
+        415
+      ],
+      "confidence": 0.94
+    }
+  ],
+  "criteria": [],
+  "tables": [
+    {
+      "id": "visit_log",
+      "label": "سجل الزيارة والملاحظات",
+      "columns": [
+        {
+          "id": "date",
+          "label": "التاريخ (Date)",
+          "box": [
+            54,
+            522,
+            206,
+            852
+          ],
+          "writable": true
+        },
+        {
+          "id": "time",
+          "label": "الوقت (Time)",
+          "box": [
+            207,
+            522,
+            310,
+            852
+          ],
+          "writable": true
+        },
+        {
+          "id": "remarks",
+          "label": "الملاحظات (Remarks)",
+          "box": [
+            311,
+            522,
+            720,
+            852
+          ],
+          "writable": true
+        },
+        {
+          "id": "contractor_consultant",
+          "label": "المقاول/الاستشاري",
+          "box": [
+            721,
+            522,
+            938,
+            852
+          ],
+          "writable": true
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            54,
+            522,
+            938,
+            563
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            54,
+            563,
+            938,
+            604
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            54,
+            604,
+            938,
+            645
+          ]
+        },
+        {
+          "index": 4,
+          "box": [
+            54,
+            645,
+            938,
+            686
+          ]
+        },
+        {
+          "index": 5,
+          "box": [
+            54,
+            686,
+            938,
+            727
+          ]
+        },
+        {
+          "index": 6,
+          "box": [
+            54,
+            727,
+            938,
+            769
+          ]
+        },
+        {
+          "index": 7,
+          "box": [
+            54,
+            769,
+            938,
+            811
+          ]
+        },
+        {
+          "index": 8,
+          "box": [
+            54,
+            811,
+            938,
+            852
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "consultant_rep",
+      "label": "اسم ممثل الاستشاري",
+      "name_writable": true,
+      "signature_writable": true,
+      "name_box": [
+        350,
+        974,
+        800,
+        1020
+      ],
+      "signature_box": [
+        55,
+        992,
+        297,
+        1020
+      ]
+    },
+    {
+      "id": "contractor_rep",
+      "label": "اسم ممثل المقاول",
+      "name_writable": true,
+      "signature_writable": true,
+      "name_box": [
+        350,
+        1022,
+        800,
+        1068
+      ],
+      "signature_box": [
+        55,
+        1040,
+        297,
+        1068
+      ]
+    },
+    {
+      "id": "pdc_rep",
+      "label": "اسم ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_writable": true,
+      "signature_writable": true,
+      "name_box": [
+        350,
+        1074,
+        600,
+        1111
+      ],
+      "signature_box": [
+        55,
+        1090,
+        280,
+        1112
+      ]
+    }
+  ],
+  "project_label": {
+    "text": "دائرة التخطيط والإنشاءات - الشرق؛ الرياض؛ إدارة كهرباء",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      196,
+      1142,
+      367,
+      1243
+    ]
+  },
+  "unresolved": [],
+  "source_page_asset": "./templates/stations/page-2.pdf",
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/stations.md#final-stations-closeout-2026-12-07",
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/stations.md",
+    "fields": [],
+    "signatures": {},
+    "criteria": []
+  },
+  "verification": {
+    "status": "PENDING_SOURCE_EXPORT",
+    "peer_source": "overhead-lines/overhead-lines-p02.json",
+    "stamp_pixels_changed": 0
+  }
+}

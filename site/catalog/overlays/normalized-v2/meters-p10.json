@@ -1,0 +1,636 @@
+{
+  "schema_version": 2,
+  "id": "meters-p10",
+  "name": "نموذج إجراء رقم (190) انتهاء التركيبات وإيصال الكهرباء لقاطع العداد",
+  "page": 10,
+  "coordinate_system": {
+    "width": 993,
+    "height": 1404,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "location",
+      "label_ar": "الموقع",
+      "type": "text",
+      "box": [
+        66,
+        272,
+        315,
+        305
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "request_number",
+      "label_ar": "رقم الطلب",
+      "type": "text",
+      "box": [
+        479,
+        272,
+        794,
+        305
+      ],
+      "confidence": 0.97,
+      "auto_source": [
+        {
+          "form_id": "meters-p07",
+          "field_id": "request_number"
+        }
+      ]
+    },
+    {
+      "id": "feed_source_number",
+      "label_ar": "رقم مصدر التغذية",
+      "type": "text",
+      "box": [
+        66,
+        307,
+        315,
+        341
+      ],
+      "confidence": 0.97,
+      "auto_source": [
+        {
+          "form_id": "meters-p07",
+          "field_id": "feeder_number"
+        }
+      ]
+    },
+    {
+      "id": "contractor_name",
+      "label_ar": "اسم المقاول",
+      "type": "text",
+      "box": [
+        479,
+        307,
+        794,
+        341
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "contractor_name_entry",
+      "label_ar": "مندوب المقاول: الاسم",
+      "type": "text",
+      "box": [
+        504,
+        919,
+        854,
+        952
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "contractor_signature",
+      "label_ar": "مندوب المقاول: التوقيع",
+      "type": "signature",
+      "box": [
+        298,
+        919,
+        435,
+        952
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "contractor_date",
+      "label_ar": "مندوب المقاول: التاريخ",
+      "type": "date",
+      "box": [
+        76,
+        919,
+        227,
+        952
+      ],
+      "confidence": 0.96,
+      "writable": true,
+      "shared_key": "visitDate"
+    },
+    {
+      "id": "consultant_name",
+      "label_ar": "مندوب الاستشاري: الاسم",
+      "type": "text",
+      "box": [
+        504,
+        1015,
+        854,
+        1048
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "consultant_signature",
+      "label_ar": "مندوب الاستشاري: التوقيع",
+      "type": "signature",
+      "box": [
+        298,
+        1015,
+        435,
+        1048
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "consultant_date",
+      "label_ar": "مندوب الاستشاري: التاريخ",
+      "type": "date",
+      "box": [
+        76,
+        1015,
+        227,
+        1048
+      ],
+      "confidence": 0.96,
+      "writable": true,
+      "shared_key": "visitDate"
+    },
+    {
+      "id": "pdc_name",
+      "label_ar": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم",
+      "type": "text",
+      "box": [
+        504,
+        1111,
+        854,
+        1144
+      ],
+      "confidence": 0.96,
+      "writable": false
+    },
+    {
+      "id": "pdc_signature",
+      "label_ar": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): التوقيع",
+      "type": "signature",
+      "box": [
+        298,
+        1111,
+        435,
+        1144
+      ],
+      "confidence": 0.95,
+      "writable": false
+    },
+    {
+      "id": "pdc_date",
+      "label_ar": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): التاريخ",
+      "type": "date",
+      "box": [
+        76,
+        1111,
+        227,
+        1144
+      ],
+      "confidence": 0.96,
+      "writable": true
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": 1,
+      "label": "سلامة التوصيلات الكهربائية وسلامة العداد والصندوق.",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            382,
+            420,
+            460,
+            463
+          ]
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            305,
+            420,
+            380,
+            463
+          ]
+        }
+      ],
+      "notes_box": [
+        64,
+        420,
+        303,
+        463
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 2,
+      "label": "مناسبة ارتفاع العداد ويكون في وضع متوازن وغير مائل.",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            382,
+            464,
+            460,
+            506
+          ]
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            305,
+            464,
+            380,
+            506
+          ]
+        }
+      ],
+      "notes_box": [
+        64,
+        464,
+        303,
+        506
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 3,
+      "label": "وجود رقم عداد على الصندوق (باستخدام جهاز الترقيم).",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            382,
+            507,
+            460,
+            549
+          ]
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            305,
+            507,
+            380,
+            549
+          ]
+        }
+      ],
+      "notes_box": [
+        64,
+        507,
+        303,
+        549
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 4,
+      "label": "التأكد من توصيلات العداد (مباشر – محول التيار (C.T))",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            382,
+            550,
+            460,
+            592
+          ]
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            305,
+            550,
+            380,
+            592
+          ]
+        }
+      ],
+      "notes_box": [
+        64,
+        550,
+        303,
+        592
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 5,
+      "label": "تختيم العداد والصندوق.",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            382,
+            594,
+            460,
+            636
+          ]
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            305,
+            594,
+            380,
+            636
+          ]
+        }
+      ],
+      "notes_box": [
+        64,
+        594,
+        303,
+        636
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 6,
+      "label": "مطابقة سعة قاطع العداد مع السعة المعتمدة.",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            382,
+            637,
+            460,
+            679
+          ]
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            305,
+            637,
+            380,
+            679
+          ]
+        }
+      ],
+      "notes_box": [
+        64,
+        637,
+        303,
+        679
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 7,
+      "label": "مطابقة بيانات امر العمل على الطبيعة والتأكد من انتهاء كامل أعمال التركيبات الكهربائية ووصول الكهرباء لقاطع عداد المشترك.",
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            382,
+            681,
+            460,
+            751
+          ]
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            305,
+            681,
+            380,
+            751
+          ]
+        }
+      ],
+      "notes_box": [
+        64,
+        681,
+        303,
+        751
+      ],
+      "default_value": "yes"
+    }
+  ],
+  "tables": [
+    {
+      "id": "inspection_criteria",
+      "label": "البيان / نعم / لا / ملاحظات",
+      "columns": [
+        {
+          "id": "notes",
+          "label": "ملاحظات",
+          "box": [
+            63,
+            371,
+            304,
+            752
+          ],
+          "writable": false
+        },
+        {
+          "id": "no",
+          "label": "لا",
+          "box": [
+            304,
+            371,
+            381,
+            752
+          ],
+          "writable": false
+        },
+        {
+          "id": "yes",
+          "label": "نعم",
+          "box": [
+            381,
+            371,
+            462,
+            752
+          ],
+          "writable": false
+        },
+        {
+          "id": "description",
+          "label": "البيان",
+          "box": [
+            462,
+            371,
+            932,
+            752
+          ],
+          "writable": false
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            63,
+            420,
+            932,
+            463
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            63,
+            464,
+            932,
+            506
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            63,
+            507,
+            932,
+            549
+          ]
+        },
+        {
+          "index": 4,
+          "box": [
+            63,
+            550,
+            932,
+            592
+          ]
+        },
+        {
+          "index": 5,
+          "box": [
+            63,
+            594,
+            932,
+            636
+          ]
+        },
+        {
+          "index": 6,
+          "box": [
+            63,
+            637,
+            932,
+            679
+          ]
+        },
+        {
+          "index": 7,
+          "box": [
+            63,
+            681,
+            932,
+            752
+          ]
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "contractor_representative",
+      "label": "مندوب المقاول",
+      "name_box": [
+        504,
+        919,
+        854,
+        952
+      ],
+      "signature_box": [
+        298,
+        919,
+        435,
+        952
+      ],
+      "signature_writable": true,
+      "name_writable": true
+    },
+    {
+      "id": "consultant_representative",
+      "label": "مندوب الاستشاري",
+      "name_box": [
+        504,
+        1015,
+        854,
+        1048
+      ],
+      "signature_box": [
+        298,
+        1015,
+        435,
+        1048
+      ],
+      "signature_writable": true,
+      "name_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_box": [
+        504,
+        1111,
+        854,
+        1144
+      ],
+      "signature_box": [
+        298,
+        1111,
+        435,
+        1144
+      ],
+      "signature_writable": true,
+      "name_writable": true
+    }
+  ],
+  "project_label": {
+    "text": "الشركة السعودية للكهرباء",
+    "box": [
+      390,
+      125,
+      605,
+      151
+    ],
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      412,
+      1176,
+      588,
+      1280
+    ]
+  },
+  "unresolved": [],
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/meters.md",
+    "fields": [
+      "pdc_name"
+    ],
+    "signatures": {},
+    "criteria": []
+  },
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/meters.md#page-10-follow-up-2026-12-15",
+  "verification": {
+    "status": "PASS",
+    "scope": "four header fields; seven yes/no criteria and notes; contractor and consultant name/signature/date cells; PDC date is auto-filled from General Data when a PDC signature exists and remains editable; optional PDC name/signature remain enabled",
+    "source_blank_areas_verified": 34,
+    "new_blue_pixels_outside_authorized_boxes": 0,
+    "changed_source_pixels_outside_authorized_boxes": 0,
+    "stamp_pixels_changed": 0,
+    "optional_pdc_written_pixels": 0,
+    "page_remains_partial": false
+  }
+}

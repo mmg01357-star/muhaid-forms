@@ -1,0 +1,1187 @@
+{
+  "failures": [],
+  "results": [
+    {
+      "item": "ops-maintenance",
+      "result": {
+        "cannot_verify": [
+          "لا أستطيع الجزم من الصورة وحدها إن كانت الأختام البنفسجية المطبوعة عناصر أصلية ثابتة في النموذج أو أختامًا منطبعة على نسخة ممسوحة؛ الوصف يقتصر على ظهورها في المصدر.",
+          "لا يمكن استنتاج إحداثيات دقيقة أو حدود مادية لخانة ختم غير معنونة من صور المعاينة؛ وُصفت المواقع نسبيًا إلى الجدول والتواقيع.",
+          "بعض النص العربي الصغير في ص6–7 مقروء بصعوبة في المعاينة؛ تم نقل نص خيارات المعايير الإنجليزية كما يظهر، ولم أستكمل نصوص عربية غير مؤكدة."
+        ],
+        "collection_id": "",
+        "collection_name": "نماذج عمليات وصيانة الشرق",
+        "key_corrections_for_catalog": [
+          "تسجيل الأختام المطبوعة التي أغفلها الفهرس: ص1 في خانة الختم أسفل يسار التواقيع؛ ص6 في خانة الاستشاري؛ ص7 في مربع مستقل أسفل يسار كتلة الاستشاري؛ ص8 في المساحة السفلية يمينًا؛ ص9 في المساحة السفلية بمنتصف النموذج؛ ص10 في المنطقة السفلية المشتركة بين المشرفين. ص2–5 كذلك تحتوي أختامًا مطبوعة.",
+          "تمييز موضعَي الختم في ص5: كلمة «الختم» في صف ممثل PDC، ثم مساحة مستقلة أسفل الصف فيها ختم مطبوع.",
+          "تصحيح عنوان ص4 نقلًا لا تحريرًا: الصورة تطبع «برنامج العمل اليومي للاستشاريين» بصيغة الجمع، خلاف سجل الفهرس.",
+          "إضافة رمز FORM-SEC-05 الظاهر في ص6.",
+          "تسجيل ص1 أن خيار «لا ينطبق» واضح بصريًا وليس غير مؤكد.",
+          "في ص9 تكرار رقم 9 مطبوع فعلًا؛ إضافة ذلك إلى ملاحظة الترقيم.",
+          "في ص7 ترقيم Termination الإنجليزي ينتقل من 4 إلى 6، ثم 7–13؛ عمود العربية المقابل يصل إلى 12 ولا يطابق أرقام الإنجليزية على امتداد القسم.",
+          "في ص3 العنوان المطبوع بالضبط «REPORT FOR CONTRCTOR DAILY»، وفي ص5 «CONTRCTOR WEEKLY PROGRAM»؛ أبقِ التهجئة المطبوعة كما هي.",
+          "إضافة أن ص10 بلا عنوان نموذج مستقل ولا رقم ظاهر، لكن بها ختم مطبوع في وسط المنطقة السفلية.",
+          "معالجة collection_id كقيمة فارغة كما في ملف الفهرس، لا اختلاق معرّف."
+        ],
+        "page_count": 10,
+        "page_notes": [
+          {
+            "criteria_options_confirmed": [
+              "عناوين أعمدة التقييم مطبوعة: نعم، لا، لا ينطبق. تظهر «لا ينطبق» في خانة ضيقة يسار «لا».",
+              "البنود من 1 إلى 26؛ نصوصها ظاهرة بصريًا: بطاقة التعميد والتأهيل متواجدة مع الموظف في موقع العمل لجميع الفئات (مصدر – مستلم – عامل مشارك) وسارية المفعول؛ هل يوجد نموذج فريق العمل للمقاول؛ إجراءات العمل الآمن تتوفر بموقع العمل باللغة التي يفهمها العاملون؛ تقييم المخاطر تتوفر بموقع العمل باللغة التي يفهمها العاملون؛ يوجد اجتماع ما قبل البدء في العمل (tool box talk) وموقع من جميع العاملين بالموقع؛ هل يوجد أجهزة فحص للتأكد من العزل؛ تصريح العمل موجود بموقع العمل ومكتمل بالشكل الصحيح؛ الالتزام بنظام إقفال السلامة المعتمدة بالشركة؛ الالتزام بالبطاقات التحذيرية؛ الالتزام بمسافة الخلوص الآمنة للخطوط الهوائية؛ المستلم موجود بموقع العمل؛ ارتداء ملابس الحماية من السقوط (حزام السلامة)؛ ارتداء ملابس/مهمات الوقاية الشخصية (صالحة ومطابقة للمواصفات) على حسب طبيعة العمل المنفذ؛ استخدام عدد يدوية معزولة؛ الالتزام بتسجيل الحمل الأقصى الآمن على معدات السلامة؛ المركبات مطابقة لمواصفات الشركة؛ سلامة المركبات المستخدمة (إطارات – تهريب زيوت – نظافة – ترتيب ...); توفير طفايات حريق صالحة ومفحوصة؛ وجود (مسعف – مكافح حريق) مؤهل؛ توفير حقيبة إسعافات أولية كاملة؛ استخدام حواجز حماية سليمة؛ هل موقع اللوحات الإرشادية مناسب (هل تقع على بعد مناسب من منطقة العمل)؛ عدم التدخين بموقع العمل؛ وجود شعار الشركة على المعدات والمركبات؛ عدم إزالة المخلفات بعد الانتهاء من العمل؛ هل تم إضافة معدات تأريض كافية على المعدة بعد العزل للحماية من الكهرباء الراجعة."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس ذكر أن قراءة «لا ينطبق» غير مؤكدة؛ في الصورة الخيار مقروء بوضوح.",
+              "الفهرس لم يسجل ختمًا؛ يظهر ختم استشاري مطبوع بوضوح في خانة معنونة «الختم». لا أستنتج أنه ختم مُنفّذ لاحقًا؛ يبدو جزءًا من النموذج المعروض."
+            ],
+            "page": 1,
+            "printed_title_confirmed": "نموذج التفتيش على موقع عمل ( يعبأ لكافة المشاريع)",
+            "project_label_visible": "الرياض / عمليات وصيانة الشرق مطبوع باللون الأزرق في خانة الإدارة/المكتب.",
+            "signatures_and_stamp_boxes": [
+              "اسم ممثل الاستشاري والتوقيع.",
+              "اسم ممثل شركة PDC والتوقيع.",
+              "خانة «الختم» في أسفل يسار النموذج؛ بداخلها ختم مطبوع باسم/شعار شركة المحايد مهندسون استشاريون والعقد الموحد للإشراف على خدمات شبكات الطاقة."
+            ],
+            "stamp_position_description": "الختم المطبوع داخل خانة يسار حقلي التوقيع أسفل الجدول، بمحاذاة كتلة أسماء وتواقيع الممثلين؛ ليس في أعلى الصفحة."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يذكر ختم الاستشاري دون موقع؛ الصورة تظهر المربع أسفل التواقيع والختم المطبوع يساره.",
+              "في رأس النموذج شركة الاستشاري مدخلة مسبقًا باللون الأزرق؛ أسماء المقاول وبيانات الزيارة والجدول فارغة."
+            ],
+            "page": 2,
+            "printed_title_confirmed": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+            "project_label_visible": "دائرة: عمليات وصيانة الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم ممثل الاستشاري والتوقيع.",
+              "اسم ممثل المقاول والتوقيع.",
+              "اسم ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع.",
+              "خانة معنونة «ختم الاستشاري» وبداخلها ختم المحايد مطبوع."
+            ],
+            "stamp_position_description": "مربع الختم في أسفل النموذج، بعد صفوف الأسماء والتواقيع؛ الختم المطبوع على الجانب الأيسر من المربع، وعبارة «ختم الاستشاري» على الجانب الأيمن."
+          },
+          {
+            "criteria_options_confirmed": [
+              "سبعة أنواع عمل مطبوعة: Cable laying L V / H V؛ Jointing termination L V / H V؛ Inside S/S work؛ Concreting؛ Equipment installation؛ New scheme site visiting؛ Excavation and other work."
+            ],
+            "discrepancies_or_uncertainties": [
+              "العنوان الإنجليزي مطبوع حرفيًا «REPORT FOR CONTRCTOR DAILY» (CONTRCTOR). رمز النموذج الظاهر FORM-SEC-02.",
+              "الفهرس يصف الاسم الإنجليزي مطابقًا، لكنه يسجل الختم دون موضع؛ الصورة تبين موضعه أسفل الجدول وقبل صف PDC."
+            ],
+            "page": 3,
+            "printed_title_confirmed": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+            "project_label_visible": "دائرة: عمليات وصيانة الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "الاستشاري: الاسم والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): التوقيع.",
+              "خانة «ختم الاستشاري» وبداخلها ختم مطبوع."
+            ],
+            "stamp_position_description": "الختم في المنطقة أسفل الجدول، بمنتصف الصفحة تقريبًا أسفل تسمية «ختم الاستشاري»، بين مساحة توقيع الاستشاري أعلاه وصف ممثل PDC أدناه."
+          },
+          {
+            "criteria_options_confirmed": [
+              "خيارات القسم مطبوعة بالعربية: المشاريع، توصيلات المشتركين؛ وبالإنجليزية: SECTION: PROJECTS □ CUSTOMERS CON.□ (مربعا اختيار ظاهران).",
+              "سبعة أنواع عمل: Cable laying L V / H V؛ Jointing termination L V / H V؛ Inside S/S work؛ Concreting؛ Equipment installation؛ New scheme site visiting؛ Excavation and other work."
+            ],
+            "discrepancies_or_uncertainties": [
+              "العنوان العربي في الصورة «للاستشاريين» (جمع)، خلاف «للاستشاري» في الفهرس.",
+              "خيارا القسم تظهر حولهما مربعات فارغة في الصورة؛ لا يمكن الجزم من الصورة هل المربعين اختياران مقصودان أم رموز مربعات مطبوعة.",
+              "رمز FORM-SEC-03 ظاهر؛ الختم المسجل بالفهرس أسفل النموذج، لكن الصورة تحدده في الصف أسفل الجدول إلى اليسار."
+            ],
+            "page": 4,
+            "printed_title_confirmed": "برنامج العمل اليومي للاستشاريين / DAILY REPORT FOR CONSULTANT",
+            "project_label_visible": "دائرة: عمليات وصيانة الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم الاستشاري؛ مساحة الاسم معبأة مسبقًا باسم شركة المحايد مهندسون استشاريون.",
+              "المهندس المختص والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع.",
+              "خانة الختم وبداخلها ختم المحايد مطبوع."
+            ],
+            "stamp_position_description": "الختم المطبوع في خانة مستطيلة أسفل الجدول إلى اليسار؛ اسم الاستشاري في الجزء الأيمن من الصف نفسه، وتحتها صفا المهندس المختص وPDC."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "تهجئة العنوان كما طُبعت «CONTRCTOR»؛ لا تُصحح.",
+              "الفهرس يذكر خانة ختم أسفل الجدول؛ الصورة تُظهر خانة ختم صريحة في صف PDC ومساحة منفصلة أسفلها تضم ختمًا مطبوعًا؛ وجود موضعين ذوي صلة بالختم يحتاج تمييزًا في الفهرس."
+            ],
+            "page": 5,
+            "printed_title_confirmed": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+            "project_label_visible": "إدارة كهرباء: الرياض؛ دائرة: عمليات وصيانة الشرق.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري: الاسم والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم، والخانة الموسومة «الختم».",
+              "خانة ختم إضافية واسعة أسفل صفوف التوقيع، وبداخلها ختم المحايد مطبوع."
+            ],
+            "stamp_position_description": "الختم المطبوع في مساحة مستقلة عريضة أسفل خانتي توقيع الاستشاري وPDC، وفوق رمز FORM-SEC-04. تظهر كلمة «الختم» أيضًا ضمن صف PDC، أعلى المساحة المستقلة."
+          },
+          {
+            "criteria_options_confirmed": [
+              "عمود الخيارات مطبوع «نعم/لا» وبالإنجليزية «YES/No».",
+              "1. Is trench as per municipality map of \"Right of Way\"?",
+              "2. Has excavation area been property barricaded and caution sign posted?",
+              "3. Is Contractor Signboard with municipality map available at site?",
+              "4. Are traffic and pedestrian movement provisions placed?",
+              "5. Is a trance dimensions as per specifications?",
+              "6. Is excavated material removed from site before cable laying?",
+              "7. Are enough manpower available?",
+              "8. Has damage been caused to any of the existing utilities? If yes has the relevant authority notified?",
+              "9. Is subsoil water being removed?",
+              "10. Are pipe laid as per specifications and ends capped properly?",
+              "11. Is sand placed on top and bottom of cable?",
+              "12. Are cable-end seals in good condition (cover the end of cable) ?",
+              "13. Have sufficient and appropriate cable roller been provided and property positioned?",
+              "14. Was any defect/damage noticed on cable, while lying?",
+              "15. Have the cables been laid in proper configuration & tight every 3-mts.",
+              "16. Is cable straightened after removed of rollers?",
+              "17. Are cables laid with proper spacing in between according SEC standards?",
+              "18. Has clearance been maintained from other utilities as per standard?",
+              "19. Have the newly cut cable-end been properly sealed (cover the end of cable)?",
+              "20. Is warning tape laid",
+              "21. Is trench backfilled",
+              "22. If the drilling is an exact drill, is the concrete is done?",
+              "23. Is trench asphalted",
+              "24. If the drilling is an exact drill, is the asphalt is scraped and returned?",
+              "25. Have you been back to work to what it was?"
+            ],
+            "discrepancies_or_uncertainties": [
+              "رمز النموذج الظاهر بالصورة FORM-SEC-05، بينما الفهرس يركز على المعايير ولا يوثق الرمز؛ يجب تسجيله.",
+              "توجد أخطاء مطبوعة بالإنجليزية كما تظهر، منها property وtrance وwhile lying؛ لم تُصحح.",
+              "المعايير 1–25 وخيار YES/No مرئية؛ العمود العربي المقابل مطبوع «البيان»، وعمود YES/No ضيق."
+            ],
+            "page": 6,
+            "printed_title_confirmed": "أعمال الحفر وتمديدات الكوابل / Excavation & Cable Laying Work",
+            "project_label_visible": "دائرة: عمليات وصيانة الشرق؛ إدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "مهندس الاستشاري: الاسم، التوقيع والتاريخ.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): التوقيع.",
+              "ختم الاستشاري مطبوع قرب أسفل خانة مهندس الاستشاري."
+            ],
+            "stamp_position_description": "الختم المطبوع في النصف السفلي من خانة الاستشاري عند أسفل الصفحة، أسفل سطر التوقيع/التاريخ تقريبًا؛ تسمية «ختم الاستشاري» عند الركن السفلي الأيمن من الخانة. لا توجد خانة ختم مستقلة مرسومة."
+          },
+          {
+            "criteria_options_confirmed": [
+              "خيارا الإجابة عمودان مستقلان مطبوعان YES / نعم، وNO / لا.",
+              "A. SPLICING: 1 Is Jointer Certificate valid?; 2 Joint bay acceptable?; 3 Tent provided acceptable?; 4 Cable set right?; 5 All measurements as per specifications?; 6 Removal of oversheath armor alright?; 7 Semicon removed properly?; 8 Semicon paint have applied?; 9 Sleeves crimped alright?; 10 All tubes shrunk as per specifications?; 11 All ground connections made properly?; 12 Outer cover shrunk properly?; 13 Is splicing I.D. fixed?; 14 Trench backfilled properly?",
+              "B. Termination: 1 Cable set up properly?; 2 Oversheath armour removed properly?; 3 Semico removed properly?; 4 Semicon paint have applied?; 6 All tubes shrunk as per specifications?; 7 Bushing cleaned properly?; 8 All connections tight and proper?; 9 Boots shrunk properly?; 10 Is termination I.D. fixed?; 11 Ground connection made properly?; 12 Has phase rotation been checked?; 13 Cover closed under supervision?"
+            ],
+            "discrepancies_or_uncertainties": [
+              "في قسم Termination، العمود الإنجليزي يتخطى الرقم 5 ويبدأ السطر التالي برقم 6، ثم يستمر حتى 13؛ أرقام العمود العربي المقابل لا تطابقه في بعض الأسطر، وينتهي المقابل عند 12. نقلت نص البنود دون توحيد الترقيم.",
+              "بند Termination رقم 3 مطبوع «Semico removed properly?» (وليس Semicon)، كما يظهر «Semicon paint have applied?»؛ لا تصحيح.",
+              "الختم مرئي رغم أن الفهرس يسجل stamps فارغة؛ وهو مطبوع في مربع يسار كتلة التوقيع."
+            ],
+            "page": 7,
+            "printed_title_confirmed": "وصلات لحام / وصلات نهاية (Splicing / Termination)",
+            "project_label_visible": "دائرة: عمليات وصيانة الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم مهندس الاستشاري والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): التوقيع.",
+              "ختم مطبوع داخل مربع مستقل."
+            ],
+            "stamp_position_description": "الختم المطبوع داخل مربع في أسفل الصفحة يسار خانة اسم مهندس الاستشاري وتوقيعه؛ أسفل الملاحظات، وفوق صف PDC."
+          },
+          {
+            "criteria_options_confirmed": [
+              "نوع التفتيش: مجدول / Scheduled، وغير مجدول / Unscheduled."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يذكر عدم وجود ختم؛ الصورة تظهر ختمًا مطبوعًا بوضوح أسفل يمين النموذج، لكنه ليس في خانة معنونة بالختم.",
+              "خيارا نوع التفتيش ظاهران بلا مربعات واضحة ملاصقة لهما؛ توجد الكلمات فقط في المساحة المخصصة للخيارين."
+            ],
+            "page": 8,
+            "printed_title_confirmed": "تقرير تفتيش السلامة (Safety Inspection Report)",
+            "project_label_visible": "دائرة: عمليات وصيانة الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "توقيع معد التقرير.",
+              "ممثل الاستشاري والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع.",
+              "ختم شركة المحايد مطبوع في المساحة السفلية."
+            ],
+            "stamp_position_description": "الختم المطبوع داخل مساحة المستطيل السفلي جهة اليمين؛ رمز FORM-SEC-OH-22 في أسفل اليسار في المساحة نفسها."
+          },
+          {
+            "criteria_options_confirmed": [
+              "خيارا الإجابة عمودان: لا / No، نعم / Yes (بهذا الترتيب المكاني من اليسار إلى اليمين).",
+              "1 EXCAVATION DONE AS PER SPECIFICATIONS",
+              "2 WORKSITE SECURED PROPERLY",
+              "3 CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE",
+              "4 BACKFILL MATERIAL AVAILABLE AT SITE",
+              "5 HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE",
+              "9 JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT)",
+              "7 LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES,GLOVES, ETC)",
+              "8 CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE",
+              "9 LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED",
+              "10 DANGER SIGNS POSTED AT REQUIRED PLACES",
+              "11 SUBSTATION DOOR AT WORKSITE LOCKED",
+              "12 WORK SCHEDULE FOLLOWED",
+              "13 JOINTER CERTIFICATES VALID"
+            ],
+            "discrepancies_or_uncertainties": [
+              "ترقيم البنود كما طُبع غير متسق: يتتابع 1–5 ثم 9 ثم 7 ثم 8 ثم 9، ثم 10–13؛ كما أن الرقم 9 مكرر للبندين المختلفين. يُحفظ كما يظهر.",
+              "الفهرس سجل ترتيب المعايير 1–5 ثم 9 ثم 7–13، والصورة تؤكد ذلك، مع تكرار الرقم 9.",
+              "الفهرس يذكر عدم وجود ختم؛ الصورة تظهر ختمًا مطبوعًا في المساحة أسفل التوقيعات.",
+              "رمز النموذج الظاهر SEC-FORM-26."
+            ],
+            "page": 9,
+            "printed_title_confirmed": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+            "project_label_visible": "دائرة: عمليات وصيانة الشرق؛ إدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع.",
+              "ختم مطبوع في مساحة سفلية مستقلة."
+            ],
+            "stamp_position_description": "الختم المطبوع في منتصف المساحة العريضة أسفل صفّي التوقيع، وفوق سطر الرمز SEC-FORM-26."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "النموذج لا يحمل عنوانًا مستقلًا ولا رقم نموذج ظاهرًا.",
+              "على الرغم من أن الفهرس يصف خانتي تسمية للمشرفين ولا توقيعًا صريحًا، تظهر في الصورة كذلك مساحة ختم مطبوع مركزي بين المشرفين.",
+              "قراءة «المؤقت / عدد المشتركين» الظاهرة ضمن الجدول غير واضحة بما يكفي للجزم بلفظ الخانة الأولى؛ لم أدرجها كخيار معيار."
+            ],
+            "page": 10,
+            "printed_title_confirmed": "لا يظهر عنوان نموذج مستقل؛ العنوان المطبوع هو «دائرة عمليات وصيانة الشرق - قسم الطوارئ -».",
+            "project_label_visible": "دائرة عمليات وصيانة الشرق - قسم الطوارئ - مطبوعة في رأس الصفحة.",
+            "signatures_and_stamp_boxes": [
+              "مشرف المقاول: تسمية وخانة اسم/اعتماد دون عبارة توقيع صريحة.",
+              "مشرف الاستشاري: تسمية وخانة اسم/اعتماد دون عبارة توقيع صريحة.",
+              "ختم مطبوع في أسفل النموذج بين منطقتي المشرفين."
+            ],
+            "stamp_position_description": "الختم المطبوع يتداخل مع المنطقة السفلية المشتركة للمشرفين، في منتصف عرض الصفحة تقريبًا؛ ليس في خانة منفصلة ذات عنوان ختم."
+          }
+        ],
+        "stamp_application_recommendation": "لا تُسقط الأختام في فهرسة النماذج أو تطبيقها. افصل وصف الختم المطبوع جزءًا من أصل النموذج عن خانة يُفترض أن يضع فيها المستخدم ختمًا جديدًا: ص2 لها خانة معلّمة «ختم الاستشاري» والختم ظاهر مطبوعًا؛ ص4 خانة ختم ظاهرة؛ ص5 يضم خانة موسومة «الختم» وصفًا مستقلًا أدناه يتضمن ختمًا مطبوعًا؛ ص1 و3 و6 و7 و8 و9 و10 تحتوي صور أختام مطبوعة في المواقع الموصوفة دون افتراض أنها مواضع لإضافة ختم آخر. لا تعتمد إحداثيات غير محددة من المراجعة البصرية.",
+        "visual_review_complete": true
+      }
+    },
+    {
+      "item": "overhead-lines",
+      "result": {
+        "cannot_verify": [
+          "لم أنسخ نص جميع بنود المعايير في الصفحتين 6 و7؛ نص الصفحة 6 دقيق وصغير، وخلايا الصفحة 7 مزدحمة، واكتفيت بما أمكن تأكيده دون تخمين.",
+          "لم أستنتج معاني خانات الأعمدة المرقمة على صفحة 6 لغياب تسميات خيارات صريحة."
+        ],
+        "collection_id": "نماذجالخطوطالهواية-التخطيطوالانشاءاتالشرق",
+        "collection_name": "نماذج الخطوط الهوائية - التخطيط والإنشاءات الشرق",
+        "key_corrections_for_catalog": [
+          "صفحة 2: تعديل وصف موضع ختم الاستشاري؛ الصورة تضع الختم في النصف السفلي الأيسر، بينما تسمية خانة ختم الاستشاري على اليمين.",
+          "صفحة 3: وصف موضع الختم بدقة: الختم في منتصف مساحة الاستشاري أسفل الجدول وفوق صف PDC.",
+          "صفحة 4: الختم في صف الاستشاري أسفل الجدول، إلى يسار الاسم، وليس أسفل كل التوقيعات.",
+          "صفحة 5: الختم في مستطيل مستقل أسفل صفّي التوقيع.",
+          "صفحة 6: لا تظهر بالصورة تسميات إجابة نعم/لا؛ تجنب إسناد خيارات استجابة غير مطبوعة.",
+          "صفحة 7: نقل موضع الختم من أسفل يمين الصفحة إلى أسفل يسارها داخل منطقة توقيع مهندس الاستشاري.",
+          "صفحة 8: إضافة ختم أزرق ظاهر أسفل اليمين؛ تصحيح سجل الأختام من لا يوجد إلى ختم ظاهر.",
+          "صفحة 9: إضافة ختم أزرق ظاهر في المنتصف أسفل التوقيعات؛ تصحيح سجل الأختام من لا يوجد إلى ختم ظاهر.",
+          "صفحة 1: خيار «لا ينطبق» مقروء بصريًا في رأس عمود التقييم.",
+          "الإبقاء على تهجئة «CONTRCTOR» في عنواني الصفحتين 3 و5، وعلى نصوص الطباعة كما هي دون تصحيح."
+        ],
+        "page_count": 9,
+        "page_notes": [
+          {
+            "criteria_options_confirmed": [
+              "أعمدة التقييم مطبوعة: نعم، لا، لا ينطبق؛ تظهر عناوين الأعمدة من اليمين إلى اليسار «نعم»، «لا»، «لا ينطبق»."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الخيار الثالث واضح بصريًا «لا ينطبق»؛ لا يظهر هنا غموض القراءة المذكور في ملاحظة سابقة للفهرس."
+            ],
+            "page": 1,
+            "printed_title_confirmed": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+            "project_label_visible": "الرياض / التخطيط والإنشاءات - الشرق؛ الإدارة/مكتب مطبوعة في رأس النموذج.",
+            "signatures_and_stamp_boxes": [
+              "اسم ممثل الاستشاري والتوقيع.",
+              "اسم ممثل شركة PDC والتوقيع.",
+              "خانة مطبوعة بعنوان «الختم» وبداخلها ختم أزرق ظاهر."
+            ],
+            "stamp_position_description": "الخانة والختم في الركن السفلي الأيسر، إلى يسار منطقتي توقيع ممثل الاستشاري وPDC."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "موضع الختم في الصورة أسفل يسار النموذج، بينما تسمية «ختم الاستشاري» تقع يمينها؛ الوصف في الفهرس لخانة الختم أسفل يمين النموذج لا يطابق موضع الختم الظاهر."
+            ],
+            "page": 2,
+            "printed_title_confirmed": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم ممثل الاستشاري والتوقيع.",
+              "اسم ممثل المقاول والتوقيع.",
+              "اسم ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع.",
+              "خانة «ختم الاستشاري» وبداخلها ختم أزرق ظاهر."
+            ],
+            "stamp_position_description": "في الشريط السفلي، خانة الختم في النصف الأيسر، واسم خانة ختم الاستشاري مطبوع في النصف الأيمن؛ أسفل صفوف التوقيع الثلاثة."
+          },
+          {
+            "criteria_options_confirmed": [
+              "Cable laying L V / H V",
+              "Jointing termination L V / H V",
+              "Inside S/S work",
+              "Concreting",
+              "Equipment installation",
+              "New scheme site visiting",
+              "Excavation and other work"
+            ],
+            "discrepancies_or_uncertainties": [
+              "التهجئة المطبوعة في العنوان هي «CONTRCTOR»، كما يظهر حقل الوصف «Jop Description»؛ لا أصحح النص المطبوع.",
+              "الختم في منتصف المساحة أسفل الجدول، لا في حافة أسفل الجدول كما قد يفهم من وصف الفهرس."
+            ],
+            "page": 3,
+            "printed_title_confirmed": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRACTOR DAILY (والطباعة في الصورة: REPORT FOR CONTRCTOR DAILY)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم الاستشاري والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع.",
+              "عبارة «ختم الاستشاري» وختم أزرق ظاهر."
+            ],
+            "stamp_position_description": "الختم ظاهر في المساحة الوسطى الكبيرة أسفل الجدول، تحت الاسم/التوقيع المخصص للاستشاري، وفوق سطر توقيع PDC."
+          },
+          {
+            "criteria_options_confirmed": [
+              "خيارا القسم: PROJECTS و CUSTOMERS CON. (مطبوعان مع مربعين اختيار).",
+              "Cable laying L V / H V",
+              "Jointing termination L V / H V",
+              "Inside S/S work",
+              "Concreting",
+              "Equipment installation",
+              "New scheme site visiting",
+              "Excavation and other work"
+            ],
+            "discrepancies_or_uncertainties": [
+              "الصورة تعرض خيارَي القسم بصيغة مربعين: PROJECTS و CUSTOMERS CON.؛ تُقرأ التسمية الإنجليزية الثانية كما هي مطبوعة.",
+              "الختم ظاهر إلى يسار نص اسم الاستشاري وفي صفه، وليس في أسفل الصفحة بعد جميع التوقيعات."
+            ],
+            "page": 4,
+            "printed_title_confirmed": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم الاستشاري والتوقيع، مع خانة مطبوعة «الختم».",
+              "المهندس المختص والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع.",
+              "ختم أزرق ظاهر."
+            ],
+            "stamp_position_description": "الختم في خانة الختم ضمن صف بيانات الاستشاري أسفل الجدول، في الجانب الأيسر؛ اسم الاستشاري وخانة الختم في الصف نفسه."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "التهجئة المطبوعة في العنوان هي «CONTRCTOR»، كما يظهر حقل وصف العمل «WORK DESCRIPTION»؛ لم تُسوَّ التهجئة.",
+              "الختم يقع أسفل صفوف التوقيع في مستطيل مستقل، لا داخل صف التوقيع نفسه."
+            ],
+            "page": 5,
+            "printed_title_confirmed": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري: الاسم والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم والتوقيع.",
+              "خانة «الختم» مع ختم أزرق ظاهر."
+            ],
+            "stamp_position_description": "الختم في مستطيل مستقل أسفل صفّي بيانات/توقيعات الاستشاري وPDC، بمنتصف المستطيل تقريبًا."
+          },
+          {
+            "criteria_options_confirmed": [
+              "لا تظهر تسميات خيارات إجابة مطبوعة من نوع Yes/No أو نعم/لا؛ المقابل لكل سؤال أعمدة/خانات خطوط وأرقام أعمدة الأقطاب."
+            ],
+            "discrepancies_or_uncertainties": [
+              "لا تبيّن الصورة خيارات إجابة نعم/لا رغم عرض أسئلة الفحص؛ لا ينبغي إدراج خيارات غير مطبوعة.",
+              "نص المعايير الإنجليزية صغير جدًا في هذه المعاينة ولا يمكن نسخ جميع عباراته بثقة؛ وصف الأعمدة/الخانات وحده مؤكد بصريًا."
+            ],
+            "page": 6,
+            "printed_title_confirmed": "نموذج فحص تفصيلي الخطوط الهوائية (المنفذة) / DETAILS OF OVERHEAD LINES (O/H)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "توقيع مهندس الاستشاري، مع ختم أزرق مطبوع ظاهر في خانة مستقلة.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع."
+            ],
+            "stamp_position_description": "الختم أسفل منطقة قائمة الفحص في الجانب الأيسر، بمحاذاة خانة توقيع مهندس الاستشاري؛ أعلى سطر PDC."
+          },
+          {
+            "criteria_options_confirmed": [
+              "تظهر أعمدة إجابة متكررة «نعم (yes)» و«لا (No)» لأقسام الفحص، ومنها الموصلات، تجهيز الأعمدة، الحفريات، التأريض، شد الموصلات، موصلات المحولات، ومحولات TR/F.C.O/L.A.",
+              "في قسم الاستلام النهائي تظهر Yes/No أيضًا."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يصف الختم أسفل يمين الصفحة، لكن الصورة تظهره أسفل يسار الصفحة في خانة مهندس الاستشاري.",
+              "النصوص التفصيلية داخل خلايا المعايير كثيفة وصغيرة؛ العناوين وأعمدة Yes/No مقروءة، لكن بعض ألفاظ البنود لا يمكن تأكيدها من الصورة دون تخمين."
+            ],
+            "page": 7,
+            "printed_title_confirmed": "نموذج فحص الأعمال الهوائية (List O.H. Inspection)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم مهندس الاستشاري والتوقيع؛ خانة ختم الاستشاري وختم أزرق ظاهر.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع."
+            ],
+            "stamp_position_description": "الختم في منطقة التوقيع أسفل يسار الصفحة داخل خانة مهندس الاستشاري؛ خانة PDC المجاورة إلى يساره في الجزء السفلي."
+          },
+          {
+            "criteria_options_confirmed": [
+              "نوع التفتيش: مجدول / Scheduled؛ غير مجدول / Unscheduled."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يسجل عدم وجود ختم، لكن الصورة تُظهر ختمًا أزرق واضحًا أسفل اليمين.",
+              "العنوان يطبع «تقرير تفتيش السلامة (Safety Inspection Report)»؛ الأقواس والعنوان الإنجليزي ظاهران."
+            ],
+            "page": 8,
+            "printed_title_confirmed": "تقرير تفتيش السلامة (Safety Inspection Report)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "توقيع معد التقرير.",
+              "ممثل الاستشاري والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع.",
+              "ختم أزرق ظاهر في القسم السفلي."
+            ],
+            "stamp_position_description": "الختم في الركن السفلي الأيمن، داخل الجزء السفلي من النموذج بمحاذاة مربع رقم النموذج؛ أسفل حقلي توقيع الاستشاري وPDC."
+          },
+          {
+            "criteria_options_confirmed": [
+              "أعمدة الإجابة مطبوعة «لا / No» و«نعم / Yes»."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يسجل عدم وجود ختم، لكن الصورة تُظهر ختمًا أزرق واضحًا أسفل التوقيعات.",
+              "ترقيم المعايير غير متسلسل: بعد 5 يظهر 9 ثم 7 ثم 8 ثم 9، وتتكرر 9؛ حُفظ كما هو مطبوع."
+            ],
+            "page": 9,
+            "printed_title_confirmed": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع.",
+              "ختم أزرق ظاهر أسفل صفّي التوقيع."
+            ],
+            "stamp_position_description": "الختم في منتصف الصفحة أفقيًا ضمن مساحة عريضة أسفل صفّي التوقيع، وفوق سطر رمز النموذج."
+          }
+        ],
+        "stamp_application_recommendation": "اعتمد مواضع الختم كما تظهر في الأصل لكل صفحة على حدة؛ لا تُنقل الأختام إلى خانة التوقيع أو إلى الجانب المقابل استنادًا إلى وصف الفهرس. يوجد ختم أزرق ظاهر في الصفحات 1–9؛ الصفحتان 2 و7 خصوصًا يتطلبان تصحيح وصف الموقع، والصفحتان 8 و9 يتطلبان إضافة ختم إلى سجل الفهرس.",
+        "visual_review_complete": true
+      }
+    },
+    {
+      "item": "excavation-cables",
+      "result": {
+        "cannot_verify": [
+          "لا يمكن تأكيد كل حرف من النص الصغير في بعض معايير الصفحتين 6 و7؛ لم أخمن.",
+          "لا يمكن حسم طريقة عدّ 2.1 و2.2 في الصفحة 7 (فرعان أم بندان إضافيان) رغم وضوح الترقيم بصريًا.",
+          "لم أفتح أو أنسخ قوائم المقاولين أو المواقع."
+        ],
+        "collection_id": "نماذج الحفر والكوابل - التخطيط والإنشاءات الشرق",
+        "collection_name": "نماذج الحفر والكوابل - التخطيط والإنشاءات الشرق",
+        "key_corrections_for_catalog": [
+          "ص1: توثيق خانة الختم المطبوعة أسفل الجدول يسارًا، لا علامة قرب نهاية التقييم.",
+          "ص4: خيارات SECTION هي PROJECTS وCUSTOMERS CON. بمربعي اختيار؛ قائمة أنواع العمل منفصلة.",
+          "ص5: الختم في مساحة مستقلة أسفل صفوف الممثلين.",
+          "ص6: العنوان المطبوع «الكوابل» وعمود الخيارات YES/No؛ الختم داخل مساحة توقيع الاستشاري أسفل اليمين.",
+          "ص7: العنوان MINIPILLAR، والترقيم يتضمن 2.1 و2.2 إضافة إلى 1–12.",
+          "ص8 وص9: الفهرس يغفل الختم الأزرق المطبوع أسفل الصفحة.",
+          "ص10: وصف موضع ختم الاستشاري في المساحة السفلية بعد التواقيع، والتسمية أعلى يمينها.",
+          "لا تُصحح تهجئة CONTRCTOR في عنواني الصفحتين 3 و5."
+        ],
+        "page_count": 10,
+        "page_notes": [
+          {
+            "criteria_options_confirmed": [
+              "نعم",
+              "لا",
+              "لا ينطبق"
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يصف علامة اعتماد قرب نهاية جدول التقييم؛ الصورة تظهر خانة «الختم» مستقلة أسفل الجدول يسارًا."
+            ],
+            "page": 1,
+            "printed_title_confirmed": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+            "project_label_visible": "الرياض / التخطيط والإنشاءات - الشرق",
+            "signatures_and_stamp_boxes": [
+              "اسم ممثل الاستشاري والتوقيع",
+              "اسم ممثل شركة PDC والتوقيع",
+              "خانة الختم وبداخلها ختم أزرق مطبوع"
+            ],
+            "stamp_position_description": "أسفل جدول التقييم بأقصى اليسار، مقابل خانات أسماء وتواقيع الممثلين."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [],
+            "page": 2,
+            "printed_title_confirmed": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري والتوقيع",
+              "ممثل المقاول والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "ختم الاستشاري"
+            ],
+            "stamp_position_description": "أسفل صفوف التواقيع الثلاثة في الشريط الأخير؛ الختم الأزرق في النصف الأيسر وتسميته في النصف الأيمن."
+          },
+          {
+            "criteria_options_confirmed": [
+              "Cable laying L V / H V",
+              "Jointing termination L V / H V",
+              "Inside S/S work",
+              "Concreting",
+              "Equipment installation",
+              "New scheme site visiting",
+              "Excavation and other work"
+            ],
+            "discrepancies_or_uncertainties": [
+              "العنوان يطبع CONTRCTOR كما هو."
+            ],
+            "page": 3,
+            "printed_title_confirmed": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض",
+            "signatures_and_stamp_boxes": [
+              "الاستشاري: الاسم والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): التوقيع",
+              "ختم الاستشاري"
+            ],
+            "stamp_position_description": "الختم الأزرق في وسط مساحة الاستشاري أسفل الجدول، تحت «ختم الاستشاري»."
+          },
+          {
+            "criteria_options_confirmed": [
+              "SECTION: PROJECTS وCUSTOMERS CON. بخانتي اختيار",
+              "Cable laying L V / H V",
+              "Jointing termination L V / H V",
+              "Inside S/S work",
+              "Concreting",
+              "Equipment installation",
+              "New scheme site visiting",
+              "Excavation and other work"
+            ],
+            "discrepancies_or_uncertainties": [
+              "خيارات SECTION ظاهرة بمربعي اختيار؛ الأسماء منفصلة عن قائمة أنواع العمل السبعة."
+            ],
+            "page": 4,
+            "printed_title_confirmed": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض",
+            "signatures_and_stamp_boxes": [
+              "اسم الاستشاري والتوقيع",
+              "المهندس المختص والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "الختم"
+            ],
+            "stamp_position_description": "الختم الأزرق في الخانة اليسرى الموسومة «الختم» أسفل الجدول وبجوار خانة اسم الاستشاري."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "العنوان يطبع CONTRCTOR؛ موضع الختم مساحة مستقلة أسفل التواقيع لا بجوار توقيع PDC فقط."
+            ],
+            "page": 5,
+            "printed_title_confirmed": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري: الاسم والتوقيع",
+              "ممثل PDC: الاسم والختم",
+              "ختم أزرق مطبوع"
+            ],
+            "stamp_position_description": "الختم في مساحة مستقلة أسفل صفّي الممثلين، في وسطها؛ كلمة الختم ضمن صف ممثل PDC."
+          },
+          {
+            "criteria_options_confirmed": [
+              "عمود الإجابة YES/No؛ 25 معيارًا مرقمًا 1–25. النصوص الدقيقة لبعض البنود الصغيرة غير مؤكدة؛ من الظاهر: Is trench as per municipality map of \"Right of Way\"?; Has excavation area been properly barricaded and caution sign posted?; Is Contractor Signboard with municipality map available at site?; Are traffic and pedestrian movement provisions placed?; Is a trance dimensions as per specifications?"
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يكتب كابلات، بينما العنوان المطبوع يكتب الكوابل.",
+              "الخيار المطبوع YES/No، وليس YES/NO.",
+              "بعض نصوص المعايير صغيرة ولا يمكن تأكيد كل حرف بصريًا."
+            ],
+            "page": 6,
+            "printed_title_confirmed": "أعمال الحفر وتمديد الكوابل / Excavation & Cable Laying Work",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض",
+            "signatures_and_stamp_boxes": [
+              "مهندس الاستشاري: الاسم والتوقيع والتاريخ",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم والتوقيع",
+              "ختم الاستشاري"
+            ],
+            "stamp_position_description": "الختم الأزرق داخل مساحة توقيع مهندس الاستشاري في أسفل الصفحة جهة اليمين، قرب تسمية ختم الاستشاري."
+          },
+          {
+            "criteria_options_confirmed": [
+              "YES",
+              "NO",
+              "الترقيم الظاهر: 1، 2، 2.1، 2.2، 3–12؛ بنود 2.1: 20cm away from bldg. boundary wall? و2.2: According to project drawing?"
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يصف 12 بندًا؛ بصريًا تظهر البنود 1–12 إضافة إلى فرعي 2.1 و2.2.",
+              "الصياغة الدقيقة لبقية البنود الصغيرة غير مؤكدة بالكامل."
+            ],
+            "page": 7,
+            "printed_title_confirmed": "لوحة التوزيع / MINIPILLAR",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض",
+            "signatures_and_stamp_boxes": [
+              "اسم مهندس الاستشاري والتوقيع",
+              "ممثل PDC والتوقيع",
+              "ختم الاستشاري"
+            ],
+            "stamp_position_description": "الختم الأزرق داخل خانة الختم أسفل اليسار، تحت صف الملاحظات وبمقابل منطقة مهندس الاستشاري."
+          },
+          {
+            "criteria_options_confirmed": [
+              "Scheduled (يمين)",
+              "Unscheduled (يسار)"
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس لا يسجل ختمًا، لكن الصورة تظهر ختمًا أزرق مطبوعًا أسفل الصفحة."
+            ],
+            "page": 8,
+            "printed_title_confirmed": "تقرير تفتيش السلامة (Safety Inspection Report)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض",
+            "signatures_and_stamp_boxes": [
+              "توقيع معد التقرير",
+              "ممثل الاستشاري والتوقيع",
+              "ممثل PDC والتوقيع",
+              "ختم أزرق مطبوع"
+            ],
+            "stamp_position_description": "الختم في الخانة السفلية اليمنى تحت صف توقيع PDC؛ رمز النموذج أسفل اليسار."
+          },
+          {
+            "criteria_options_confirmed": [
+              "Yes",
+              "No",
+              "EXCAVATION DONE AS PER SPECIFICATIONS; WORKSITE SECURED PROPERLY; CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE; BACKFILL MATERIAL AVAILABLE AT SITE; HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE; JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT); LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES,GLOVES, ETC); CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE; LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED; DANGER SIGNS POSTED AT REQUIRED PLACES; SUBSTATION DOOR AT WORKSITE LOCKED; WORK SCHEDULE FOLLOWED; JOINTER CERTIFICATES VALID."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الترقيم المطبوع بعد 1–5 يقفز إلى 9، ثم 7 و8، ثم 9–13؛ الرقم 9 مكرر.",
+              "الفهرس لا يسجل ختمًا؛ الصورة تظهر ختمًا مطبوعًا أسفل التواقيع."
+            ],
+            "page": 9,
+            "printed_title_confirmed": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة: الرياض",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري والتوقيع",
+              "ممثل PDC والتوقيع",
+              "ختم أزرق مطبوع"
+            ],
+            "stamp_position_description": "في مساحة كبيرة مستقلة أسفل صفّي التوقيع وفوق SEC-FORM-26؛ لا تظهر تسمية مستقلة للختم."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "لا يظهر تاريخ أو وقت واضح."
+            ],
+            "page": 10,
+            "printed_title_confirmed": "نموذج القياس (MEASUREMENT SHEET)",
+            "project_label_visible": "التخطيط والإنشاءات - الشرق؛ الرياض في حقل المكتب/الدائرة؛ إدارة كهرباء مطبوعة",
+            "signatures_and_stamp_boxes": [
+              "اسم مندوب المقاول والتوقيع",
+              "اسم مهندس الاستشاري والتوقيع",
+              "ممثل PDC والتوقيع",
+              "ختم الاستشاري"
+            ],
+            "stamp_position_description": "في المساحة السفلية الواسعة بعد صفوف التواقيع قرب الوسط؛ تسمية ختم الاستشاري أعلى يمين المساحة."
+          }
+        ],
+        "stamp_application_recommendation": "لا تعمم موضع ختم واحد على المجموعة. راعِ الأوصاف النسبية لكل صفحة في page_notes؛ لا توجد إحداثيات مقاسة ولا ينبغي تخمينها. الأختام الزرقاء الظاهرة مطبوعة ضمن النماذج، وليست إحداثيات تطبيق ختم رقمي.",
+        "visual_review_complete": true
+      }
+    },
+    {
+      "item": "meters",
+      "result": {
+        "cannot_verify": [
+          "لم أتحقق من بيانات المقاولين أو المواقع ولم أفتح قوائمها.",
+          "الصفحة 7 لا تتضمن وسمًا واضحًا للمجموعة/الدائرة كاملًا؛ ورد وصف الرأس وفق الظاهر فقط.",
+          "في الصفحة 9، بعض الألفاظ التقنية الصغيرة في أوصاف الأعمال لا يمكن تثبيتها حرفيًا بثقة كاملة؛ لم أخمّنها.",
+          "لا أورد إحداثيات موضعية؛ أوصاف مواضع الأختام نسبية إلى الجداول والعناوين المطبوعة."
+        ],
+        "collection_id": "نماذج العدادات - التخطيط والإنشاءات الشرق",
+        "collection_name": "نماذج العدادات - التخطيط والإنشاءات الشرق",
+        "key_corrections_for_catalog": [
+          "الصفحة 1: إضافة خانة الختم والختم الأزرق المطبوع أسفل اليسار؛ خيارات التقييم الثلاثة «نعم / لا / لا ينطبق» واضحة بصريًا.",
+          "الصفحة 2: تثبيت موقع الختم: يسار الشريط السفلي، مقابل خانة «ختم الاستشاري» يمينًا.",
+          "الصفحة 3: الختم المطبوع تحت بيانات الاستشاري قبل صف توقيع PDC؛ العنوان الإنجليزي كما طبع «REPORT FOR CONTRCTOR DAILY».",
+          "الصفحة 4: خيارا القسم مطبوعان عربيًا «المشاريع» و«توصيلات المشتركين»، وإنجليزيًا «PROJECTS» و«CUSTOMERS CON.»؛ الختم في يسار صف الاستشاري.",
+          "الصفحة 5: صورة الختم في مساحة سفلية مستقلة أسفل صف PDC، رغم أن وسم «الختم» يقع في صف PDC.",
+          "الصفحات 8 و9 و10 و11: إضافة وجود ختم أزرق مطبوع ومواقعها السفلية؛ غير مسجلة في الفهرس الحالي.",
+          "الصفحة 7: إضافة حقل مدخل البيانات على النظام مع الرقم الوظيفي والتوقيع وتاريخ الإدخال؛ لا ختم ظاهر.",
+          "الصفحة 9: العنوان المطبوع «صحيفة قياس للعدادات (Measurements sheet for Meters)»؛ ختم أسفل اليمين.",
+          "الصفحة 11: تثبيت تسلسل الترقيم المطبوع كما هو (1–5، 9، 7–13) دون تسوية.",
+          "الصفحة 6: توثيق خيارات نوع العداد M/E METER أو CT METER وخياري نعم/لا؛ ختم الاستشاري أسفل رقم النموذج.",
+          "الصفحة 10: توثيق أن «لا» لا تعني اكتمال الأعمال، وأن الختم في أسفل الوسط دون خانة معنونة مستقلة."
+        ],
+        "page_count": 11,
+        "page_notes": [
+          {
+            "criteria_options_confirmed": [
+              "لكل بند: نعم، لا، لا ينطبق؛ تظهر عناوين الأعمدة الثلاثة بوضوح.",
+              "ملاحظات: خانة ملاحظات مستقلة لكل بند."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس لا يسجل ختمًا، لكن الصورة تُظهر بوضوح خانة الختم وختمًا أزرق مطبوعًا.",
+              "خيار «لا ينطبق» مطبوع بوضوح، خلاف تحفظ الفهرس على وضوحه.",
+              "البند 10 مطبوع: «الالتزام بمسافة الخلوص الآمنة للخطوط الهوائية»؛ لا يظهر غموض مؤثر في الصورة."
+            ],
+            "page": 1,
+            "printed_title_confirmed": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+            "project_label_visible": "الرياض / التخطيط والإنشاءات - الشرق، في خانة الإدارة/مكتب.",
+            "signatures_and_stamp_boxes": [
+              "اسم ممثل الاستشاري والتوقيع.",
+              "اسم ممثل شركة PDC والتوقيع.",
+              "خانة مطبوعة بعنوان الختم، وبداخلها ختم أزرق مطبوع باسم شركة المحايد مهندسون استشاريون."
+            ],
+            "stamp_position_description": "أسفل يسار الصفحة، داخل مستطيل الختم المجاور لخانتي التوقيع؛ يقع يسار خانتي توقيع الاستشاري وPDC."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "الصورة تؤكد وجود الختم المطبوع وموقعه؛ التسمية الظاهرة في خانة الإدارة هي الرياض، والدائرة التخطيط والإنشاءات - الشرق."
+            ],
+            "page": 2,
+            "printed_title_confirmed": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم ممثل الاستشاري / التوقيع.",
+              "اسم ممثل المقاول / التوقيع.",
+              "اسم ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) / التوقيع.",
+              "ختم الاستشاري، وتظهر داخله صورة ختم أزرق مطبوع."
+            ],
+            "stamp_position_description": "في أسفل الصفحة بعد صفوف التوقيع الثلاثة؛ الختم في الخانة اليسرى من الشريط السفلي، ووسم «ختم الاستشاري» في الخانة اليمنى المقابلة."
+          },
+          {
+            "criteria_options_confirmed": [
+              "قائمة أنواع العمل المطبوعة: Cable laying L V / H V؛ Jointing termination L V / H V؛ Inside S/S work؛ Concreting؛ Equipment installation؛ New scheme site visiting؛ Excavation and other work."
+            ],
+            "discrepancies_or_uncertainties": [
+              "العنوان الإنجليزي مطبوع كما هو: «REPORT FOR CONTRCTOR DAILY» (CONTRCTOR).",
+              "قائمة أنواع العمل ظاهرة كجدول مرقم، دون مربعات اختيار واضحة."
+            ],
+            "page": 3,
+            "printed_title_confirmed": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "الاستشاري: الاسم والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): التوقيع.",
+              "ختم الاستشاري، مع صورة ختم أزرق مطبوع."
+            ],
+            "stamp_position_description": "أسفل جدول الأعمال، في الصف المخصص للاستشاري؛ صورة الختم تحت وسم «ختم الاستشاري» قرب وسط مساحة الصف، قبل صف توقيع PDC."
+          },
+          {
+            "criteria_options_confirmed": [
+              "القسم: المشاريع / توصيلات المشتركين؛ تظهر مربعا اختيار بجوار «المشاريع» و«توصيلات المشتركين».",
+              "أنواع العمل: Cable laying L V / H V؛ Jointing termination L V / H V؛ Inside S/S work؛ Concreting؛ Equipment installation؛ New scheme site visiting؛ Excavation and other work."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يوجز خيار القسم بالإنجليزية، بينما الصورة تطبع العربية «المشاريع» و«توصيلات المشتركين» ومعها «PROJECTS» و«CUSTOMERS CON.»؛ الجزء الأخير ظاهر بهذه الصيغة المبتورة.",
+              "خانة الختم وصورة الختم ظاهرتان بوضوح، وتسبقان صفّي توقيع المهندس المختص وPDC."
+            ],
+            "page": 4,
+            "printed_title_confirmed": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم الاستشاري؛ خانة الختم مع صورة ختم أزرق مطبوع.",
+              "المهندس المختص / التوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) / التوقيع."
+            ],
+            "stamp_position_description": "في صف أسفل الجدول، الختم في الجهة اليسرى من الصف، والوسم «الختم» إلى يمينه؛ الاسم المطبوع للاستشاري في الجهة اليمنى من الصف نفسه."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "التهجئة المطبوعة للعنوان الإنجليزي هي «CONTRCTOR WEEKLY PROGRAM».",
+              "خانة/وسم الختم موجودان في صف ممثل PDC، لكن صورة الختم تظهر في المساحة المستقلة التي تلي الصف، لا داخل موضع الاسم أو التوقيع."
+            ],
+            "page": 5,
+            "printed_title_confirmed": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري: الاسم والتوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم والختم.",
+              "تظهر صورة ختم أزرق مطبوعة في مساحة سفلية مستقلة."
+            ],
+            "stamp_position_description": "الختم الأزرق في مساحة عريضة أسفل صف ممثل PDC، بمنتصف الصفحة تقريبًا؛ وسم «الختم» مطبوع في صف PDC إلى يسار الاسم، وليس ملاصقًا لصورة الختم."
+          },
+          {
+            "criteria_options_confirmed": [
+              "نوع العداد: «عداد ميكانيكي أو إلكتروني» أو «عداد محول تيار»؛ والإنجليزية: «M/E METER» أو «CT METER».",
+              "لكل بند: YES / NO، مع عمودي نعم / لا.",
+              "معايير القائمة التسعة مطبوعة بالإنجليزية والعربية؛ تبدأ بـ«Meter/CT meter boxes are leveled at correct height and installed securely.» وتنتهي بـ«CT polarity and secondary wiring continuity are checked.»"
+            ],
+            "discrepancies_or_uncertainties": [
+              "العنوان العربي يظهر «تركيب العداد (ج م)» مع اختيار «عداد ميكانيكي أو إلكتروني»؛ لم يُستبدل نصه بصيغة مستنتجة.",
+              "الرقم الظاهر أسفل النموذج SEC-Form-M-16؛ لا يظهر كود آخر أو ختم في موضع التوقيع نفسه."
+            ],
+            "page": 6,
+            "printed_title_confirmed": "نموذج تركيب عداد عادي / عداد محول تيار؛ وفي السطر الإنجليزي «LV METER INSTALLATION».",
+            "project_label_visible": "إدارة كهرباء: الرياض؛ دائرة: التخطيط والإنشاءات - الشرق.",
+            "signatures_and_stamp_boxes": [
+              "اسم الاستشاري / التوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) / التوقيع.",
+              "حقلا Advisor name وSign في تعليق أسفل النموذج.",
+              "ختم الاستشاري؛ تظهر صورة ختم أزرق مطبوعة."
+            ],
+            "stamp_position_description": "صورة الختم في شريط مستقل أسفل رقم النموذج SEC-Form-M-16، تحت وسم «ختم الاستشاري»، بمنتصف المساحة تقريبًا."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "خانة «مدخل البيانات على النظام» ظاهرة في أسفل النموذج ولم يذكرها وصف التوقيعات في الفهرس.",
+              "النموذج جدول بيانات عدادات، ولا تظهر قائمة خيارات/تفتيش أو ختم مطبوع."
+            ],
+            "page": 7,
+            "printed_title_confirmed": "نموذج إجراء رقم (200) إدخال بيانات العدادات",
+            "project_label_visible": "تظهر تسميات الرياض، الشرق، والاستشاري ضمن الرأس؛ لا تظهر عبارة «التخطيط والإنشاءات» كاملة بوضوح في رأس الصفحة.",
+            "signatures_and_stamp_boxes": [
+              "اسم مندوب المقاول / التوقيع / التاريخ.",
+              "اسم الاستشاري / التوقيع / التاريخ.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) / التوقيع / التاريخ.",
+              "اسم مدخل البيانات على النظام / الرقم الوظيفي / التوقيع / تاريخ الإدخال."
+            ],
+            "stamp_position_description": "لا تظهر خانة ختم أو صورة ختم في الصفحة؛ صفوف الأسماء والتوقيع والتاريخ تمتد أسفل جدول البيانات."
+          },
+          {
+            "criteria_options_confirmed": [
+              "نوع التفتيش: مجدول / Scheduled، وغير مجدول / Unscheduled.",
+              "فريق التفتيش مرقم 1–5؛ وقائمة Safety Application in Site مرقمة 1–6، دون خيارات نعم/لا."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يسجل نوعي التفتيش، والصورة تؤكدهما كخيارين متقابلين؛ Scheduled جهة اليمين وUnscheduled جهة اليسار.",
+              "الفهرس يذكر عدم وجود ختم، لكن الصورة تحتوي ختمًا أزرق مطبوعًا أسفل توقيع PDC."
+            ],
+            "page": 8,
+            "printed_title_confirmed": "تقرير تفتيش السلامة (Safety Inspection Report)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "توقيع معد التقرير.",
+              "ممثل الاستشاري / التوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) / التوقيع.",
+              "صورة ختم أزرق مطبوعة؛ لا يظهر وسم مستقل للختم في موضعها."
+            ],
+            "stamp_position_description": "في المنطقة السفلية اليمنى من الصفحة، أسفل صف توقيع PDC؛ الختم المطبوع داخل الحيز السفلي يمين خط الفصل العمودي، مقابل رمز النموذج FORM-SEC-OH-22 في اليسار."
+          },
+          {
+            "criteria_options_confirmed": [
+              "لا توجد خيارات تقييم نعم/لا؛ يوجد جدول كميات ومواد وأوصاف أعمال.",
+              "تسميات المواد المطبوعة تشمل صناديق عداد/عدادين/4 عدادات، قواطع 20 و30 و40 و50 و70 و100 و125 و150 و200 و250 و300 و400 و500 و600 و800 أمبير، لحام 300 و185 و120 و50 مم²، وصناديق خدمة 400 و200 أمبير، وأخرى.",
+              "عمودا الوصف يتضمنان أوصاف أعمال متنوعة، من بينها تركيب وتوصيل العدادات، تغيير/إزالة العدادات والصناديق، أعمال الكابلات والنهايات، وأخرى."
+            ],
+            "discrepancies_or_uncertainties": [
+              "العنوان المطبوع «صحيفة قياس للعدادات» وليس «نموذج القياس».",
+              "الفهرس لا يذكر ختمًا، لكن الصورة تُظهر ختمًا أزرق مطبوعًا في أسفل اليمين.",
+              "الأوصاف الفنية الصغيرة في جدول القياس قابلة للقراءة في معظمها بصريًا، لكن بعض الألفاظ التقنية القصيرة ليست مؤكدة بما يكفي لنقلها حرفيًا هنا؛ لم تُصحح أو تُخمّن."
+            ],
+            "page": 9,
+            "printed_title_confirmed": "صحيفة قياس للعدادات (Measurements sheet for Meters)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري / التوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) / التوقيع.",
+              "صورة ختم أزرق مطبوعة؛ لا يظهر لها وسم ختم منفصل بوضوح."
+            ],
+            "stamp_position_description": "الختم في أسفل الصفحة ضمن القسم الأيمن من الشريط السفلي؛ رمز FORM-SEC-OH-23 في القسم الأيسر المقابل، وصفّا التوقيع أعلاه."
+          },
+          {
+            "criteria_options_confirmed": [
+              "لكل بيان: نعم / لا، مع عمود مستقل للملاحظات.",
+              "1- سلامة التوصيلات الكهربائية وسلامة العداد والصندوق.",
+              "2- مناسبة ارتفاع العداد ويكون في وضع متوازن وغير مائل.",
+              "3- وجود رقم عداد على الصندوق (باستخدام جهاز الترقيم).",
+              "4- التأكد من توصيلات العداد (مباشر – محول التيار (C.T)).",
+              "5- تختم العداد والصندوق.",
+              "6- مطابقة سعة قاطع العداد مع السعة المعتمدة.",
+              "7- مطابقة بيانات أمر العمل على الطبيعة والتأكد من انتهاء كامل أعمال التركيبات الكهربائية ووصول الكهرباء لقاطع عداد المشترك."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يسمي الصفحة نموذج إجراء رقم 190؛ الصورة تؤكد الرقم والعنوان، وتظهر بوضوح ختمًا أزرق مطبوعًا لم يذكره الفهرس.",
+              "النص المطبوع في التنبيه يوضح أن اختيار «لا» لا يعني اكتمال الأعمال؛ الختم يقع أسفل التوقيعات ولا توجد خانة معنونة للختم."
+            ],
+            "page": 10,
+            "printed_title_confirmed": "نموذج إجراء رقم (190)؛ «إنتهاء التركيبات وإيصال الكهرباء لقاطع العداد».",
+            "project_label_visible": "الشركة السعودية للكهرباء.",
+            "signatures_and_stamp_boxes": [
+              "مندوب المقاول: الاسم / التوقيع / التاريخ.",
+              "مندوب الاستشاري: الاسم / التوقيع / التاريخ.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم / التوقيع / التاريخ.",
+              "صورة ختم أزرق مطبوعة؛ لا يظهر وسم خانة ختم ملاصق لها."
+            ],
+            "stamp_position_description": "الختم في منتصف الجزء السفلي، أسفل صف توقيع PDC، وفوق رمز SEC-FORM-24 المطبوع عند أسفل اليسار."
+          },
+          {
+            "criteria_options_confirmed": [
+              "لكل بند: نعم / Yes أو لا / No.",
+              "الإنجليزية للبنود مطبوعة بترقيم متتابع في العمود الأيسر من 1 إلى 5 ثم 9، ثم 7، 8، 9، 10، 11، 12، 13؛ الترقيم العربي في العمود الأيمن 1–5 ثم 9 ثم 7–13.",
+              "البنود الإنجليزية الظاهرة: EXCAVATION DONE AS PER SPECIFICATIONS؛ WORKSITE SECURED PROPERLY؛ CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE؛ BACKFILL MATERIAL AVAILABLE AT SITE؛ HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE؛ JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT)؛ LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES, GLOVES, ETC)؛ CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE؛ LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED؛ DANGER SIGNS POSTED AT REQUIRED PLACES؛ SUBSTATION DOOR AT WORKSITE LOCKED؛ WORK SCHEDULE FOLLOWED؛ JOINTER CERTIFICATES VALID."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الصورة تؤكد اضطراب ترقيم البنود: بعد 5 يظهر 9، ثم 7 و8 و9؛ لم يُصحح الترقيم.",
+              "الفهرس يسجل عدم وجود ختم، لكن الصورة تعرض ختمًا أزرق مطبوعًا أسفل التوقيعات."
+            ],
+            "page": 11,
+            "printed_title_confirmed": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+            "project_label_visible": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري / التوقيع.",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) / التوقيع.",
+              "صورة ختم أزرق مطبوعة في خانة سفلية؛ لا يظهر وسم مستقل للختم."
+            ],
+            "stamp_position_description": "الختم في منتصف خانة سفلية عريضة بعد صفي توقيع الاستشاري وPDC؛ رمز SEC-FORM-26 مطبوع في الصف الأخير أسفل الختم."
+          }
+        ],
+        "stamp_application_recommendation": "لا تستنتج إحداثيات أو تنقل موضع ختم موحد بين النماذج: اعتمد مكان الخانة/الوسم المطبوع الخاص بكل صفحة. الختم المطبوع ظاهر في صفحات 1–6 و8–11، مع اختلاف الموضع والعلاقة بالوسم: صفحة 1 أسفل اليسار، 2 أسفل اليسار مقابل وسم اليمين، 3 تحت بيانات الاستشاري، 4 يسار صف الاستشاري، 5 في مساحة منفصلة أسفل صف PDC، 6 أسفل الصفحة تحت كود النموذج، 8 أسفل اليمين، 9 أسفل اليمين، 10 أسفل الوسط دون وسم مستقل، و11 أسفل الوسط. لا يظهر ختم في الصفحة 7.",
+        "visual_review_complete": true
+      }
+    },
+    {
+      "item": "stations",
+      "result": {
+        "cannot_verify": [
+          "لم تُنسخ أو تُفتح قوائم المقاولين أو المواقع.",
+          "لا يمكن الجزم إن كانت فجوات أرقام المعايير في الصفحتين 8 و9 أخطاء طباعة مقصودة أو سهوًا في الأصل؛ الملاحظات تحفظ الرقم المطبوع.",
+          "لم يُستنتج أي إحداثي أو قياس مكاني دقيق؛ أوصاف الموضع نسبية إلى عناصر الصفحة فقط.",
+          "في الصفحة 12، بعض تسميات الأعمدة العربية الصغيرة والرأسية لا يمكن تأكيدها كلها بصريًا؛ لم تُدرج كقراءات مؤكدة."
+        ],
+        "collection_id": "نماذجالمحطات-التخطيطوالانشاءاتالشرق(معالنماذجالمعتمدة)",
+        "collection_name": "نماذج المحطات - التخطيط والإنشاءات الشرق",
+        "key_corrections_for_catalog": [
+          "تأكيد أن الصفحات 1–12 لهذه المجموعة تطابق ملف المصدر، وأن الصفحة 6 «قواعد المحطات / Substation Foundation» والصفحة 7 «تأريض المحطات / Substation Earthing» والصفحة 8 «فحص محطة التوزيع الفرعية والمعدات الكهربائية» موجودة ضمنها.",
+          "الصفحة 1: أضف خانة «الختم» وانطباعًا أسفل يسار الجدول؛ خيار «لا ينطبق» مقروء بصريًا.",
+          "الصفحتان 3 و5: احفظ العناوين الإنجليزية المطبوعة «CONTRCTOR DAILY» و«CONTRCTOR WEEKLY PROGRAM» دون تصحيح.",
+          "الصفحة 4: دوّن خيار القسم بصيغته المرئية «PROJECTS □ CUSTOMERS CON.□»؛ الختم في صف الاستشاري أسفل الجدول، في الجهة اليسرى.",
+          "الصفحات 6–8: أضف انطباعات ختم الاستشاري الظاهرة ومواقعها في مساحة التوقيع السفلية/اليسرى بحسب الصفحة.",
+          "الصفحة 8: احفظ فجوات ترقيم معايير MV كما تظهر، ولا تستنتج بنودًا مفقودة.",
+          "الصفحة 9: أضف انطباع الختم الظاهر يسار مساحة التوقيع؛ احفظ اختلاف ترقيم Termination بين العمودين.",
+          "الصفحتان 10 و11: أضف انطباعي الختم الظاهرين في أسفل النموذج رغم غياب وصف الختم من الفهرس.",
+          "الصفحة 11: احفظ الترقيم المرئي 1،2،3،4،5،9،7،8،9،10،11،12،13 دون تصحيح.",
+          "الصفحة 12: الختم ليس مجرد موضع موصوف؛ انطباعه ظاهر في المساحة الكبيرة أسفل صفوف التوقيع."
+        ],
+        "page_count": 12,
+        "page_notes": [
+          {
+            "criteria_options_confirmed": [
+              "خانات التقييم المطبوعة: نعم، لا، لا ينطبق. النص «لا ينطبق» مقروء بصريًا في رأس الجدول.",
+              "القائمة تضم 26 بندًا؛ لا أعيد نسخها هنا."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يسجل عدم وجود ختم، لكن الصورة تظهر خانة «الختم» وانطباع ختم واضحًا.",
+              "لا غموض ملحوظ في خيار «لا ينطبق» بالصورة؛ وصف الفهرس له بأنه مشوش جزئيًا لا تؤيده معاينة الصورة الواضحة."
+            ],
+            "page": 1,
+            "printed_title_confirmed": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+            "project_label_visible": "حقل الإدارة/المكتب مطبوع فيه: الرياض / التخطيط والإنشاءات - الشرق.",
+            "signatures_and_stamp_boxes": [
+              "اسم ممثل الاستشاري والتوقيع",
+              "اسم ممثل شركة PDC والتوقيع",
+              "خانة مطبوعة بعنوان «الختم» مع انطباع ختم ظاهر"
+            ],
+            "stamp_position_description": "أسفل الجدول، في أقصى اليسار؛ الختم داخل الخانة اليسرى المجاورة مباشرةً لصفّي التوقيع، وليس داخل صف توقيع أي ممثل."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "يوصف موقع الختم في الفهرس بأنه أسفل النموذج، وهذا صحيح إجمالًا، لكن الختم المصور في الجهة المقابلة لخانة «ختم الاستشاري»؛ احفظ الجانبين منفصلين."
+            ],
+            "page": 2,
+            "printed_title_confirmed": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+            "project_label_visible": "دائرة التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري والتوقيع",
+              "ممثل المقاول والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "خانة مطبوعة «ختم الاستشاري» وانطباع ختم ظاهر"
+            ],
+            "stamp_position_description": "في أسفل النموذج: خانة الختم المطبوعة في النصف الأيمن من الصف السفلي؛ انطباع الختم ظاهر في الخانة المقابلة باليسار."
+          },
+          {
+            "criteria_options_confirmed": [
+              "Cable laying L V / H V",
+              "Jointing termination L V / H V",
+              "Inside S/S work",
+              "Concreting",
+              "Equipment installation",
+              "New scheme site visiting",
+              "Excavation and other work"
+            ],
+            "discrepancies_or_uncertainties": [
+              "العنوان الإنجليزي مطبوع «CONTRCTOR» كما هو، لا «CONTRACTOR».",
+              "الفهرس يقول «REPORT FOR CONTRACTOR DAILY»، لكن الصورة تطبع «REPORT FOR CONTRCTOR DAILY» (حرف A غير موجود).",
+              "الفهرس يسجل الختم؛ الصورة تؤكد وجود عنوانه وانطباعه في المنطقة الوسطى أسفل الجدول."
+            ],
+            "page": 3,
+            "printed_title_confirmed": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+            "project_label_visible": "دائرة التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "الاستشاري: اسم وتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): التوقيع",
+              "خانة/تسمية «ختم الاستشاري» وانطباع ختم ظاهر"
+            ],
+            "stamp_position_description": "أسفل الجدول، تحت سطر اسم/توقيع الاستشاري وقبل صف توقيع PDC؛ الانطباع في وسط مساحة الختم."
+          },
+          {
+            "criteria_options_confirmed": [
+              "Cable laying L V / H V",
+              "Jointing termination L V / H V",
+              "Inside S/S work",
+              "Concreting",
+              "Equipment installation",
+              "New scheme site visiting",
+              "Excavation and other work",
+              "SECTION: PROJECTS □ CUSTOMERS CON.□ (مربعا الاختيار مطبوعان)"
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يصف خيار القسم بعبارة «PROJECTS / CUSTOMERS CON.»؛ الصورة تطبع مربعات اختيار: «PROJECTS □ CUSTOMERS CON.□»، لا شرطة مائلة.",
+              "الفهرس يصف ختمًا أسفل النموذج؛ الصورة تظهر تسمية «الختم» في صف الاستشاري وانطباعًا في خانته اليسرى، لا ختمًا في نهاية النموذج."
+            ],
+            "page": 4,
+            "printed_title_confirmed": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+            "project_label_visible": "دائرة التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم الاستشاري والتوقيع",
+              "المهندس المختص والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "خانة «الختم» وانطباع ختم ظاهر"
+            ],
+            "stamp_position_description": "أسفل الجدول في صف الاستشاري: الخانة المخصصة للختم في النصف الأيسر، بينما اسم الاستشاري/الانطباع المطبوع يظهر في النصف الأيسر؛ صفوف المهندس المختص وPDC أسفل ذلك."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "العنوان الإنجليزي المطبوع «CONTRCTOR WEEKLY PROGRAM»؛ الفهرس يورده «CONTRACTOR WEEKLY PROGRAM» ويصحح ضمنيًا تهجئة العنوان.",
+              "الفهرس يضع الختم قرب حقول ممثل PDC؛ الصورة تبيّن خانة الختم المطبوعة قرب بيانات PDC، لكن الانطباع الفعلي في مستطيل مستقل أسفل صفوف التوقيع."
+            ],
+            "page": 5,
+            "printed_title_confirmed": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+            "project_label_visible": "دائرة التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري: الاسم والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم وخانة «الختم»",
+              "خانة منفصلة واسعة لانطباع الختم، والانطباع ظاهر"
+            ],
+            "stamp_position_description": "أسفل صفّي الاستشاري وPDC في مستطيل عريض مستقل؛ الختم في منتصف المستطيل تقريبًا، بعيدًا عن الجدول وصف التوقيعات."
+          },
+          {
+            "criteria_options_confirmed": [
+              "خيارا الإجابة مطبوعان بعمودين: NO / YES، وبالعربية: لا / نعم.",
+              "تظهر البنود 1، 2، 2.1–2.6، بما فيها النص المطبوع «In case of unavailability of profile please make sure of following:»؛ لا أعيد نسخ القائمة."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس لا يضم هذه الصفحة ضمن مدخلات تفاصيلها في النص المعروض؛ الصورة تؤكد وجودها كصفحة 6، ورمزها FORM-SEC-06.",
+              "لم تُسجل بيانات مواقع/مقاولين من الحقول الفارغة."
+            ],
+            "page": 6,
+            "printed_title_confirmed": "قواعد المحطات / Substation Foundation",
+            "project_label_visible": "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم مهندس الاستشاري والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "خانة «ختم الاستشاري» وانطباع ختم ظاهر"
+            ],
+            "stamp_position_description": "أسفل الملاحظات وفي المنطقة الوسطى قبل صف توقيع PDC؛ تسمية «ختم الاستشاري» بمحاذاة يمين المنطقة، والانطباع في وسطها."
+          },
+          {
+            "criteria_options_confirmed": [
+              "خيارا الإجابة مطبوعان NO / YES، وبالعربية لا / نعم.",
+              "سبعة بنود مرقمة 1–7؛ تتضمن صياغة البند 5 «Less than 5 OHM» و«No water insert during the measurement» كما تظهر بالإنجليزية."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس لا يضم هذه الصفحة ضمن مدخلات تفاصيلها في النص المعروض؛ الصورة تؤكد وجودها كصفحة 7، ورمزها FORM-SEC-UG-08.",
+              "التهجئة الإنجليزية «properly drive» ظاهرة في البند 2؛ تُحفظ كما طُبعت."
+            ],
+            "page": 7,
+            "printed_title_confirmed": "تأريض المحطات / Substation Earthing",
+            "project_label_visible": "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم مهندس الاستشاري والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "خانة «ختم الاستشاري» وانطباع ختم ظاهر"
+            ],
+            "stamp_position_description": "أسفل الملاحظات في الجهة اليسرى من مساحة التوقيع العليا؛ اسم المهندس وتوقيعه في الجهة اليمنى، وصف توقيع PDC يمتد أسفل المساحة."
+          },
+          {
+            "criteria_options_confirmed": [
+              "خيارا الإجابة مطبوعان YES / NO، وبالعربية نعم / لا.",
+              "تظهر أقسام Substation Room وMV-RMU Switchgear وTransformers وLV Panel وEarth-Fault Indicator. الترقيم الظاهر يتضمن فجوات، منها 2.4 و2.7 غير ظاهرتين، مع استمرار الترقيم كما في الأصل."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يعرض عنوانًا بصياغة «فحص محطة التوزيع الفرعي والمعدات الكهربائية»؛ الصورة تقرأ «فحص محطة التوزيع الفرعية والمعدات الكهربائية».",
+              "الفهرس لا يسجل ختمًا لهذه الصفحة؛ الصورة تظهر «ختم الاستشاري» وانطباع الختم بوضوح.",
+              "ترقيم MV ظاهر على نحو متقطع (2.1، 2.2، 2.3، 2.5، 2.6، 2.8، 2.9)؛ لا يُعرف إن كان إسقاطًا مقصودًا أو خطأ طباعة."
+            ],
+            "page": 8,
+            "printed_title_confirmed": "فحص محطة التوزيع الفرعية والمعدات الكهربائية / (Substation and Electrical Equipment inspection)",
+            "project_label_visible": "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم مهندس الاستشاري والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "تسمية «ختم الاستشاري» وانطباع ختم ظاهر"
+            ],
+            "stamp_position_description": "في أسفل الجدول مباشرةً، داخل الجزء الأيسر من مساحة توقيع المهندس الاستشاري؛ اسم المهندس والتوقيع في الجزء الأيمن، ثم صف PDC أسفل المساحة."
+          },
+          {
+            "criteria_options_confirmed": [
+              "خيارا الإجابة YES / NO، وبالعربية نعم / لا.",
+              "قسم A. SPLICING مرقم 1–14؛ قسم B. Termination يعيد الترقيم 1–4 ثم يقفز إلى 6–13 بالإنجليزية، بينما العمود العربي يبدو متصلًا 1–12."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يسجل عدم وجود ختم، لكن الصورة تظهر انطباع ختم واضحًا في يسار مساحة التوقيع.",
+              "الفهرس يورد عنوانًا يتضمن علامة «+»؛ العنوان المرئي يفصل بين وصلات لحام ووصلات نهاية دون علامة + واضحة.",
+              "في قسم النهايات، البند الإنجليزي بعد 4 مطبوع 6، ويليه 7–13؛ مقابلاته العربية لا تطابق الترقيم الإنجليزي تمامًا. لا تصحح الأرقام."
+            ],
+            "page": 9,
+            "printed_title_confirmed": "وصلات لحام ووصلات نهاية / (Splicing / Termination)",
+            "project_label_visible": "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم مهندس الاستشاري والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "انطباع ختم ظاهر في خانة أسفل الجدول"
+            ],
+            "stamp_position_description": "أسفل الجدول في مساحة التوقيع العلوية، في النصف الأيسر؛ اسم المهندس وتوقيعه في النصف الأيمن. لا تظهر تسمية مطبوعة «ختم» قرب الانطباع."
+          },
+          {
+            "criteria_options_confirmed": [
+              "نوع التفتيش: Scheduled / مجدول، Unscheduled / غير مجدول.",
+              "الحقول الأخرى تشمل Safety Application in Site وRecommendations وAction Taken؛ ليست خيارات نعم/لا."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يذكر ثلاثة أدوار توقيع منها «معد التقرير»؛ الصورة فيها حقل توقيع منفصل لمعد التقرير قرب بيانات التقرير، إلى جانب توقيعي الاستشاري وPDC.",
+              "الفهرس يسجل عدم وجود ختم؛ الصورة تظهر انطباع ختم أسفل صفوف التوقيع."
+            ],
+            "page": 10,
+            "printed_title_confirmed": "تقرير تفتيش السلامة (Safety Inspection Report)",
+            "project_label_visible": "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "خانة توقيع معد التقرير (Signature)",
+              "ممثل الاستشاري والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "انطباع ختم ظاهر في الجزء السفلي"
+            ],
+            "stamp_position_description": "في أسفل النموذج تحت صفّي ممثل الاستشاري وPDC؛ الانطباع في النصف الأيمن من الخانة السفلية، والرمز FORM-SEC-OH-22 في النصف الأيسر."
+          },
+          {
+            "criteria_options_confirmed": [
+              "عمودا الإجابة مطبوعان Yes / No، وبالعربية نعم / لا.",
+              "الترقيم المرئي: 1، 2، 3، 4، 5، 9، 7، 8، 9، 10، 11، 12، 13؛ يُحفظ كما هو."
+            ],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يسجل عدم وجود ختم؛ الصورة تعرض انطباع ختم واضحًا أسفل التوقيعات.",
+              "هناك قفزة وتكرار مرئيان في الترقيم: بعد البند 5 يأتي 9، ثم 7 و8 ثم 9 مرة أخرى؛ لا توحيد أو تصحيح.",
+              "نص بند القائمة رقم 9 الظاهر في الإنجليزية «JOINTBAY READY WITH TENT PROVIDED ...»؛ يقابل في خانة الرقم العربية 9 أيضًا، ما يثبت التكرار في الطباعة."
+            ],
+            "page": 11,
+            "printed_title_confirmed": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+            "project_label_visible": "الدائرة: التخطيط والإنشاءات - الشرق؛ الإدارة: الرياض.",
+            "signatures_and_stamp_boxes": [
+              "ممثل الاستشاري والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "انطباع ختم ظاهر في المنطقة السفلية"
+            ],
+            "stamp_position_description": "أسفل صفّي التوقيع في القسم السفلي الأيمن؛ الرمز SEC-FORM-26 مطبوع في الجزء السفلي الأيسر من الإطار."
+          },
+          {
+            "criteria_options_confirmed": [],
+            "discrepancies_or_uncertainties": [
+              "الفهرس يذكر قياسات متعددة؛ الصورة تعرض جدولًا متعدد الأعمدة بعناوين إنجليزية رأسية، وبعض المقابلات العربية الصغيرة/الرأسية غير مؤكدة القراءة.",
+              "الفهرس يسجل وجود ختم؛ الصورة تؤكد تسمية الخانة والانطباع. لا يمكن تأكيد مواقع تفصيلية أخرى داخل الجدول دون تخمين إحداثيات."
+            ],
+            "page": 12,
+            "printed_title_confirmed": "نموذج القياس (MEASUREMENT SHEET)",
+            "project_label_visible": "مكتب/دائرة: التخطيط والإنشاءات - الشرق؛ الرياض.",
+            "signatures_and_stamp_boxes": [
+              "اسم مندوب المقاول والتوقيع",
+              "اسم مهندس الاستشاري والتوقيع",
+              "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) والتوقيع",
+              "خانة «ختم الاستشاري» وانطباع ختم ظاهر"
+            ],
+            "stamp_position_description": "أسفل الجدول وصفوف التوقيع، في المساحة الكبيرة الأخيرة؛ التسمية «ختم الاستشاري» قرب أعلى يمين المساحة والانطباع قريب من وسطها."
+          }
+        ],
+        "stamp_application_recommendation": "لا تعتمد خانة ختم موحدة موضعًا واحدًا لكل النماذج. استخدم الخانة المطبوعة أو الموضع المسمى لكل صفحة على حدة: الصفحة 1 أسفل يسار الجدول؛ الصفحة 2 أسفل يمينًا كتسمية مع الانطباع المقابل يسارًا؛ الصفحة 3 وسطًا أسفل توقيع الاستشاري؛ الصفحة 4 في يسار صف الاستشاري؛ الصفحة 5 في مستطيل مستقل أسفل صفوف التوقيع؛ الصفحات 6–8 و12 في المساحة المخصصة/السفلية وفق وصف كل صفحة؛ الصفحات 9–11 يظهر فيها انطباع بالخانة السفلية حتى دون تسمية ختم واضحة في 9–11. لا تضع الختم فوق حقول التوقيع أو داخل الجدول.",
+        "visual_review_complete": true
+      }
+    }
+  ]
+}

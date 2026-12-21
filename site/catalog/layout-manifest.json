@@ -1,0 +1,856 @@
+{
+  "unique_layout_count": 31,
+  "pages_total": 52,
+  "layouts": [
+    {
+      "layout_id": "layout-01",
+      "pixel_sha256": "ab3537c55913e6e722ef8c2f69a09e26a9b9b1a3fb4467bbd260f8f65f46d9e1",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 1,
+        "title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-1.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-01.png",
+        "form_id": "excavation-cables-p01"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 1,
+          "title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-1.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-01.png",
+          "form_id": "excavation-cables-p01"
+        },
+        {
+          "collection": "meters",
+          "page": 1,
+          "title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-1.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-01.png",
+          "form_id": "meters-p01"
+        },
+        {
+          "collection": "overhead-lines",
+          "page": 1,
+          "title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-1.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-01.png",
+          "form_id": "overhead-lines-p01"
+        },
+        {
+          "collection": "stations",
+          "page": 1,
+          "title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-1.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-01.png",
+          "form_id": "stations-p01"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-02",
+      "pixel_sha256": "8922ac33192978ae354c5732111e0c83c18e485908228ca299df6229adcce39d",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 2,
+        "title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-2.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-02.png",
+        "form_id": "excavation-cables-p02"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 2,
+          "title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-2.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-02.png",
+          "form_id": "excavation-cables-p02"
+        },
+        {
+          "collection": "meters",
+          "page": 2,
+          "title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-2.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-02.png",
+          "form_id": "meters-p02"
+        },
+        {
+          "collection": "overhead-lines",
+          "page": 2,
+          "title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-2.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-02.png",
+          "form_id": "overhead-lines-p02"
+        },
+        {
+          "collection": "stations",
+          "page": 2,
+          "title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-2.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-02.png",
+          "form_id": "stations-p02"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-03",
+      "pixel_sha256": "0de360cda487967c9c5a594568d4c7bab5bb750346f1be434fff4743909cb7cb",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 3,
+        "title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-3.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-03.png",
+        "form_id": "excavation-cables-p03"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 3,
+          "title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-3.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-03.png",
+          "form_id": "excavation-cables-p03"
+        },
+        {
+          "collection": "meters",
+          "page": 3,
+          "title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-3.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-03.png",
+          "form_id": "meters-p03"
+        },
+        {
+          "collection": "overhead-lines",
+          "page": 3,
+          "title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-3.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-03.png",
+          "form_id": "overhead-lines-p03"
+        },
+        {
+          "collection": "stations",
+          "page": 3,
+          "title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRACTOR DAILY",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-3.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-03.png",
+          "form_id": "stations-p03"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-04",
+      "pixel_sha256": "e1e40a4d17b3a5dda86fa6780b619fe9d549bbcc48fa265fa6026004e856f9f9",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 4,
+        "title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-4.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-04.png",
+        "form_id": "excavation-cables-p04"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 4,
+          "title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-4.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-04.png",
+          "form_id": "excavation-cables-p04"
+        },
+        {
+          "collection": "meters",
+          "page": 4,
+          "title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-4.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-04.png",
+          "form_id": "meters-p04"
+        },
+        {
+          "collection": "overhead-lines",
+          "page": 4,
+          "title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-4.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-04.png",
+          "form_id": "overhead-lines-p04"
+        },
+        {
+          "collection": "stations",
+          "page": 4,
+          "title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-4.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-04.png",
+          "form_id": "stations-p04"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-05",
+      "pixel_sha256": "38f3dc03567e433bd94943f8a5e12b960dfc4f6e3156fcbbc0f633b89d3b97e7",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 5,
+        "title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-5.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-05.png",
+        "form_id": "excavation-cables-p05"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 5,
+          "title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-5.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-05.png",
+          "form_id": "excavation-cables-p05"
+        },
+        {
+          "collection": "meters",
+          "page": 5,
+          "title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-5.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-05.png",
+          "form_id": "meters-p05"
+        },
+        {
+          "collection": "overhead-lines",
+          "page": 5,
+          "title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-5.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-05.png",
+          "form_id": "overhead-lines-p05"
+        },
+        {
+          "collection": "stations",
+          "page": 5,
+          "title": "برنامج العمل الأسبوعي للمقاول / CONTRACTOR WEEKLY PROGRAM",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-5.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-05.png",
+          "form_id": "stations-p05"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-06",
+      "pixel_sha256": "f8972eb92e91a24be42ca1e45f7d33e26df0e44b6bb05123fb64391da2e23fa9",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 6,
+        "title": "أعمال الحفر وتمديد الكوابل / Excavation & Cable Laying Work",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-6.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-06.png",
+        "form_id": "excavation-cables-p06"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 6,
+          "title": "أعمال الحفر وتمديد الكوابل / Excavation & Cable Laying Work",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-6.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-06.png",
+          "form_id": "excavation-cables-p06"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-07",
+      "pixel_sha256": "86874c42fc04dadcca4d8932164434e7d36a55f76e1e795b0cb6ff4019872bc3",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 7,
+        "title": "لوحة التوزيع / MINIPILLAR",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-7.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-07.png",
+        "form_id": "excavation-cables-p07"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 7,
+          "title": "لوحة التوزيع / MINIPILLAR",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-7.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-07.png",
+          "form_id": "excavation-cables-p07"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-08",
+      "pixel_sha256": "eed78df2573d1d89a7b643c30516745d77b1fd3fec0078f1217d556e5d18d11c",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 8,
+        "title": "تقرير تفتيش السلامة / Safety Inspection Report",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-8.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-08.png",
+        "form_id": "excavation-cables-p08"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 8,
+          "title": "تقرير تفتيش السلامة / Safety Inspection Report",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-8.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-08.png",
+          "form_id": "excavation-cables-p08"
+        },
+        {
+          "collection": "meters",
+          "page": 8,
+          "title": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-8.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-08.png",
+          "form_id": "meters-p08"
+        },
+        {
+          "collection": "overhead-lines",
+          "page": 8,
+          "title": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-8.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-08.png",
+          "form_id": "overhead-lines-p08"
+        },
+        {
+          "collection": "stations",
+          "page": 10,
+          "title": "تقرير تفتيش السلامة (Safety Inspection Report)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-10.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-10.png",
+          "form_id": "stations-p10"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-09",
+      "pixel_sha256": "5d400495803d0b76d6a10d6edd63e235309888367716aeb6bd0a21a46636bd88",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 9,
+        "title": "نموذج متابعة مخالفات الموقع / Site Infraction Form",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-9.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-09.png",
+        "form_id": "excavation-cables-p09"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 9,
+          "title": "نموذج متابعة مخالفات الموقع / Site Infraction Form",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-9.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-09.png",
+          "form_id": "excavation-cables-p09"
+        },
+        {
+          "collection": "meters",
+          "page": 11,
+          "title": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-11.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-11.png",
+          "form_id": "meters-p11"
+        },
+        {
+          "collection": "overhead-lines",
+          "page": 9,
+          "title": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-9.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-09.png",
+          "form_id": "overhead-lines-p09"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-10",
+      "pixel_sha256": "4d6a20b90d9630b6d623cea4b30be35544d445076853c7651b79a4bc0d06d892",
+      "primary": {
+        "collection": "excavation-cables",
+        "page": 10,
+        "title": "نموذج القياس / MEASUREMENT SHEET",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-10.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-10.png",
+        "form_id": "excavation-cables-p10"
+      },
+      "aliases": [
+        {
+          "collection": "excavation-cables",
+          "page": 10,
+          "title": "نموذج القياس / MEASUREMENT SHEET",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/excavation-cables/page-10.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/excavation-cables/original/page-10.png",
+          "form_id": "excavation-cables-p10"
+        },
+        {
+          "collection": "stations",
+          "page": 12,
+          "title": "نموذج القياس (MEASUREMENT SHEET)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-12.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-12.png",
+          "form_id": "stations-p12"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-11",
+      "pixel_sha256": "65eff5f33d59d27b3a395063b503247985b50da8a9939411308c8214ee7a0609",
+      "primary": {
+        "collection": "meters",
+        "page": 6,
+        "title": "تركيب العداد (ج م) / نموذج تركيب عداد عادي / LV METER INSTALLATION",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-6.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-06.png",
+        "form_id": "meters-p06"
+      },
+      "aliases": [
+        {
+          "collection": "meters",
+          "page": 6,
+          "title": "تركيب العداد (ج م) / نموذج تركيب عداد عادي / LV METER INSTALLATION",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-6.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-06.png",
+          "form_id": "meters-p06"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-12",
+      "pixel_sha256": "27bb24cbc29ae5ffc9d269f8ce3aaaf4560cebb3399a211604a7597f49f153b3",
+      "primary": {
+        "collection": "meters",
+        "page": 7,
+        "title": "نموذج إجراء رقم (200) إدخال بيانات العدادات",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-7.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-07.png",
+        "form_id": "meters-p07"
+      },
+      "aliases": [
+        {
+          "collection": "meters",
+          "page": 7,
+          "title": "نموذج إجراء رقم (200) إدخال بيانات العدادات",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-7.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-07.png",
+          "form_id": "meters-p07"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-13",
+      "pixel_sha256": "474492a876b3b630c54ccd74bea657da148c6fc6c2d7ce361f0b11ca54d58ef0",
+      "primary": {
+        "collection": "meters",
+        "page": 9,
+        "title": "صحيفة قياس للعدادات (Measurements sheet for Meters)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-9.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-09.png",
+        "form_id": "meters-p09"
+      },
+      "aliases": [
+        {
+          "collection": "meters",
+          "page": 9,
+          "title": "صحيفة قياس للعدادات (Measurements sheet for Meters)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-9.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-09.png",
+          "form_id": "meters-p09"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-14",
+      "pixel_sha256": "6f676388a4742fe58ce1f3db458393ea24272fd7069e2caf9a6aa12c444e1b8a",
+      "primary": {
+        "collection": "meters",
+        "page": 10,
+        "title": "نموذج إجراء رقم (190) انتهاء التركيبات وإيصال الكهرباء لقاطع العداد",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-10.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-10.png",
+        "form_id": "meters-p10"
+      },
+      "aliases": [
+        {
+          "collection": "meters",
+          "page": 10,
+          "title": "نموذج إجراء رقم (190) انتهاء التركيبات وإيصال الكهرباء لقاطع العداد",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/meters/page-10.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/meters/original/page-10.png",
+          "form_id": "meters-p10"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-15",
+      "pixel_sha256": "c34b21b40ab3aef4774abedf48320aa01da58996f1cce669f2cfe70660657171",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 1,
+        "title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-1.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-01.png",
+        "form_id": "ops-maintenance-p01"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 1,
+          "title": "نموذج التفتيش على موقع عمل (يعبأ لكافة المشاريع)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-1.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-01.png",
+          "form_id": "ops-maintenance-p01"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-16",
+      "pixel_sha256": "28da0f739a32a338649bba39754ec95fe2dd35f70d6bc76562ee0fdaa96c6ade",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 2,
+        "title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-2.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-02.png",
+        "form_id": "ops-maintenance-p02"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 2,
+          "title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-2.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-02.png",
+          "form_id": "ops-maintenance-p02"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-17",
+      "pixel_sha256": "4894fa528b53d114b9ff6b51630916aea6ab2ece1177eb1676103b6725ba9e49",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 3,
+        "title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-3.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-03.png",
+        "form_id": "ops-maintenance-p03"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 3,
+          "title": "برنامج العمل اليومي للمقاول / REPORT FOR CONTRCTOR DAILY",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-3.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-03.png",
+          "form_id": "ops-maintenance-p03"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-18",
+      "pixel_sha256": "5e7de802e7e868e3f42e1dfc27b9cda8c1d491d93844363c76f4a60c05969140",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 4,
+        "title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-4.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-04.png",
+        "form_id": "ops-maintenance-p04"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 4,
+          "title": "برنامج العمل اليومي للاستشاري / DAILY REPORT FOR CONSULTANT",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-4.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-04.png",
+          "form_id": "ops-maintenance-p04"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-19",
+      "pixel_sha256": "4c83e721be4706571966007f2bf72395a2117a276108805c1efde82bb7223e43",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 5,
+        "title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-5.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-05.png",
+        "form_id": "ops-maintenance-p05"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 5,
+          "title": "برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-5.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-05.png",
+          "form_id": "ops-maintenance-p05"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-20",
+      "pixel_sha256": "a778121d0bf13c7baf81e40063864deb0e7dd234f04333d0fceecaec6d658bbf",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 6,
+        "title": "أعمال الحفر وتمديد كابلات / Excavation & Cable Laying Work",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-6.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-06.png",
+        "form_id": "ops-maintenance-p06"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 6,
+          "title": "أعمال الحفر وتمديد كابلات / Excavation & Cable Laying Work",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-6.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-06.png",
+          "form_id": "ops-maintenance-p06"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-21",
+      "pixel_sha256": "1b52e29f1caac291d7475530fdcff1799e41ce59ffe3b327b9758de851520b11",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 7,
+        "title": "وصلات لحام * وصلات نهاية / (Splicing / Termination)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-7.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-07.png",
+        "form_id": "ops-maintenance-p07"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 7,
+          "title": "وصلات لحام * وصلات نهاية / (Splicing / Termination)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-7.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-07.png",
+          "form_id": "ops-maintenance-p07"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-22",
+      "pixel_sha256": "afb9c3c5863b708bb95de8c167405a3f5844689535830539c1c4ee549e7a761d",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 8,
+        "title": "تقرير تفتيش السلامة / (Safety Inspection Report)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-8.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-08.png",
+        "form_id": "ops-maintenance-p08"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 8,
+          "title": "تقرير تفتيش السلامة / (Safety Inspection Report)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-8.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-08.png",
+          "form_id": "ops-maintenance-p08"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-23",
+      "pixel_sha256": "ba622784d73828d9d45952298cfa9da14b1e64f96f4b4748150c01cb2bb3dcd9",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 9,
+        "title": "نموذج متابعة مخالفات الموقع / (Site Infraction Form)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-9.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-09.png",
+        "form_id": "ops-maintenance-p09"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 9,
+          "title": "نموذج متابعة مخالفات الموقع / (Site Infraction Form)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-9.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-09.png",
+          "form_id": "ops-maintenance-p09"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-24",
+      "pixel_sha256": "fa376d95d147d05031dbf92c484fda8fd0fe0a43f0003922bcbd280400f83cf4",
+      "primary": {
+        "collection": "ops-maintenance",
+        "page": 10,
+        "title": "دائرة عمليات وصيانة الشرق - قسم الطوارئ -",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-10.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-10.png",
+        "form_id": "ops-maintenance-p10"
+      },
+      "aliases": [
+        {
+          "collection": "ops-maintenance",
+          "page": 10,
+          "title": "دائرة عمليات وصيانة الشرق - قسم الطوارئ -",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/ops-maintenance/page-10.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/ops-maintenance/original/page-10.png",
+          "form_id": "ops-maintenance-p10"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-25",
+      "pixel_sha256": "7ccfe431daf413dde7a8aabde895166c2907a70a2c4f7722cb128c976dd19fef",
+      "primary": {
+        "collection": "overhead-lines",
+        "page": 6,
+        "title": "نموذج فحص تفصيلي الخطوط الهوائية (المنفذة) / DETAILS OF OVERHEAD LINES (O/H)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-6.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-06.png",
+        "form_id": "overhead-lines-p06"
+      },
+      "aliases": [
+        {
+          "collection": "overhead-lines",
+          "page": 6,
+          "title": "نموذج فحص تفصيلي الخطوط الهوائية (المنفذة) / DETAILS OF OVERHEAD LINES (O/H)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-6.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-06.png",
+          "form_id": "overhead-lines-p06"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-26",
+      "pixel_sha256": "c0215dbd3a2aa0ff8210042c625ec355e83c5bae1ff95ac1fefb742c672e5a48",
+      "primary": {
+        "collection": "overhead-lines",
+        "page": 7,
+        "title": "نموذج فحص الأعمال الهوائية (List O.H. Inspection)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-7.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-07.png",
+        "form_id": "overhead-lines-p07"
+      },
+      "aliases": [
+        {
+          "collection": "overhead-lines",
+          "page": 7,
+          "title": "نموذج فحص الأعمال الهوائية (List O.H. Inspection)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/overhead-lines/page-7.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/overhead-lines/original/page-07.png",
+          "form_id": "overhead-lines-p07"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-27",
+      "pixel_sha256": "243f721ba2e532d23683a293b9b7c0a82f7c11cbfb78dd6a248e272b70de29d6",
+      "primary": {
+        "collection": "stations",
+        "page": 6,
+        "title": "قواعد المحطات / Substation Foundation",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-6.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-06.png",
+        "form_id": "stations-p06"
+      },
+      "aliases": [
+        {
+          "collection": "stations",
+          "page": 6,
+          "title": "قواعد المحطات / Substation Foundation",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-6.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-06.png",
+          "form_id": "stations-p06"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-28",
+      "pixel_sha256": "24c1dd21fa4bd8b39c3d78cab8ee1730832c467005d4ec67abab281e462b89ec",
+      "primary": {
+        "collection": "stations",
+        "page": 7,
+        "title": "تأريض المحطات / Substation Earthing",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-7.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-07.png",
+        "form_id": "stations-p07"
+      },
+      "aliases": [
+        {
+          "collection": "stations",
+          "page": 7,
+          "title": "تأريض المحطات / Substation Earthing",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-7.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-07.png",
+          "form_id": "stations-p07"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-29",
+      "pixel_sha256": "944599ef38ba46b952179a391bed83d54d39aa6eb989c7affd9be46e235a5bbe",
+      "primary": {
+        "collection": "stations",
+        "page": 8,
+        "title": "فحص محطة التوزيع الفرعي والمعدات الكهربائية / Substation and Electrical Equipment inspection",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-8.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-08.png",
+        "form_id": "stations-p08"
+      },
+      "aliases": [
+        {
+          "collection": "stations",
+          "page": 8,
+          "title": "فحص محطة التوزيع الفرعي والمعدات الكهربائية / Substation and Electrical Equipment inspection",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-8.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-08.png",
+          "form_id": "stations-p08"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-30",
+      "pixel_sha256": "7d629e448c70753acfc1dcee9d3cf6918bee321f4b3c3668e28f349a99801d46",
+      "primary": {
+        "collection": "stations",
+        "page": 9,
+        "title": "وصلات لحام + وصلات نهاية / (Splicing / Termination)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-9.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-09.png",
+        "form_id": "stations-p09"
+      },
+      "aliases": [
+        {
+          "collection": "stations",
+          "page": 9,
+          "title": "وصلات لحام + وصلات نهاية / (Splicing / Termination)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-9.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-09.png",
+          "form_id": "stations-p09"
+        }
+      ]
+    },
+    {
+      "layout_id": "layout-31",
+      "pixel_sha256": "4e9ec5aa463e2557056aa8416d1a8183ec42b321b2eeba52aa29f745b3190178",
+      "primary": {
+        "collection": "stations",
+        "page": 11,
+        "title": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+        "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-11.pdf",
+        "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-11.png",
+        "form_id": "stations-p11"
+      },
+      "aliases": [
+        {
+          "collection": "stations",
+          "page": 11,
+          "title": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+          "asset": "/workspace/iscope-meter-form-prototype/templates/stations/page-11.pdf",
+          "raster": "/tmp/muhaid-pdf-raster-check/stations/original/page-11.png",
+          "form_id": "stations-p11"
+        }
+      ]
+    }
+  ]
+}

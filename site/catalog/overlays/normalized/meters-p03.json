@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "meters-p03",
+  "name": "برنامج العمل اليومي للمقاول (REPORT FOR CONTRCTOR DAILY)",
+  "page": 3,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {"id":"contractor","label_ar":"المقاول (CONTRACTOR)","type":"text","box":[807,225,982,258],"confidence":0.97},
+    {"id":"contractor_engineer","label_ar":"مهندس المقاول (CONT.ENG)","type":"text","box":[807,262,982,328],"confidence":0.96},
+    {"id":"mobile","label_ar":"الجوال (Mobile)","type":"text","box":[807,330,982,398],"confidence":0.96},
+    {"id":"daily_signature","label_ar":"التوقيع (Sign)","type":"text","box":[807,401,982,466],"confidence":0.95},
+    {"id":"date","label_ar":"التاريخ (DATE)","type":"date","box":[37,468,356,500],"confidence":0.95},
+    {"id":"day","label_ar":"اليوم","type":"text","box":[708,468,982,500],"confidence":0.94},
+    {"id":"consultant_name","label_ar":"اسم الاستشاري","type":"text","box":[707,928,982,960],"confidence":0.94},
+    {"id":"consultant_signature","label_ar":"التوقيع","type":"text","box":[357,928,707,960],"confidence":0.94},
+    {"id":"pdc_signature","label_ar":"اسم الممثل والتوقيع","type":"text","box":[357,1123,982,1176],"confidence":0.92}
+  ],
+  "criteria": [],
+  "tables": [
+    {
+      "id":"daily_work_log",
+      "label":"جدول أوامر العمل اليومي (الترقيم المطبوع 1–8)",
+      "columns":[
+        {"id":"description","label":"وصف العمل (Jop Descreption)","box":[37,562,289,925]},
+        {"id":"time","label":"الوقت (Time)","box":[290,562,356,925]},
+        {"id":"consultant","label":"اسم الاستشاري (Consultant Name)","box":[357,562,461,925]},
+        {"id":"excavation_length","label":"إجمالي طول الحفر (Exca. Length)","box":[462,562,553,925]},
+        {"id":"station_number","label":"رقم المحطة (S/S NO.)","box":[554,562,630,925]},
+        {"id":"location","label":"الموقع (Location)","box":[632,562,719,925]},
+        {"id":"work_order_type","label":"نوع أمر العمل (W/O Type)","box":[721,562,804,925]},
+        {"id":"work_order_number","label":"رقم أمر العمل (W/O NO.)","box":[806,562,921,925]},
+        {"id":"number","label":"رقم","box":[923,562,982,925]}
+      ],
+      "rows":[
+        {"index":1,"box":[37,616,982,652]},
+        {"index":2,"box":[37,654,982,692]},
+        {"index":3,"box":[37,693,982,731]},
+        {"index":4,"box":[37,733,982,769]},
+        {"index":5,"box":[37,771,982,808]},
+        {"index":6,"box":[37,810,982,848]},
+        {"index":7,"box":[37,850,982,886]},
+        {"index":8,"box":[37,888,982,925]}
+      ]
+    }
+  ],
+  "signatures": [
+    {"id":"consultant","label":"الاستشاري (اسم وتوقيع)","name_box":[707,928,982,960],"signature_box":[357,928,707,960]},
+    {"id":"pdc_representative","label":"ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) (توقيع)","signature_box":[357,1123,982,1176]}
+  ],
+  "project_label": {
+    "text":"دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض",
+    "box":[357,132,982,221],
+    "replaceable":true
+  },
+  "stamp": {
+    "preserved_as_printed":true,
+    "box":[422,998,595,1100]
+  },
+  "unresolved": [
+    {"label":"أنواع العمل السبعة (Cable laying L V / H V؛ Jointing termination L V / H V؛ Inside S/S work؛ Concreting؛ Equipment installation؛ New scheme site visiting؛ Excavation and other work)","reason":"تظهر كصفوف مطبوعة مرقمة 1–7 في النصف الأيسر، لكنها ليست خانات إدخال أو مربعات اختيار؛ لم تُحوّل إلى عناصر criteria قابلة للتأشير."},
+    {"label":"رمز النموذج FORM-SEC-02","reason":"نص مطبوع أسفل الصفحة ومحفوظ كما هو؛ ليس مساحة إدخال."}
+  ]
+}

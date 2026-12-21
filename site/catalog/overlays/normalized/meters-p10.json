@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "meters-p10",
+  "name": "نموذج إجراء رقم (190) انتهاء التركيبات وإيصال الكهرباء لقاطع العداد",
+  "page": 10,
+  "coordinate_system": {
+    "width": 993,
+    "height": 1404,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {"id":"location","label_ar":"الموقع","type":"text","box":[66,271,315,305],"confidence":0.98},
+    {"id":"request_number","label_ar":"رقم الطلب","type":"text","box":[479,271,794,305],"confidence":0.98},
+    {"id":"feed_source_number","label_ar":"رقم مصدر التغذية","type":"text","box":[66,306,315,342],"confidence":0.98},
+    {"id":"contractor_name","label_ar":"اسم المقاول","type":"text","box":[479,306,794,342],"confidence":0.98}
+  ],
+  "criteria": [
+    {"printed_index":1,"label":"سلامة التوصيلات الكهربائية وسلامة العداد والصندوق.","options":[{"value":"yes","label":"نعم","box":[381,420,462,464]},{"value":"no","label":"لا","box":[304,420,381,464]}],"notes_box":[62,420,304,464]},
+    {"printed_index":2,"label":"مناسبة ارتفاع العداد ويكون على وضع متوازن وغير مائل.","options":[{"value":"yes","label":"نعم","box":[381,464,462,507]},{"value":"no","label":"لا","box":[304,464,381,507]}],"notes_box":[62,464,304,507]},
+    {"printed_index":3,"label":"وجود رقم عداد على الصندوق (باستخدام جهاز الترقيم).","options":[{"value":"yes","label":"نعم","box":[381,507,462,551]},{"value":"no","label":"لا","box":[304,507,381,551]}],"notes_box":[62,507,304,551]},
+    {"printed_index":4,"label":"التأكد من توصيلات العداد (مباشر – محول التيار (C.T)).","options":[{"value":"yes","label":"نعم","box":[381,551,462,594]},{"value":"no","label":"لا","box":[304,551,381,594]}],"notes_box":[62,551,304,594]},
+    {"printed_index":5,"label":"تختم العداد والصندوق.","options":[{"value":"yes","label":"نعم","box":[381,594,462,637]},{"value":"no","label":"لا","box":[304,594,381,637]}],"notes_box":[62,594,304,637]},
+    {"printed_index":6,"label":"مطابقة سعة قاطع العداد مع السعة المعتمدة.","options":[{"value":"yes","label":"نعم","box":[381,637,462,680]},{"value":"no","label":"لا","box":[304,637,381,680]}],"notes_box":[62,637,304,680]},
+    {"printed_index":7,"label":"مطابقة بيانات أمر العمل على الطبيعة والتأكد من انتهاء كامل أعمال التركيبات الكهربائية ووصول الكهرباء لقاطع عداد المشترك.","options":[{"value":"yes","label":"نعم","box":[381,680,462,752]},{"value":"no","label":"لا","box":[304,680,381,752]}],"notes_box":[62,680,304,752]}
+  ],
+  "tables": [
+    {"id":"inspection_criteria","label":"البيان","columns":[{"id":"remarks","label":"ملاحظات","box":[62,371,304,752]},{"id":"no","label":"لا","box":[304,371,381,752]},{"id":"yes","label":"نعم","box":[381,371,462,752]},{"id":"statement","label":"البيان","box":[462,371,931,752]}],"rows":[{"index":1,"box":[62,420,931,464]},{"index":2,"box":[62,464,931,507]},{"index":3,"box":[62,507,931,551]},{"index":4,"box":[62,551,931,594]},{"index":5,"box":[62,594,931,637]},{"index":6,"box":[62,637,931,680]},{"index":7,"box":[62,680,931,752]}]}
+  ],
+  "signatures": [
+    {"id":"contractor_representative","label":"مندوب المقاول","name_box":[505,917,854,954],"signature_box":[298,917,435,954]},
+    {"id":"consultant_representative","label":"مندوب الاستشاري","name_box":[505,1013,854,1050],"signature_box":[298,1013,435,1050]},
+    {"id":"pdc_representative","label":"ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)","name_box":[505,1109,854,1146],"signature_box":[298,1109,435,1146]}
+  ],
+  "project_label": {"text":"الشركة السعودية للكهرباء","box":[392,121,597,157],"replaceable":true},
+  "stamp": {"preserved_as_printed":true,"box":[413,1177,588,1280]},
+  "unresolved": [],
+  "summary": "تمت مطابقة الخريطة بصريًا مع رستر الصفحة وPDF المصدر. ملاحظة فعلية: نص المعيار 2 في الفهرس المعتمد («ويكون على وضع») يختلف عن الطباعة المرئية في المصدر («ويكون في وضع»)؛ أُبقي نص الفهرس كما طُلب. يحفظ الختم المطبوع كما هو دون تغطية أو حذف أو إضافة ختم."
+}

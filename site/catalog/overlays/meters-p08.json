@@ -1,0 +1,360 @@
+{
+  "id": "meters-p08",
+  "name": "تقرير تفتيش السلامة (Safety Inspection Report)",
+  "page": 8,
+  "source_image": "/tmp/muhaid-pdf-raster-check/meters/original/page-08.png",
+  "source_pdf": "/workspace/iscope-meter-form-prototype/templates/meters/page-8.pdf",
+  "coordinate_system": {
+    "unit": "pixel",
+    "origin": "top-left",
+    "bounds_convention": "[x0,y0,x1,y1), right/bottom exclusive",
+    "raster_width": 1020,
+    "raster_height": 1320,
+    "raster_size": "1020x1320"
+  },
+  "fields": [
+    {
+      "key": "report_number",
+      "label": "رقم التقرير (Report Number)",
+      "bbox": [
+        70,
+        215,
+        435,
+        275
+      ]
+    },
+    {
+      "key": "report_date",
+      "label": "تاريخ التقرير (Report Date)",
+      "bbox": [
+        435,
+        215,
+        580,
+        275
+      ]
+    },
+    {
+      "key": "area_plant_facility",
+      "label": "المنطقة/المحطة/المنشأة (Area/Plant/Facility)",
+      "bbox": [
+        580,
+        215,
+        954,
+        275
+      ]
+    },
+    {
+      "key": "prepared_by",
+      "label": "أعد التقرير (Prepared By)",
+      "bbox": [
+        70,
+        275,
+        341,
+        334
+      ]
+    },
+    {
+      "key": "inspection_team",
+      "label": "فريق التفتيش؛ أسطر الأعضاء 1–5",
+      "bbox": [
+        341,
+        275,
+        484,
+        588
+      ]
+    },
+    {
+      "key": "inspection_type",
+      "label": "نوع التفتيش: Scheduled يمين / Unscheduled يسار",
+      "bbox": [
+        484,
+        275,
+        954,
+        407
+      ]
+    },
+    {
+      "key": "sent_to",
+      "label": "الجهة المرسل إليها التقرير (Sent To)",
+      "bbox": [
+        580,
+        407,
+        954,
+        508
+      ]
+    },
+    {
+      "key": "response_date",
+      "label": "تاريخ رد الجهة (Response Date)",
+      "bbox": [
+        580,
+        508,
+        954,
+        588
+      ]
+    },
+    {
+      "key": "email",
+      "label": "البريد الإلكتروني (Email)",
+      "bbox": [
+        70,
+        467,
+        341,
+        548
+      ]
+    },
+    {
+      "key": "action_recommendations_safety_matrix",
+      "label": "مصفوفة أحداث تطبيق السلامة بالميدان / التوصيات / الإجراء المتخذ؛ صفوف 1–6",
+      "bbox": [
+        70,
+        588,
+        954,
+        911
+      ]
+    },
+    {
+      "key": "remarks",
+      "label": "ملاحظات (if any)",
+      "bbox": [
+        70,
+        911,
+        954,
+        995
+      ]
+    },
+    {
+      "key": "consultant_representative",
+      "label": "ممثل الاستشاري؛ الاسم/التوقيع",
+      "bbox": [
+        70,
+        995,
+        954,
+        1053
+      ]
+    },
+    {
+      "key": "pdc_representative_and_signatures",
+      "label": "ممثل PDC؛ الاسم/التوقيع، ويتضمن حقل توقيع معد التقرير ضمن التوقيعات",
+      "bbox": [
+        70,
+        407,
+        954,
+        1112
+      ]
+    }
+  ],
+  "printed_regions": {
+    "title": {
+      "label": "تقرير تفتيش السلامة (Safety Inspection Report)",
+      "bbox": [
+        70,
+        133,
+        954,
+        179
+      ]
+    },
+    "project_riyadh": {
+      "label": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض (مطبوع)",
+      "bbox": [
+        70,
+        179,
+        954,
+        215
+      ]
+    },
+    "prepared_report_signature": {
+      "label": "توقيع معد التقرير",
+      "bbox": [
+        70,
+        407,
+        341,
+        467
+      ]
+    },
+    "team_member_rows": [
+      {
+        "row": 1,
+        "bbox": [
+          341,
+          334,
+          484,
+          407
+        ]
+      },
+      {
+        "row": 2,
+        "bbox": [
+          341,
+          407,
+          484,
+          467
+        ]
+      },
+      {
+        "row": 3,
+        "bbox": [
+          341,
+          467,
+          484,
+          508
+        ]
+      },
+      {
+        "row": 4,
+        "bbox": [
+          341,
+          508,
+          484,
+          548
+        ]
+      },
+      {
+        "row": 5,
+        "bbox": [
+          341,
+          548,
+          484,
+          588
+        ]
+      }
+    ],
+    "inspection_choices": {
+      "Scheduled": {
+        "position": "right",
+        "bbox": [
+          744,
+          334,
+          954,
+          407
+        ]
+      },
+      "Unscheduled": {
+        "position": "left",
+        "bbox": [
+          580,
+          334,
+          744,
+          407
+        ]
+      },
+      "note": "النصان ظاهران بلا مربعات اختيار واضحة."
+    },
+    "matrix_rows": [
+      {
+        "row": 1,
+        "bbox": [
+          70,
+          663,
+          954,
+          704
+        ]
+      },
+      {
+        "row": 2,
+        "bbox": [
+          70,
+          704,
+          954,
+          745
+        ]
+      },
+      {
+        "row": 3,
+        "bbox": [
+          70,
+          745,
+          954,
+          787
+        ]
+      },
+      {
+        "row": 4,
+        "bbox": [
+          70,
+          787,
+          954,
+          828
+        ]
+      },
+      {
+        "row": 5,
+        "bbox": [
+          70,
+          828,
+          954,
+          870
+        ]
+      },
+      {
+        "row": 6,
+        "bbox": [
+          70,
+          870,
+          954,
+          911
+        ]
+      }
+    ],
+    "form_code": {
+      "label": "FORM-SEC-OH-22",
+      "bbox": [
+        70,
+        1112,
+        512,
+        1238
+      ]
+    }
+  },
+  "signatures": [
+    {
+      "label": "معد التقرير",
+      "bbox": [
+        70,
+        407,
+        222,
+        467
+      ]
+    },
+    {
+      "label": "ممثل الاستشاري",
+      "bbox": [
+        70,
+        995,
+        954,
+        1053
+      ]
+    },
+    {
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "bbox": [
+        70,
+        1053,
+        954,
+        1112
+      ]
+    }
+  ],
+  "criteria": [],
+  "stamp": {
+    "present_in_source": true,
+    "preserved_as_printed": true,
+    "description": "ختم أزرق مطبوع في المساحة السفلية يمينًا، أسفل صف توقيع PDC؛ مقابل رمز النموذج يسارًا. لا يزال أو يغطى أو يستبدل ولا يضاف ختم آخر.",
+    "bbox": [
+      648,
+      1115,
+      822,
+      1218
+    ],
+    "preview_annotation_over_stamp": false
+  },
+  "printed_text_policy": "حفظ نص النموذج وأخطائه وترقيمه كما طُبع؛ لا تُدرج بيانات فعلية خاصة.",
+  "counts": {
+    "indexed_fields": 13,
+    "mapped_fields": 13,
+    "signatures": 3,
+    "criteria": 0,
+    "team_rows": 5,
+    "matrix_rows": 6
+  }
+}

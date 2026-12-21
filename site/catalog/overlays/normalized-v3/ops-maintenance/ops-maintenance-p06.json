@@ -1,0 +1,1007 @@
+{
+  "schema_version": 3,
+  "id": "ops-maintenance-p06",
+  "name": "أعمال الحفر وتمديد كابلات / Excavation & Cable Laying Work",
+  "page": 6,
+  "source_page_asset": "./templates/ops-maintenance/page-6.pdf",
+  "coordinate_system": {
+    "width": 595.276,
+    "height": 841.89,
+    "origin": "top-left",
+    "units": "pdf_points",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "feeder_no",
+      "label_ar": "رقم المغذي (FEEDER NO)",
+      "type": "text",
+      "box": [
+        78.5,
+        128.5,
+        246,
+        138.9
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "location",
+      "label_ar": "الموقع (LOCATION)",
+      "type": "text",
+      "box": [
+        379.5,
+        128.5,
+        534,
+        138.9
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "work_order_no",
+      "label_ar": "رقم أمر العمل (WORK ORDER NO.)",
+      "type": "text",
+      "box": [
+        95.5,
+        140.9,
+        240.2,
+        151.4
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "contractor",
+      "label_ar": "المقاول (CONTRACTOR)",
+      "type": "text",
+      "box": [
+        379.5,
+        140.9,
+        534,
+        151.4
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "consultant_date",
+      "label_ar": "تاريخ الاستشاري",
+      "type": "date",
+      "box": [
+        297.5,
+        634.2,
+        369.0,
+        645.9
+      ],
+      "shared_key": "visitDate",
+      "confidence": 0.93
+    }
+  ],
+  "criteria": [
+    {
+      "printed_index": 1,
+      "label": "هل الحفريات تقع في حدود المسار المحدد للكابل من الشارع حسب مخطط البلدية؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            173.52,
+            294.0,
+            181.52
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            173.52,
+            294.0,
+            181.52
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 2,
+      "label": "هل منطقة الحفر محاطة بالحواجز اللازمة وإشارات التحذير مبينة جيداً؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            189.3,
+            294.0,
+            197.3
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            189.3,
+            294.0,
+            197.3
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 3,
+      "label": "هل يوجد لوحة عليها شعار الشركة واسم المقاول وصورة من تصريح الحفر؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            210.2,
+            294.0,
+            218.2
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            210.2,
+            294.0,
+            218.2
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 4,
+      "label": "هل وضعت معابر مرور السيارات والمشاة حسب المواصفات؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            225.98,
+            294.0,
+            233.98
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            225.98,
+            294.0,
+            233.98
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 5,
+      "label": "هل أبعاد الحفر حسب مواصفات الشركة؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            237.1,
+            294.0,
+            245.1
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            237.1,
+            294.0,
+            245.1
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 6,
+      "label": "هل تم إزالة مخلفات الحفر قبل تمديد الكوابل؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            252.89,
+            294.0,
+            260.89
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            252.89,
+            294.0,
+            260.89
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 7,
+      "label": "هل هناك عدد كافٍ من العمالة عند التمديد؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            268.89,
+            294.0,
+            276.89
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            268.89,
+            294.0,
+            276.89
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 8,
+      "label": "هل حدث ضرر لأي من الخدمات الموجودة؟ إذا نعم؟ هل تم الاتصال بالجهة المعنية؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            284.68,
+            294.0,
+            292.68
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            284.68,
+            294.0,
+            292.68
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "no"
+    },
+    {
+      "printed_index": 9,
+      "label": "هل تم سحب المياه من الحفرية؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            300.69,
+            294.0,
+            308.69
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            300.69,
+            294.0,
+            308.69
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 10,
+      "label": "هل نفذت المواسير حسب مواصفات الشركة وتم تغطية الفتحات جيداً؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            316.47,
+            294.0,
+            324.47
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            316.47,
+            294.0,
+            324.47
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        },
+        {
+          "value": "not_applicable",
+          "label": "لا ينطبق",
+          "box": [
+            261.0,
+            316.47,
+            294.0,
+            324.47
+          ],
+          "export_text": "لا ينطبق",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "not_applicable"
+    },
+    {
+      "printed_index": 11,
+      "label": "هل وضع الرمل المناسب حسب مواصفات الشركة أسفل وأعلى الكوابل؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            332.48,
+            294.0,
+            340.48
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            332.48,
+            294.0,
+            340.48
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 12,
+      "label": "هل موانع التسرب على أطراف الكوابل في حالة جيدة (غطاء نهاية الكابل)؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            348.26,
+            294.0,
+            356.26
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            348.26,
+            294.0,
+            356.26
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 13,
+      "label": "هل وضعت عجلات سحب الكوابل المناسبة بأعداد كافية جيداً؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            369.16,
+            294.0,
+            377.16
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            369.16,
+            294.0,
+            377.16
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 14,
+      "label": "هل لوحظ أي تلف / عيب في الكابل أثناء تمديده؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            384.95,
+            294.0,
+            392.95
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            384.95,
+            294.0,
+            392.95
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "no"
+    },
+    {
+      "printed_index": 15,
+      "label": "هل وضعت الكوابل على تفريعات مناسبة على الحوامل وربطت كل 3 أمتار؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            400.95,
+            294.0,
+            408.95
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            400.95,
+            294.0,
+            408.95
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 16,
+      "label": "هل الكابل مستقيم بالحفرية بعد إزالة عجلات السحب؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            416.74,
+            294.0,
+            424.74
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            416.74,
+            294.0,
+            424.74
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 17,
+      "label": "هل تم ترك خلوص كافي بين الكوابل حسب المواصفات؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            432.75,
+            294.0,
+            440.75
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            432.75,
+            294.0,
+            440.75
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 18,
+      "label": "هل ترك خلوص كافي بين الخدمات الأخرى حسب المواصفات؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            453.65,
+            294.0,
+            461.65
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            453.65,
+            294.0,
+            461.65
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 19,
+      "label": "هل ختم طرف الكابل المقطوع حديثاً (غطاء نهاية الكابل)؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            474.32,
+            294.0,
+            482.32
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            474.32,
+            294.0,
+            482.32
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 20,
+      "label": "هل تم وضع شريط التحذير؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            490.33,
+            294.0,
+            498.33
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            490.33,
+            294.0,
+            498.33
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 21,
+      "label": "هل تم دفان الحفرية؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            501.22,
+            294.0,
+            509.22
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            501.22,
+            294.0,
+            509.22
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": "yes"
+    },
+    {
+      "printed_index": 22,
+      "label": "إذا كان نوع الحفر حفر دقيق (هل تم صب الخرسانة)؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            512.34,
+            294.0,
+            520.34
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            512.34,
+            294.0,
+            520.34
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": null
+    },
+    {
+      "printed_index": 23,
+      "label": "هل تم سفلتة الحفرية؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            523.23,
+            294.0,
+            531.23
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            523.23,
+            294.0,
+            531.23
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": null
+    },
+    {
+      "printed_index": 24,
+      "label": "في حالة الحفر الدقيق (هل تم كشط الأسفلت وإعادته)؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            539.02,
+            294.0,
+            547.02
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            539.02,
+            294.0,
+            547.02
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": null
+    },
+    {
+      "printed_index": 25,
+      "label": "هل تم إعادة الوضع إلى ما كان عليه؟",
+      "writable": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "نعم",
+          "box": [
+            261.0,
+            555.03,
+            294.0,
+            563.03
+          ],
+          "export_text": "نعم",
+          "font_size": 5.5
+        },
+        {
+          "value": "no",
+          "label": "لا",
+          "box": [
+            261.0,
+            555.03,
+            294.0,
+            563.03
+          ],
+          "export_text": "لا",
+          "font_size": 5.5
+        }
+      ],
+      "default_value": null
+    }
+  ],
+  "tables": [],
+  "signatures": [
+    {
+      "id": "consultant_representative",
+      "label": "مهندس الاستشاري",
+      "name_box": [
+        295.5,
+        617.3,
+        558.3,
+        629.0
+      ],
+      "signature_box": [
+        388.0,
+        634.2,
+        494.5,
+        645.9
+      ],
+      "name_writable": true,
+      "signature_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_writable": true,
+      "signature_writable": true,
+      "name_box": [
+        65,
+        620,
+        266,
+        638
+      ],
+      "signature_box": [
+        65,
+        643,
+        222,
+        661
+      ]
+    }
+  ],
+  "project_label": {
+    "text": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      328.245,
+      665.731,
+      416.794,
+      720.464
+    ]
+  },
+  "verification_status": "complete_visual_calibration",
+  "unresolved": [
+    {
+      "label": "الملاحظة (Remark)",
+      "reason": "نص إرشادي مطبوع ثابت وليس مساحة إدخال."
+    },
+    {
+      "label": "الختم المطبوع",
+      "reason": "محفوظ كما هو ولا تُضاف أو تُغطى أو تُستبدل أي علامة."
+    },
+    {
+      "label": "نص الرياض/الإدارة والقسم المطبوع",
+      "reason": "محتوى ثابت غير قابل للاستبدال."
+    }
+  ],
+  "verification_reference": "tests/visual-audits/ops-maintenance.md#page-6-final-2026-12-07",
+  "safety_quarantine": {
+    "audit": "tests/visual-audits/ops-maintenance.md",
+    "fields": [],
+    "signatures": {},
+    "criteria": []
+  },
+  "verification": {
+    "status": "PASS",
+    "scope": "Source/export checks and full-page review; optional PDC name/signature now use measured dotted leaders and remain non-blocking when blank.",
+    "report": "tests/qa-runs/2026-12-07-ops-maintenance-p06-review/ops-p06-final-export.json",
+    "criteria_rows": 25,
+    "single_yes_no_cell_per_row": true,
+    "sampled_answers": 3,
+    "shared_consultant_name_signature_date": true,
+    "new_blue_pixels_outside_authorized_boxes": 0,
+    "changed_source_pixels_outside_authorized_boxes": 0,
+    "stamp_pixels_changed": 0,
+    "page_complete": true,
+    "preview": "tests/qa-runs/2026-12-07-ops-maintenance-p06-review/previews/export/ops-p06-export-full.png",
+    "PDC_name_signature_autofill_enabled": true
+  },
+  "pdc_source_guides": {
+    "name": {
+      "box": [
+        65,
+        620,
+        266,
+        638
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    },
+    "signature": {
+      "box": [
+        65,
+        643,
+        222,
+        661
+      ],
+      "kind": "dotted-writing-guide",
+      "max_horizontal_run_px": 4,
+      "max_occupied_rows_px": 8,
+      "min_horizontal_runs": 20
+    }
+  }
+}

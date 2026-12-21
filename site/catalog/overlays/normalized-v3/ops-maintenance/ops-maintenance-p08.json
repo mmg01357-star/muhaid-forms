@@ -1,0 +1,536 @@
+{
+  "schema_version": 3,
+  "id": "ops-maintenance-p08",
+  "name": "تقرير تفتيش السلامة / Safety Inspection Report",
+  "page": 8,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {
+      "id": "report_number",
+      "label_ar": "رقم التقرير (Report Number)",
+      "type": "text",
+      "box": [
+        213,
+        216,
+        269,
+        274
+      ],
+      "confidence": 0.98,
+      "writable": true
+    },
+    {
+      "id": "report_date",
+      "label_ar": "تاريخ التقرير (Report Date)",
+      "type": "date",
+      "box": [
+        438,
+        216,
+        503,
+        274
+      ],
+      "shared_key": "visitDate",
+      "confidence": 0.98,
+      "writable": true
+    },
+    {
+      "id": "area_plant_facility",
+      "label_ar": "المنطقة/المحطة/المنشأة (Area/Plant/Facility)",
+      "type": "text",
+      "box": [
+        684,
+        216,
+        802,
+        274
+      ],
+      "confidence": 0.99,
+      "auto_source": [
+        {
+          "form_id": "ops-maintenance-p04",
+          "table_id": "daily-work-orders",
+          "column_id": "sub-no",
+          "row_index": 1
+        }
+      ]
+    },
+    {
+      "id": "report_preparer",
+      "label_ar": "معدّ التقرير (Prepared By)",
+      "type": "text",
+      "box": [
+        72,
+        336,
+        339,
+        404
+      ],
+      "shared_key": "consultantName",
+      "confidence": 0.96,
+      "writable": true
+    },
+    {
+      "id": "inspection_type_unscheduled",
+      "label_ar": "غير مجدول (Unscheduled)",
+      "type": "checkbox",
+      "box": [
+        716,
+        375,
+        728,
+        386
+      ],
+      "confidence": 0.96,
+      "writable": true,
+      "exclusive_group": "inspection_type"
+    },
+    {
+      "id": "inspection_type_scheduled",
+      "label_ar": "مجدول (Scheduled)",
+      "type": "checkbox",
+      "box": [
+        892,
+        375,
+        904,
+        386
+      ],
+      "confidence": 0.96,
+      "writable": true,
+      "exclusive_group": "inspection_type"
+    },
+    {
+      "id": "inspection_team_member_1",
+      "label_ar": "فريق التفتيش (Inspection Team) — 1",
+      "type": "text",
+      "box": [
+        343,
+        338,
+        480,
+        404
+      ],
+      "confidence": 0.98,
+      "writable": true,
+      "shared_key": "consultantName"
+    },
+    {
+      "id": "report_sent_to",
+      "label_ar": "الجهة المرسل إليها التقرير (Report Sent To)",
+      "type": "text",
+      "box": [
+        684,
+        407,
+        802,
+        507
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "response_date",
+      "label_ar": "تاريخ رد الجهة (Response Date)",
+      "type": "date",
+      "box": [
+        684,
+        508,
+        802,
+        589
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "recommendations_row_1",
+      "label_ar": "التوصيات — السطر 1",
+      "type": "text",
+      "box": [
+        341,
+        663,
+        578,
+        703
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "recommendations_row_2",
+      "label_ar": "التوصيات — السطر 2",
+      "type": "text",
+      "box": [
+        341,
+        704,
+        578,
+        744
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "recommendations_row_3",
+      "label_ar": "التوصيات — السطر 3",
+      "type": "text",
+      "box": [
+        341,
+        745,
+        578,
+        785
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "recommendations_row_4",
+      "label_ar": "التوصيات — السطر 4",
+      "type": "text",
+      "box": [
+        341,
+        787,
+        578,
+        827
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "recommendations_row_5",
+      "label_ar": "التوصيات — السطر 5",
+      "type": "text",
+      "box": [
+        341,
+        828,
+        578,
+        868
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "recommendations_row_6",
+      "label_ar": "التوصيات — السطر 6",
+      "type": "text",
+      "box": [
+        341,
+        870,
+        578,
+        910
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "action_taken_row_1",
+      "label_ar": "الإجراء المتخذ — السطر 1",
+      "type": "text",
+      "box": [
+        70,
+        663,
+        341,
+        703
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "action_taken_row_2",
+      "label_ar": "الإجراء المتخذ — السطر 2",
+      "type": "text",
+      "box": [
+        70,
+        704,
+        341,
+        744
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "action_taken_row_3",
+      "label_ar": "الإجراء المتخذ — السطر 3",
+      "type": "text",
+      "box": [
+        70,
+        745,
+        341,
+        785
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "action_taken_row_4",
+      "label_ar": "الإجراء المتخذ — السطر 4",
+      "type": "text",
+      "box": [
+        70,
+        787,
+        341,
+        827
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "action_taken_row_5",
+      "label_ar": "الإجراء المتخذ — السطر 5",
+      "type": "text",
+      "box": [
+        70,
+        828,
+        341,
+        868
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "action_taken_row_6",
+      "label_ar": "الإجراء المتخذ — السطر 6",
+      "type": "text",
+      "box": [
+        70,
+        870,
+        341,
+        910
+      ],
+      "confidence": 0.98,
+      "writable": false
+    },
+    {
+      "id": "remarks",
+      "label_ar": "ملاحظات (if any)",
+      "type": "textarea",
+      "box": [
+        70,
+        954,
+        956,
+        995
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "report_preparer_email",
+      "label_ar": "البريد الإلكتروني (Email)",
+      "type": "text",
+      "box": [
+        72,
+        550,
+        339,
+        587
+      ],
+      "confidence": 0.96,
+      "writable": true
+    }
+  ],
+  "criteria": [],
+  "tables": [
+    {
+      "id": "safety_application_recommendations_actions",
+      "label": "أحداث تطبيق السلامة بالميدان / التوصيات / الإجراء المتخذ",
+      "columns": [
+        {
+          "id": "safety_application",
+          "label": "أحداث تطبيق السلامة الميداني (Safety Application in Site)",
+          "box": [
+            578,
+            590,
+            849,
+            911
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "default_values": [
+            "تصاريح العمل",
+            "نموذج فريق العمل",
+            "بطاقات التعميد والتأهيل"
+          ]
+        },
+        {
+          "id": "recommendations",
+          "label": "التوصيات (Recommendations)",
+          "box": [
+            341,
+            590,
+            578,
+            911
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "default_values": [
+            "تعبئة التصاريح بطريقة سليمة",
+            "التأكد من سلامة النموذج",
+            "التأكد من جميع البطاقات"
+          ]
+        },
+        {
+          "id": "action_taken",
+          "label": "الإجراء المتخذ (Action Taken)",
+          "box": [
+            70,
+            590,
+            341,
+            911
+          ],
+          "writable": true,
+          "confidence": 0.98,
+          "default_values": [
+            "استخدام نموذج التدقيق على تصاريح العمل",
+            "مطابقة جميع أعضاء الفريق",
+            "بطاقة التأهيل المطلوب وتاريخ الصلاحية"
+          ]
+        },
+        {
+          "id": "printed_index",
+          "label": "م (رقم)",
+          "box": [
+            849,
+            590,
+            956,
+            911
+          ],
+          "writable": false
+        }
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "box": [
+            70,
+            663,
+            956,
+            703
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            70,
+            704,
+            956,
+            744
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            70,
+            745,
+            956,
+            786
+          ]
+        },
+        {
+          "index": 4,
+          "box": [
+            70,
+            787,
+            956,
+            827
+          ]
+        },
+        {
+          "index": 5,
+          "box": [
+            70,
+            828,
+            956,
+            869
+          ]
+        },
+        {
+          "index": 6,
+          "box": [
+            70,
+            870,
+            956,
+            911
+          ]
+        }
+      ],
+      "initial_active_rows": 3
+    }
+  ],
+  "signatures": [
+    {
+      "id": "consultant_representative",
+      "label": "ممثل الاستشاري",
+      "name_box": [
+        660,
+        1004,
+        835,
+        1048
+      ],
+      "name_writable": true,
+      "signature_box": [
+        82,
+        1004,
+        320,
+        1048
+      ],
+      "signature_writable": true
+    },
+    {
+      "id": "pdc_representative",
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)",
+      "name_box": [
+        405,
+        1055,
+        585,
+        1092
+      ],
+      "signature_box": [
+        80,
+        1055,
+        315,
+        1092
+      ],
+      "name_writable": true,
+      "signature_writable": true
+    },
+    {
+      "id": "report_preparer_signature",
+      "label": "توقيع معدّ التقرير",
+      "signature_box": [
+        72,
+        467,
+        339,
+        505
+      ],
+      "signature_writable": true,
+      "signer_type": "consultant"
+    }
+  ],
+  "project_label": {
+    "text": "عمليات وصيانة الشرق؛ إدارة كهرباء الرياض",
+    "box": null,
+    "replaceable": false
+  },
+  "stamp": {
+    "preserved_as_printed": true,
+    "box": [
+      648,
+      1116,
+      819,
+      1220
+    ]
+  },
+  "unresolved": [
+    {
+      "label": "أعضاء 2–5",
+      "reason": "المساحة البيضاء المتبقية غير مقسمة بحدود صفوف واضحة في هذه المنطقة؛ لا يمكن تحديد حقول أفراد منفصلة دون تخمين، فبقيت معطلة."
+    },
+    {
+      "label": "مساحة بيانات فريق التفتيش للأعضاء 2–5",
+      "reason": "الخلايا المحيطة بالأرقام المطبوعة متداخلة بنيويًا مع صفوف Report Sent To/Response Date؛ تعيين صناديق إجابة مستقلة قد يغطي تسميات أو بيانات أخرى."
+    },
+    {
+      "label": "تسمية المشروع/الرياض",
+      "reason": "النص المطبوع ظاهر داخل منطقة رأس الإدارة/الدائرة ولا يتوافر صندوق مستقل قابل للاستبدال دون التأثير في النص أو تخطيط الحقل؛ أبقي كما هو."
+    },
+    {
+      "label": "تسمية المشروع",
+      "reason": "لم تُعاير منطقة الاستبدال لهذه النسخة المطبوعة؛ سيبقى النص الأصلي كما هو."
+    }
+  ],
+  "source_page_asset": "./templates/ops-maintenance/page-8.pdf",
+  "verification_status": "complete_visual_calibration",
+  "verification_reference": "tests/visual-audits/ops-maintenance.md#page-8-final-2026-12-07"
+}

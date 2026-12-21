@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "meters-p05",
+  "name": "برنامج العمل الأسبوعي للمقاول (CONTRCTOR WEEKLY PROGRAM)",
+  "page": 5,
+  "coordinate_system": {
+    "width": 1020,
+    "height": 1320,
+    "origin": "top-left",
+    "units": "pixels",
+    "box": "[x0,y0,x1,y1] exclusive right/bottom"
+  },
+  "fields": [
+    {"id":"contractor_name","label_ar":"اسم المقاول (Contractor)","type":"text","box":[96,142,326,202],"confidence":0.96},
+    {"id":"contractor_engineer","label_ar":"مهندس المقاول (Cont. Eng.)","type":"text","box":[96,223,326,310],"confidence":0.96},
+    {"id":"from_date","label_ar":"من تاريخ (From)","type":"date","box":[510,208,688,231],"confidence":0.91},
+    {"id":"to_date","label_ar":"إلى تاريخ (TO)","type":"date","box":[510,260,688,309],"confidence":0.91}
+  ],
+  "criteria": [],
+  "tables": [
+    {
+      "id":"weekly_work_program",
+      "label":"برنامج العمل الأسبوعي للمقاول / CONTRCTOR WEEKLY PROGRAM",
+      "columns":[
+        {"id":"work_description","label":"وصف العمل / WORK DESCRIPTION","box":[95,386,254,757]},
+        {"id":"length","label":"الطول / LENGTH","box":[254,386,328,757]},
+        {"id":"receive_date","label":"تاريخ التسليم للمقاول / RECEIVE DATE","box":[328,386,470,757]},
+        {"id":"substation_number","label":"رقم المحطة / SUB NO.","box":[470,386,555,757]},
+        {"id":"location","label":"الموقع / Location","box":[555,386,633,757]},
+        {"id":"date","label":"التاريخ / Date","box":[633,386,691,757]},
+        {"id":"day","label":"اليوم / Day","box":[691,386,746,757]},
+        {"id":"work_order","label":"رقم أمر العمل / W.O #","box":[746,386,868,757]},
+        {"id":"row_number","label":"الرقم / No.","box":[868,386,919,757]}
+      ],
+      "rows":[
+        {"index":1,"box":[94,386,919,438]},
+        {"index":2,"box":[94,439,919,491]},
+        {"index":3,"box":[94,492,919,544]},
+        {"index":4,"box":[94,545,919,597]},
+        {"index":5,"box":[94,598,919,650]},
+        {"index":6,"box":[94,651,919,702]},
+        {"index":7,"box":[94,703,919,757]}
+      ]
+    }
+  ],
+  "signatures": [
+    {"id":"consultant_representative","label":"ممثل الاستشاري: الاسم والتوقيع","name_box":[510,780,736,840],"signature_box":[96,780,510,840]},
+    {"id":"pdc_representative","label":"ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC): الاسم، والخانة الموسومة «الختم»","name_box":[328,870,536,929]}
+  ],
+  "project_label": {
+    "text":"التخطيط والإنشاءات - الشرق",
+    "box":[715,279,900,304],
+    "replaceable":true
+  },
+  "stamp": {
+    "preserved_as_printed":true,
+    "box":[421,940,592,1042]
+  },
+  "unresolved": [
+    {"label":"تسمية الإدارة: الرياض؛ وبيانات الدائرة المطبوعة","reason":"قيمتا المشروع/الإدارة الزرقاوان في موضعين منفصلين من الرأس؛ لا يمكن تمثيلهما بمستطيل استبدال واحد دون تغطية التسميات المطبوعة، لذلك لم يُحدّد لهما نطاق استبدال."},
+    {"label":"اسم وتوقيع ممثل PDC","reason":"المساحة الفارغة قابلة للرؤية، لكن تسمية «الختم» في الصف نفسه تجعل حدود مساحة الاسم/التوقيع الدقيقة ملتبسة؛ لم يُخمن نطاق توقيع أو ختم قابل للكتابة."}
+  ]
+}

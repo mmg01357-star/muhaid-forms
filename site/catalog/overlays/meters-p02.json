@@ -1,0 +1,270 @@
+{
+  "id": "meters-p02",
+  "name": "بطاقة تسليم الموقع للمقاول (SITE INSPECTION CARD)",
+  "page": 2,
+  "coordinate_system": {
+    "unit": "pixel",
+    "origin": "top-left",
+    "bbox_convention": "[left, top, right, bottom), right and bottom exclusive",
+    "raster_size": [
+      993,
+      1404
+    ],
+    "source": "/tmp/muhaid-pdf-raster-check/meters/original/page-02.png"
+  },
+  "source_pdf": "/workspace/iscope-meter-form-prototype/templates/meters/page-2.pdf",
+  "printed_title": "بطاقة تسليم الموقع للمقاول / SITE INSPECTION CARD",
+  "fields": [
+    {
+      "id": "feeder_no",
+      "label": "رقم المغذي (FEEDER NO)",
+      "type": "entry",
+      "bbox": [
+        55,
+        222,
+        413,
+        296
+      ]
+    },
+    {
+      "id": "location",
+      "label": "الموقع (LOCATION)",
+      "type": "entry",
+      "bbox": [
+        414,
+        222,
+        659,
+        296
+      ]
+    },
+    {
+      "id": "work_order_no",
+      "label": "رقم أمر العمل (WORK ORDER NO.)",
+      "type": "entry",
+      "bbox": [
+        660,
+        222,
+        938,
+        296
+      ]
+    },
+    {
+      "id": "consultant",
+      "label": "الاستشاري (CONSULTANT)",
+      "type": "entry",
+      "bbox": [
+        55,
+        298,
+        348,
+        369
+      ]
+    },
+    {
+      "id": "contractor",
+      "label": "المقاول (CONTRACTOR)",
+      "type": "entry",
+      "bbox": [
+        349,
+        298,
+        938,
+        369
+      ]
+    },
+    {
+      "id": "site_visit_date",
+      "label": "تاريخ زيارة الموقع (SITE VISIT DATE)",
+      "type": "entry",
+      "bbox": [
+        55,
+        371,
+        938,
+        431
+      ]
+    },
+    {
+      "id": "date",
+      "label": "التاريخ (Date)",
+      "type": "entry",
+      "bbox": [
+        55,
+        433,
+        206,
+        521
+      ]
+    },
+    {
+      "id": "time",
+      "label": "الوقت (Time)",
+      "type": "entry",
+      "bbox": [
+        207,
+        433,
+        310,
+        521
+      ]
+    },
+    {
+      "id": "remarks",
+      "label": "الملاحظات (Remarks)",
+      "type": "entry",
+      "bbox": [
+        311,
+        433,
+        719,
+        521
+      ]
+    },
+    {
+      "id": "party",
+      "label": "المقاول/الاستشاري",
+      "type": "entry",
+      "bbox": [
+        720,
+        433,
+        938,
+        521
+      ]
+    },
+    {
+      "id": "remarks_rows",
+      "label": "صفوف تدوين الملاحظات",
+      "type": "repeating_area",
+      "bbox": [
+        311,
+        522,
+        719,
+        852
+      ],
+      "row_count": 8,
+      "row_boundaries_y": [
+        522,
+        563,
+        604,
+        645,
+        686,
+        727,
+        769,
+        810,
+        852
+      ]
+    },
+    {
+      "id": "party_rows",
+      "label": "صفوف بيانات المقاول/الاستشاري",
+      "type": "repeating_area",
+      "bbox": [
+        720,
+        522,
+        938,
+        852
+      ],
+      "row_count": 8,
+      "row_boundaries_y": [
+        522,
+        563,
+        604,
+        645,
+        686,
+        727,
+        769,
+        810,
+        852
+      ]
+    },
+    {
+      "id": "signature_block",
+      "label": "أسماء الممثلين والتوقيعات الثلاثة",
+      "type": "signature_group",
+      "bbox": [
+        55,
+        973,
+        938,
+        1117
+      ],
+      "rows": [
+        {
+          "label": "اسم ممثل الاستشاري / التوقيع",
+          "bbox": [
+            55,
+            973,
+            938,
+            1021
+          ]
+        },
+        {
+          "label": "اسم ممثل المقاول / التوقيع",
+          "bbox": [
+            55,
+            1022,
+            938,
+            1069
+          ]
+        },
+        {
+          "label": "اسم ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) / التوقيع",
+          "bbox": [
+            55,
+            1070,
+            938,
+            1117
+          ]
+        }
+      ]
+    }
+  ],
+  "field_count": 13,
+  "criteria": [],
+  "criteria_count": 0,
+  "signature_count": 3,
+  "signatures": [
+    "ممثل الاستشاري",
+    "ممثل المقاول",
+    "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC)"
+  ],
+  "printed_regions": [
+    {
+      "id": "project_label",
+      "label": "الدائرة: التخطيط والإنشاءات - الشرق؛ إدارة كهرباء: الرياض.",
+      "bbox": [
+        55,
+        128,
+        938,
+        221
+      ],
+      "prefilled": true
+    },
+    {
+      "id": "printed_notice",
+      "label": "تنبيه مطبوع: حسب شروط العقد، الكشف على الموقع مسؤولية المقاول، ويجب توقيع النموذج من قبل الاستشاري/المقاول في حالة عدم وجود ملاحظات تعيق التنفيذ.",
+      "bbox": [
+        55,
+        853,
+        938,
+        972
+      ]
+    }
+  ],
+  "stamp": {
+    "label": "ختم الاستشاري",
+    "bbox": [
+      55,
+      1118,
+      496,
+      1260
+    ],
+    "present_in_source": true,
+    "preserved_as_is": true,
+    "handling": "الختم الأزرق المطبوع محفوظ كما هو؛ لا حذف أو تغطية أو استبدال ولا إضافة ختم. المعاينة لا ترسم أو تضع أي تمييز داخل بصمة الختم، المرئية تقريبًا ضمن [197,1142,367,1243]."
+  },
+  "validation": {
+    "field_count_matches_catalog": true,
+    "criteria_count_matches_catalog": 0,
+    "all_boxes_within_raster": true,
+    "stamp_uncovered_in_preview": true
+  },
+  "notes": [
+    "لا توجد معايير/قائمة تحقق في سجل هذه الصفحة.",
+    "الختم جزء مطبوع ظاهر في الأصل ومحفوظ دون تعديل.",
+    "أخطاء النص المطبوع وترقيمه لم تُحرر."
+  ]
+}

@@ -1,4 +1,4 @@
-name: Publish public test preview
+name: Publish Muhaid Forms to GitHub Pages
 on:
   push:
     branches: [main]
@@ -18,58 +18,18 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Reassemble and verify bundle
+      - name: Verify v1.0.65 website files
         run: |
-          cat pages-bundle-*.part > /tmp/bundle.zip
-          echo 'be1f6e7aa9e0ee56f265bc1ebed7a75c549a2ca8e8ffcae55ce7760ed2b5a191  /tmp/bundle.zip' | sha256sum -c -
-          echo 'df8e89add7515ea106491f9650734a15e984c752da5e05dd07bd80cb6b72e8ab  site-update-20261210.zip' | sha256sum -c -
-          echo 'bcbe24292989ccb0b15d6fb0cc8f7e7c8a838c972ea1129a3556c0d2f48bbde7  site-update-20261212-final.zip' | sha256sum -c -
-          echo '96d219b748991865534e84953031e65840f0636cd986f58bf38f95fb93e2076f  site-update-20261212-airlines.zip' | sha256sum -c -
-          echo 'b226b54a0334bf87d04109b89b76327c0495e1c2587059a27255037926ffca39  site-update-20261212-excavation-cables.zip' | sha256sum -c -
-          echo 'f0e7db229b9728cc78fcba766965ae83882d6fec56705579416f98277b2be13d  site-update-20261213-pdc-all-groups.zip' | sha256sum -c -
-          echo 'dd86445479dec199efcd933fc61ab1539e092164abffbe92b26be71375bc4120  site-update-20261213-general-data-assessment-groups.zip' | sha256sum -c -
-          echo 'ed4bf50d02214bf0b17f86ad0eed5163e0a84efcf2a7525e96a7089747cf7d78  site-update-20261214-v45-reviewed-batch.zip' | sha256sum -c -
-          echo '5ed3dc4a631553c6572c0d944811f4478a5d027961fd33822c104dc21b702536  site-update-20261214-approved-batch.zip' | sha256sum -c -
-          echo '4e496fa598b0cc4762d5f620bda481d08959feeb1036e6bf922229ec0d6b462b  site-update-20261215-excavation-activities-safety.zip' | sha256sum -c -
-          echo 'e79cc38f3ecd794e1a9f2b841b69b67f5d4d2174d3b067b7b987a596e795365e  site-update-20261215-followup-fixes.zip' | sha256sum -c -
-          echo '8f4d1771427f46d4974a0ec2a3a7e09375a447bf85854c919fad9c5e3eaa9739  site-update-20261215-approved-ui-orders.zip' | sha256sum -c -
-          echo 'ed93a0d6ed5f41919db4b3112ce047df3d59eeeb9280cae8c62d9806cc785da6  site-update-20261215-installed-pwa-ux.zip' | sha256sum -c -
-          echo 'c4a7e82650b882ae1e41214e1c87e8aed820d6dee29c91656239d32b74fbcca6  site-update-20261215-installed-pwa-ux-fix.zip' | sha256sum -c -
-          echo '87920c7bcbb1e79b0d291f7c8f68fbcb4008801a1d80c5d1f5e88f784d9e262f  site-update-20261215-meters-consultant-name.zip' | sha256sum -c -
-          echo 'f93c13f2b4fe74d297fd053ef3492c9abeed0cf40c70c83e642004d0046553eb  site-update-20261215-stations-pdf-theme.zip' | sha256sum -c -
-          echo 'bfcae510d505b668683ee68059db25042419cbbcdf135b9d99a0e49a5a951d2e  site-update-20261216-archive-edit.zip' | sha256sum -c -
-          echo 'e230cfe8147715e8d30eeee173f3814d62e7d0fd518c177325f1f529c82e8f79  site-update-20261216-ops-daily-report.zip' | sha256sum -c -
-          echo '6027f12b4279d772883fcc27603db5f82dde77ee6f9a72065adb0ea65a2eaa55  site-update-20261216-v1.0.55.zip' | sha256sum -c -
-          echo '2d360c9eb6037f61802deca9869f2d4079f6ca70d8ebfd848854ae3dc98846ad  site-update-20261216-overhead-lines.zip' | sha256sum -c -
-          echo 'ba7694fe7af43127539b0f7a6c08097f51b0982017451a3ac78f11ed97e60b2f  site-update-20261216-v1.0.57.zip' | sha256sum -c -
-          echo '252cefbd6cd93cd1a3e87b7818ab4c8ca359ffea4e7ca890dc4d62f1442314bc  site-update-20261221-v1.0.63.zip' | sha256sum -c -
-          echo '0e702282209934981f6089d9bc79acc44b0c2c1eecd031f6ac98b2c8228e2bd3  site-update-20261221-v1.0.64.zip' | sha256sum -c -
-          python3 -m zipfile -e /tmp/bundle.zip site
-          python3 -m zipfile -e site-update-20261210.zip site
-          python3 -m zipfile -e site-update-20261212-final.zip site
-          python3 -m zipfile -e site-update-20261212-airlines.zip site
-          python3 -m zipfile -e site-update-20261212-excavation-cables.zip site
-          python3 -m zipfile -e site-update-20261213-pdc-all-groups.zip site
-          python3 -m zipfile -e site-update-20261213-general-data-assessment-groups.zip site
-          python3 -m zipfile -e site-update-20261214-v45-reviewed-batch.zip site
-          python3 -m zipfile -e site-update-20261214-approved-batch.zip site
-          python3 -m zipfile -e site-update-20261215-excavation-activities-safety.zip site
-          python3 -m zipfile -e site-update-20261215-followup-fixes.zip site
-          python3 -m zipfile -e site-update-20261215-approved-ui-orders.zip site
-          python3 -m zipfile -e site-update-20261215-installed-pwa-ux.zip site
-          python3 -m zipfile -e site-update-20261215-installed-pwa-ux-fix.zip site
-          python3 -m zipfile -e site-update-20261215-meters-consultant-name.zip site
-          python3 -m zipfile -e site-update-20261215-stations-pdf-theme.zip site
-          python3 -m zipfile -e site-update-20261216-archive-edit.zip site
-          python3 -m zipfile -e site-update-20261216-ops-daily-report.zip site
-          python3 -m zipfile -e site-update-20261216-v1.0.55.zip site
-          python3 -m zipfile -e site-update-20261216-overhead-lines.zip site
-          python3 -m zipfile -e site-update-20261216-v1.0.57.zip site
-      - name: Apply the reviewed v1.0.64 site
-        run: |
-          rm -rf site
-          mkdir -p site
-          python3 -m zipfile -e site-update-20261221-v1.0.64.zip site
+          test -f site/index.html
+          test -f site/app.js
+          test -f site/sw.js
+          grep -Fq 'Version v1.0.65 · Build 2026-12-21' site/index.html
+          grep -Fq "const APP_VERSION='v1.0.65'" site/app.js
+          grep -Fq 'UPDATE_INSTALL_TIMEOUT_MS=120000' site/app.js
+          grep -Fq 'تعذر تثبيت التحديث' site/app.js
+          grep -Fq 'muhaid-forms-groups-v65-update-status-r1' site/sw.js
+          node --check site/app.js
+          node --check site/sw.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

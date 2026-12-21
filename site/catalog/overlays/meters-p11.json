@@ -1,0 +1,828 @@
+{
+  "id": "meters-p11",
+  "name": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+  "page": 11,
+  "raster": {
+    "path": "/tmp/muhaid-pdf-raster-check/meters/original/page-11.png",
+    "width": 1020,
+    "height": 1320,
+    "format": "PNG"
+  },
+  "coordinate_system": {
+    "units": "pixels",
+    "origin": "top-left",
+    "box_format": "[x_min,y_min,x_max,y_max]",
+    "bounds": "left/top inclusive, right/bottom exclusive"
+  },
+  "printed_title": "نموذج متابعة مخالفات الموقع (Site Infraction Form)",
+  "project_label": {
+    "text": "دائرة: التخطيط والإنشاءات - الشرق؛ إدارة: الرياض.",
+    "box": [
+      94,
+      175,
+      924,
+      214
+    ]
+  },
+  "fields": [
+    {
+      "id": "department",
+      "label": "إدارة: الرياض / Dep.name",
+      "box": [
+        496,
+        175,
+        924,
+        214
+      ]
+    },
+    {
+      "id": "division",
+      "label": "دائرة: التخطيط والإنشاءات - الشرق / Div.name",
+      "box": [
+        94,
+        175,
+        496,
+        214
+      ]
+    },
+    {
+      "id": "order_name",
+      "label": "رقم أمر العمل / Order name",
+      "box": [
+        496,
+        214,
+        924,
+        253
+      ]
+    },
+    {
+      "id": "contractor_name",
+      "label": "اسم المقاول / Contractor name",
+      "box": [
+        94,
+        214,
+        496,
+        253
+      ]
+    },
+    {
+      "id": "table_sn_header",
+      "label": "م (S.N)",
+      "box": [
+        94,
+        266,
+        156,
+        314
+      ]
+    },
+    {
+      "id": "table_description_header",
+      "label": "الوصف / Description",
+      "box": [
+        156,
+        266,
+        476,
+        314
+      ]
+    },
+    {
+      "id": "response_yes_header",
+      "label": "نعم (Yes)",
+      "box": [
+        520,
+        266,
+        566,
+        314
+      ]
+    },
+    {
+      "id": "response_no_header",
+      "label": "لا (No)",
+      "box": [
+        476,
+        266,
+        520,
+        314
+      ]
+    },
+    {
+      "id": "consultant_name_signature",
+      "label": "ممثل الاستشاري / التوقيع",
+      "box": [
+        334,
+        991,
+        924,
+        1035
+      ]
+    },
+    {
+      "id": "pdc_name_signature",
+      "label": "ممثل شركة PDC / التوقيع",
+      "box": [
+        334,
+        1035,
+        924,
+        1079
+      ]
+    }
+  ],
+  "criteria_count": 13,
+  "criteria_rows": [
+    {
+      "index": 1,
+      "printed_number_english": "1",
+      "printed_number_arabic": "1",
+      "text": "EXCAVATION DONE AS PER SPECIFICATIONS / تمت الحفريات وفق المواصفات الفنية.",
+      "row_box": [
+        94,
+        314,
+        924,
+        362
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          314,
+          156,
+          362
+        ],
+        "english_description": [
+          156,
+          314,
+          476,
+          362
+        ],
+        "no": [
+          476,
+          314,
+          520,
+          362
+        ],
+        "yes": [
+          520,
+          314,
+          566,
+          362
+        ],
+        "arabic_description": [
+          566,
+          314,
+          838,
+          362
+        ],
+        "arabic_number": [
+          838,
+          314,
+          924,
+          362
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "printed_number_english": "2",
+      "printed_number_arabic": "2",
+      "text": "WORKSITE SECURED PROPERLY / تم تسوير الموقع بحواجز الحماية حسب مواصفات الشركة.",
+      "row_box": [
+        94,
+        362,
+        924,
+        409
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          362,
+          156,
+          409
+        ],
+        "english_description": [
+          156,
+          362,
+          476,
+          409
+        ],
+        "no": [
+          476,
+          362,
+          520,
+          409
+        ],
+        "yes": [
+          520,
+          362,
+          566,
+          409
+        ],
+        "arabic_description": [
+          566,
+          362,
+          838,
+          409
+        ],
+        "arabic_number": [
+          838,
+          362,
+          924,
+          409
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "printed_number_english": "3",
+      "printed_number_arabic": "3",
+      "text": "CONTRACTOR SIGNBOARD CARRYING SEC LOGO, CONTRACTOR NAME AND COPY OF WORK PERMIT INSTALLED AT SITE / توجد لوحة معدنية موضحاً عليها شعار الشركة واسم المقاول وصورة من فسح العمل.",
+      "row_box": [
+        94,
+        409,
+        924,
+        473
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          409,
+          156,
+          473
+        ],
+        "english_description": [
+          156,
+          409,
+          476,
+          473
+        ],
+        "no": [
+          476,
+          409,
+          520,
+          473
+        ],
+        "yes": [
+          520,
+          409,
+          566,
+          473
+        ],
+        "arabic_description": [
+          566,
+          409,
+          838,
+          473
+        ],
+        "arabic_number": [
+          838,
+          409,
+          924,
+          473
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "printed_number_english": "4",
+      "printed_number_arabic": "4",
+      "text": "BACKFILL MATERIAL AVAILABLE AT SITE / توجد مواد الدفان المطلوبة في الموقع.",
+      "row_box": [
+        94,
+        473,
+        924,
+        520
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          473,
+          156,
+          520
+        ],
+        "english_description": [
+          156,
+          473,
+          476,
+          520
+        ],
+        "no": [
+          476,
+          473,
+          520,
+          520
+        ],
+        "yes": [
+          520,
+          473,
+          566,
+          520
+        ],
+        "arabic_description": [
+          566,
+          473,
+          838,
+          520
+        ],
+        "arabic_number": [
+          838,
+          473,
+          924,
+          520
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "printed_number_english": "5",
+      "printed_number_arabic": "5",
+      "text": "HAUL AND DISPOSE EXCAVATED MATERIAL FROM SITE / تم إزالة مخلفات الحفر من الموقع.",
+      "row_box": [
+        94,
+        520,
+        924,
+        567
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          520,
+          156,
+          567
+        ],
+        "english_description": [
+          156,
+          520,
+          476,
+          567
+        ],
+        "no": [
+          476,
+          520,
+          520,
+          567
+        ],
+        "yes": [
+          520,
+          520,
+          566,
+          567
+        ],
+        "arabic_description": [
+          566,
+          520,
+          838,
+          567
+        ],
+        "arabic_number": [
+          838,
+          520,
+          924,
+          567
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "printed_number_english": "9",
+      "printed_number_arabic": "9",
+      "text": "JOINTBAY READY WITH TENT PROVIDED (SITE SPRINKLED WITH WATER AND 25CM EXTRA EXCAVATION DEPTH PROVIDED FOR RESTING OF JOINT) / جاهزية حفرة الوصلات مع وجود الخيمة (رش الماء وعمق الحفر أسفل الكابل 25 سم)",
+      "row_box": [
+        94,
+        567,
+        924,
+        651
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          567,
+          156,
+          651
+        ],
+        "english_description": [
+          156,
+          567,
+          476,
+          651
+        ],
+        "no": [
+          476,
+          567,
+          520,
+          651
+        ],
+        "yes": [
+          520,
+          567,
+          566,
+          651
+        ],
+        "arabic_description": [
+          566,
+          567,
+          838,
+          651
+        ],
+        "arabic_number": [
+          838,
+          567,
+          924,
+          651
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "printed_number_english": "7",
+      "printed_number_arabic": "7",
+      "text": "LABORS EQUIPPED WITH SAFETY TOOLS (HATS, SHOES,GLOVES, ETC) / التزام عمالة المقاول بأدوات السلامة الشخصية: قبعات، أحذية، قفازات ... إلخ.",
+      "row_box": [
+        94,
+        651,
+        924,
+        715
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          651,
+          156,
+          715
+        ],
+        "english_description": [
+          156,
+          651,
+          476,
+          715
+        ],
+        "no": [
+          476,
+          651,
+          520,
+          715
+        ],
+        "yes": [
+          520,
+          651,
+          566,
+          715
+        ],
+        "arabic_description": [
+          566,
+          651,
+          838,
+          715
+        ],
+        "arabic_number": [
+          838,
+          651,
+          924,
+          715
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "printed_number_english": "8",
+      "printed_number_arabic": "8",
+      "text": "CONTRACTORS STAFF WITH SIMILAR UNIFORM PRESENT AT SITE / التزام عمال المقاول بارتداء الزي الموحد.",
+      "row_box": [
+        94,
+        715,
+        924,
+        758
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          715,
+          156,
+          758
+        ],
+        "english_description": [
+          156,
+          715,
+          476,
+          758
+        ],
+        "no": [
+          476,
+          715,
+          520,
+          758
+        ],
+        "yes": [
+          520,
+          715,
+          566,
+          758
+        ],
+        "arabic_description": [
+          566,
+          715,
+          838,
+          758
+        ],
+        "arabic_number": [
+          838,
+          715,
+          924,
+          758
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "printed_number_english": "9",
+      "printed_number_arabic": "9",
+      "text": "LONG AND MAIN ROAD EXCAVATIONS PROPERLY ILLUMINATED / إحاطة الحفريات الطويلة بالشوارع الرئيسية بالإنارة المطلوبة.",
+      "row_box": [
+        94,
+        758,
+        924,
+        800
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          758,
+          156,
+          800
+        ],
+        "english_description": [
+          156,
+          758,
+          476,
+          800
+        ],
+        "no": [
+          476,
+          758,
+          520,
+          800
+        ],
+        "yes": [
+          520,
+          758,
+          566,
+          800
+        ],
+        "arabic_description": [
+          566,
+          758,
+          838,
+          800
+        ],
+        "arabic_number": [
+          838,
+          758,
+          924,
+          800
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "printed_number_english": "10",
+      "printed_number_arabic": "10",
+      "text": "DANGER SIGNS POSTED AT REQUIRED PLACES / وجود لوحات التحذير حسب نوع العمل وفي المكان المطلوب.",
+      "row_box": [
+        94,
+        800,
+        924,
+        843
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          800,
+          156,
+          843
+        ],
+        "english_description": [
+          156,
+          800,
+          476,
+          843
+        ],
+        "no": [
+          476,
+          800,
+          520,
+          843
+        ],
+        "yes": [
+          520,
+          800,
+          566,
+          843
+        ],
+        "arabic_description": [
+          566,
+          800,
+          838,
+          843
+        ],
+        "arabic_number": [
+          838,
+          800,
+          924,
+          843
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "printed_number_english": "11",
+      "printed_number_arabic": "11",
+      "text": "SUBSTATION DOOR AT WORKSITE LOCKED / تم إغلاق باب المحطة المطلوب العمل عليها وقفله بعد الانتهاء من العمل.",
+      "row_box": [
+        94,
+        843,
+        924,
+        892
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          843,
+          156,
+          892
+        ],
+        "english_description": [
+          156,
+          843,
+          476,
+          892
+        ],
+        "no": [
+          476,
+          843,
+          520,
+          892
+        ],
+        "yes": [
+          520,
+          843,
+          566,
+          892
+        ],
+        "arabic_description": [
+          566,
+          843,
+          838,
+          892
+        ],
+        "arabic_number": [
+          838,
+          843,
+          924,
+          892
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "printed_number_english": "12",
+      "printed_number_arabic": "12",
+      "text": "WORK SCHEDULE FOLLOWED / الالتزام بمواعيد برنامج العمل.",
+      "row_box": [
+        94,
+        892,
+        924,
+        934
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          892,
+          156,
+          934
+        ],
+        "english_description": [
+          156,
+          892,
+          476,
+          934
+        ],
+        "no": [
+          476,
+          892,
+          520,
+          934
+        ],
+        "yes": [
+          520,
+          892,
+          566,
+          934
+        ],
+        "arabic_description": [
+          566,
+          892,
+          838,
+          934
+        ],
+        "arabic_number": [
+          838,
+          892,
+          924,
+          934
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "printed_number_english": "13",
+      "printed_number_arabic": "13",
+      "text": "JOINTER CERTIFICATES VALID / بطاقات التعميد (اللحام) سارية المفعول.",
+      "row_box": [
+        94,
+        934,
+        924,
+        979
+      ],
+      "cells": {
+        "english_number": [
+          94,
+          934,
+          156,
+          979
+        ],
+        "english_description": [
+          156,
+          934,
+          476,
+          979
+        ],
+        "no": [
+          476,
+          934,
+          520,
+          979
+        ],
+        "yes": [
+          520,
+          934,
+          566,
+          979
+        ],
+        "arabic_description": [
+          566,
+          934,
+          838,
+          979
+        ],
+        "arabic_number": [
+          838,
+          934,
+          924,
+          979
+        ]
+      }
+    }
+  ],
+  "signatures": [
+    {
+      "label": "ممثل الاستشاري / التوقيع",
+      "box": [
+        94,
+        991,
+        924,
+        1035
+      ]
+    },
+    {
+      "label": "ممثل شركة كهرباء السعودية لتطوير المشاريع (PDC) / التوقيع",
+      "box": [
+        94,
+        1035,
+        924,
+        1079
+      ]
+    }
+  ],
+  "stamp": {
+    "printed_stamp_visible": true,
+    "preservation": "الختم الأزرق المطبوع محفوظ كما هو في صورة الأصل؛ لا تغطية أو استبدال أو إضافة ختم. منطقة الحماية المستثناة من التمييز في المعاينة.",
+    "box": [
+      425,
+      1091,
+      595,
+      1192
+    ]
+  },
+  "printed_form_code": {
+    "text": "SEC-FORM-26",
+    "box": [
+      94,
+      1197,
+      924,
+      1246
+    ]
+  },
+  "preservation_notes": [
+    "حُفظ كل النص والترقيم كما يظهر في الأصل؛ التسلسل الإنجليزي/العربي المطبوع 1–5 ثم 9 ثم 7–13، مع تكرار 9.",
+    "لا توجد بيانات خاصة مُضافة.",
+    "لا تُستخدم قوائم المقاولين أو المواقع."
+  ],
+  "field_count": 10,
+  "signature_count": 2
+}
