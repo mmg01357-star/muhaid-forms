@@ -43,6 +43,7 @@ jobs:
           echo '2d360c9eb6037f61802deca9869f2d4079f6ca70d8ebfd848854ae3dc98846ad  site-update-20261216-overhead-lines.zip' | sha256sum -c -
           echo 'ba7694fe7af43127539b0f7a6c08097f51b0982017451a3ac78f11ed97e60b2f  site-update-20261216-v1.0.57.zip' | sha256sum -c -
           echo '252cefbd6cd93cd1a3e87b7818ab4c8ca359ffea4e7ca890dc4d62f1442314bc  site-update-20261221-v1.0.63.zip' | sha256sum -c -
+          echo '0e702282209934981f6089d9bc79acc44b0c2c1eecd031f6ac98b2c8228e2bd3  site-update-20261221-v1.0.64.zip' | sha256sum -c -
           python3 -m zipfile -e /tmp/bundle.zip site
           python3 -m zipfile -e site-update-20261210.zip site
           python3 -m zipfile -e site-update-20261212-final.zip site
@@ -64,11 +65,11 @@ jobs:
           python3 -m zipfile -e site-update-20261216-v1.0.55.zip site
           python3 -m zipfile -e site-update-20261216-overhead-lines.zip site
           python3 -m zipfile -e site-update-20261216-v1.0.57.zip site
-      - name: Apply the reviewed v1.0.63 site
+      - name: Apply the reviewed v1.0.64 site
         run: |
           rm -rf site
           mkdir -p site
-          python3 -m zipfile -e site-update-20261221-v1.0.63.zip site
+          python3 -m zipfile -e site-update-20261221-v1.0.64.zip site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
