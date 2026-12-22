@@ -18,16 +18,16 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Verify v1.0.66 website files
+      - name: Verify v1.0.67 website files
         run: |
           test -f site/index.html
           test -f site/app.js
           test -f site/sw.js
-          grep -Fq 'Version v1.0.66 · Build 2026-12-22' site/index.html
-          grep -Fq "const APP_VERSION='v1.0.66',APP_RELEASE_DATE='2026-12-22';" site/app.js
+          grep -Fq 'Version v1.0.67 · Build 2026-12-22' site/index.html
+          grep -Fq "const APP_VERSION='v1.0.67',APP_RELEASE_DATE='2026-12-22';" site/app.js
           grep -Fq 'UPDATE_INSTALL_TIMEOUT_MS=120000' site/app.js
           grep -Fq 'تعذر تثبيت التحديث' site/app.js
-          grep -Fq 'muhaid-forms-groups-v66-update-status-r1' site/sw.js
+          grep -Fq 'muhaid-forms-groups-v67-station-checks-r1' site/sw.js
           node --check site/app.js
           node --check site/sw.js
       - uses: actions/configure-pages@v5

@@ -515,79 +515,79 @@
   "activity_choices": {
     "field_id": "daily_work_activities",
     "label": "أنشطة العمل اليومية",
-    "selection": "multiple",
+    "selection": "fixed",
     "source_form_id": "stations-p03",
     "source_only": true,
-    "overlay_note": "علامة صح زرقاء في الهامش الأبيض بين رقم البند والوصف الإنجليزي؛ الاختيارات مرتبطة بصفحة المقاول.",
+    "overlay_note": "علامة صح زرقاء ثابتة في العمود الملاصق للوصف العربي؛ تظهر أمام البنود السبعة في التطبيق وملف PDF.",
     "options": [
       {
         "value": "activity_1",
         "label": "تمديد كابلات ض.ع / ض.م. (Cable laying L V / H V)",
         "box": [
-          113,
-          325.0,
-          143,
-          343.0
+          610,
+          327.7,
+          730,
+          349.7
         ]
       },
       {
         "value": "activity_2",
         "label": "توصيلات ض.ع / ض.م. (Jointing termination L V / H V)",
         "box": [
-          113,
-          354.2,
-          143,
-          372.2
+          610,
+          356.8,
+          730,
+          378.8
         ]
       },
       {
         "value": "activity_3",
         "label": "أعمال داخل المحطة (Inside S/S work)",
         "box": [
-          113,
-          383.4,
-          143,
-          401.4
+          610,
+          386.0,
+          730,
+          408.0
         ]
       },
       {
         "value": "activity_4",
         "label": "صب خرسانة (Concreting)",
         "box": [
-          113,
-          412.6,
-          143,
-          430.6
+          610,
+          415.1,
+          730,
+          437.1
         ]
       },
       {
         "value": "activity_5",
         "label": "تركيب معدات (Equipment installation)",
         "box": [
-          113,
-          441.8,
-          143,
-          459.8
+          610,
+          444.3,
+          730,
+          466.3
         ]
       },
       {
         "value": "activity_6",
         "label": "زيارة موقع أمر العمل (New scheme site visiting)",
         "box": [
-          113,
-          471.0,
-          143,
-          489.0
+          610,
+          473.5,
+          730,
+          495.5
         ]
       },
       {
         "value": "activity_7",
         "label": "حفريات وأعمال أخرى (Excavation and other work)",
         "box": [
-          113,
-          500.0,
-          143,
-          518.0
+          610,
+          502.6,
+          730,
+          524.6
         ]
       }
     ]
