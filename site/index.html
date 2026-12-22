@@ -193,14 +193,17 @@
     .activity-choice:has(input:disabled){cursor:default}
     .activity-choice input:disabled{opacity:1;cursor:default}
     .activity-choice:has(input:checked){border-color:var(--brand2);background:#f3f8fc}
-    .activity-choice-list--stations{display:grid;grid-template-columns:minmax(0,1fr);gap:0;direction:rtl;overflow:hidden;border:1px solid #d7dde1;border-radius:8px}
-    .activity-choice-list--stations .activity-choice{display:grid;grid-template-columns:32px minmax(0,1fr) 46px 24px;align-items:center;gap:0;min-height:40px;margin:0;padding:4px 8px;border:0;border-bottom:1px solid #d7dde1;border-radius:0;background:var(--paper);color:var(--ink);font-size:12px;line-height:1.6;cursor:default;direction:rtl}
+    fieldset.activity-choice-list--stations{display:grid;grid-template-columns:minmax(0,1fr);gap:0;direction:rtl;overflow:hidden;border:1px solid #d7dde1;border-radius:8px}
+    .activity-choice-list--stations .activity-choice{display:grid;grid-template-columns:24px minmax(0,1fr) 28px minmax(0,1fr) 24px;align-items:center;gap:4px;min-height:48px;margin:0;padding:4px 8px;border:0;border-bottom:1px solid #d7dde1;border-radius:0;background:var(--paper);color:var(--ink);font-size:12px;line-height:1.6;cursor:pointer;direction:rtl}
     .activity-choice-list--stations .activity-choice:last-child{border-bottom:0}
-    .activity-choice-list--stations .activity-choice-mark{grid-column:3;display:grid;place-items:center;width:44px;height:34px;justify-self:center;pointer-events:none}
-    .activity-choice-list--stations .activity-choice-mark svg{display:block;width:44px;height:34px;overflow:visible}
+    .activity-choice-list--stations .activity-choice input{grid-column:3;justify-self:center;cursor:pointer}
+    .activity-choice-list--stations .activity-choice:has(input:disabled),.activity-choice-list--stations .activity-choice input:disabled{cursor:default}
+    .activity-choice-list--stations .activity-choice-mark{grid-column:5;display:grid;place-items:center;width:24px;height:24px;justify-self:center;pointer-events:none}
+    .activity-choice-list--stations .activity-choice-mark svg{display:none;width:24px;height:24px;overflow:visible}
+    .activity-choice-list--stations input:checked~.activity-choice-mark svg{display:block}
     .activity-choice-list--stations .activity-choice-label{grid-column:2;min-width:0;direction:rtl;text-align:right;justify-self:stretch}
     .activity-choice-list--stations .activity-choice-number{grid-column:1;direction:rtl;text-align:center;color:var(--ink);font-size:12px;font-weight:700}
-    .activity-choice-list--stations .activity-choice-spacer{grid-column:4;min-width:24px}
+    .activity-choice-list--stations .activity-choice-english{grid-column:4;min-width:0;direction:ltr;text-align:left;justify-self:stretch}
     @media(max-width:650px){fieldset.activity-choice-list{grid-template-columns:minmax(0,1fr);gap:7px}.activity-choice{min-height:48px;padding:10px}.activity-choice-list--stations .activity-choice{min-height:40px;padding:4px 8px}}
   </style>
   <style>
@@ -499,7 +502,7 @@
     <p class="footnote">لا تُرفع بيانات النماذج أو التوقيعات تلقائيًا إلى Supabase؛ تبقى مسوداتك وملفات PDF محلية على هذا الجهاز.</p>
   </main>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-    <dialog class="about-dialog" id="aboutDialog" aria-labelledby="aboutTitle"><article class="about-card" lang="en"><button class="about-close" id="closeAbout" type="button" aria-label="Close About">×</button><div class="about-brand">Muhaid Forms</div><div class="about-subtitle">Engineering Forms &amp; Reports</div><div class="about-version" id="aboutVersion">Version v1.0.67 · Build 2026-12-22</div><div class="about-divider" aria-hidden="true"></div><h2 id="aboutTitle">About</h2><p class="about-description">A practical tool for preparing and organizing Muhaid’s engineering forms and reports.</p><div class="about-credit"><span>Concept &amp; UX</span><strong>Mohamed El Ghareeb</strong></div><p class="about-ai">Developed with AI assistance</p><small class="about-copyright">© 2026 Muhaid. All rights reserved.</small></article></dialog>
+    <dialog class="about-dialog" id="aboutDialog" aria-labelledby="aboutTitle"><article class="about-card" lang="en"><button class="about-close" id="closeAbout" type="button" aria-label="Close About">×</button><div class="about-brand">Muhaid Forms</div><div class="about-subtitle">Engineering Forms &amp; Reports</div><div class="about-version" id="aboutVersion">Version v1.0.68 · Build 2026-12-22</div><div class="about-divider" aria-hidden="true"></div><h2 id="aboutTitle">About</h2><p class="about-description">A practical tool for preparing and organizing Muhaid’s engineering forms and reports.</p><div class="about-credit"><span>Concept &amp; UX</span><strong>Mohamed El Ghareeb</strong></div><p class="about-ai">Developed with AI assistance</p><small class="about-copyright">© 2026 Muhaid. All rights reserved.</small></article></dialog>
   <script>
     (()=>{const dialog=document.getElementById('aboutDialog'),trigger=document.getElementById('openAbout'),close=document.getElementById('closeAbout');if(!dialog||!trigger||!close)return;trigger.addEventListener('click',()=>dialog.showModal());close.addEventListener('click',()=>dialog.close());dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()})})();
   </script>
