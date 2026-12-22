@@ -6,7 +6,7 @@ const ARCHIVE_DB_BASE='muhaid-forms-meter-archive-v1';
 const LEGACY_DRAFT_KEY_BASE='muhaid-forms-meter-draft-v1';
 let DRAFT_KEY='',LIST_KEY='',ARCHIVE_DB='',LEGACY_DRAFT_KEY='',currentStorageUserId='';
 const UPDATE_COMPLETE_KEY='muhaid-forms-update-complete';
-const APP_VERSION='v1.0.65',APP_RELEASE_DATE='2026-12-21';
+const APP_VERSION='v1.0.66',APP_RELEASE_DATE='2026-12-22';
 let updateCheckInProgress=false,updateCheckOldVersion='';
 const UPDATE_INSTALL_TIMEOUT_MS=120000,UPDATE_DISCOVERY_GRACE_MS=1200;
 
