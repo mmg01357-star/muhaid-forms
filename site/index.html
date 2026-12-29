@@ -693,6 +693,36 @@
       #formsScreen .nav-row button{flex:1 1 0 !important}
     }
   </style>
+  <style id="overlap-fix-20261229">
+    /* PREVIEW ONLY — overlap fix run 46 (built on live r51, owner screenshots 2026-12-29). Measured root causes:
+       (1) card TABs protrude ~41px above their card, but the preceding alert/buttons only had 16px clearance,
+           so the alert strip, the newWork button and the nav buttons overlapped the next tab by 25px;
+       (2) list-style eval rows (.eval-row directly under .form-block) had padding-inline 0, so the first text
+           character and the first option (لا) sat 1px from the card edge, and the first row touched the card top;
+       (3) repeated-grid blocks sat 1px from the card top under their tab; (4) the basics manager summary (a tab)
+           hung 5px below the card bottom over the save-status row. CSS only: no functions, ids, fields or PDF
+           behavior changed; the approved card/tab/sub-band shape and مسح placement are preserved. */
+    /* --- clearance for protruding tabs: preceding element bottom -> next tab top must stay >= 16px --- */
+    #basicScreen .card.panel{margin-top:56px !important}
+    #basicScreen .card.panel:first-child{margin-top:56px !important}
+    #formsScreen .card.panel{margin-top:56px !important}
+    #formsScreen .form-block{margin-top:56px !important}
+    #formsScreen .form-block:first-child{margin-top:56px !important}
+    #formsScreen .export-box{margin-top:56px !important}
+    #formsScreen .nav-row{margin-top:16px !important}
+    #basicScreen .reset-actions{margin-top:16px !important}
+    #formsScreen .signature-box{margin-top:56px !important}
+    /* --- list-style evaluation rows: unified inline padding + first-row top clearance under the tab --- */
+    #formArea .form-block>.eval-row{padding-inline-start:14px !important;padding-inline-end:14px !important}
+    #formArea .form-block>.eval-row:first-of-type{padding-top:20px !important}
+    #formArea .form-block>.eval-row .eval-label{padding-inline-start:0 !important}
+    /* --- repeated-grid tables inside a card: top clearance under the tab, no edge-to-edge contact --- */
+    #formArea .form-block>.repeated-grid-scroll{margin-top:20px !important}
+    /* --- basics bottom: manager tab must not hang below the card over the save-status row --- */
+    #basicScreen .card.panel .manager{margin-bottom:56px !important}
+    /* --- formsScreen top progress strip: keep it clear of the first card tab below it --- */
+    #formsScreen .progress{margin-bottom:2px !important}
+  </style>
 </head>
 <body>
   <section class="auth-screen" id="authScreen" aria-labelledby="authTitle">
@@ -806,5 +836,51 @@
   <script src="./vendor/pdf-lib.min.js"></script>
   <script src="./vendor/xlsx.full.min.js"></script>
   <script src="./app.js" defer></script>
+  <script id="merge-pair-preview">
+    /* PREVIEW ONLY (owner, 2026-12-29): the site-violations table placeholder card («جدول متابعة مخالفات الموقع» with the
+       «لم تُحدد خلايا إدخال مؤكدة» hint, 0 inputs) is removed entirely, and the directly following
+       «التقييم والفحص» card carries the single merged tab «جدول متابعة مخالفات الموقع - التقييم والفحص» starting
+       directly with its evaluation items. Exact-title match only — applies solely where this identical adjacent pair
+       occurs (overhead p09, excavation p09, stations p11). Display-only: no app.js, catalog or PDF change;
+       no ids/fields/handlers touched. Re-runs on every #formArea render via MutationObserver. */
+    (function(){
+      var VIOLATIONS='جدول متابعة مخالفات الموقع';
+      var EVAL='التقييم والفحص';
+      var MERGED='جدول متابعة مخالفات الموقع - التقييم والفحص';
+      function apply(){
+        var area=document.getElementById('formArea');
+        if(!area) return;
+        var blocks=area.querySelectorAll('.form-block');
+        for(var i=0;i<blocks.length;i++){
+          var h=blocks[i].querySelector(':scope > h3');
+          if(!h || (h.textContent||'').trim()!==VIOLATIONS) continue;
+          var hasInputs=blocks[i].querySelectorAll('input,textarea,select').length>0;
+          var hint=blocks[i].querySelector(':scope > .hint');
+          var hintText=hint ? (hint.textContent||'') : '';
+          if(hasInputs || hintText.indexOf('لم تُحدد خلايا إدخال مؤكدة')===-1) continue;
+          var next=blocks[i].nextElementSibling;
+          if(!next || !next.classList || !next.classList.contains('form-block')) continue;
+          var nh=next.querySelector(':scope > h3');
+          if(!nh) continue;
+          var nt=(nh.textContent||'').trim();
+          if(nt!==EVAL && nt!==MERGED) continue;
+          blocks[i].style.display='none';
+          nh.textContent=MERGED;
+        }
+      }
+      function arm(){
+        var area=document.getElementById('formArea');
+        if(!area) return false;
+        apply();
+        new MutationObserver(apply).observe(area,{childList:true,subtree:false});
+        return true;
+      }
+      if(document.readyState==='loading'){
+        document.addEventListener('DOMContentLoaded',function(){ if(!arm()){ var t=setInterval(function(){ if(arm()) clearInterval(t); },150); } });
+      } else if(!arm()){
+        var t2=setInterval(function(){ if(arm()) clearInterval(t2); },150);
+      }
+    })();
+  </script>
 </body>
 </html>
