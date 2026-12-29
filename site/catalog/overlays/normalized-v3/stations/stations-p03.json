@@ -454,7 +454,7 @@
         465
       ],
       "name_writable": false,
-      "signature_writable": false
+      "signature_writable": true
     },
     {
       "id": "consultant",
@@ -516,11 +516,7 @@
     "fields": [
       "contractor_sign_label_area"
     ],
-    "signatures": {
-      "contractor_representative": [
-        "signature"
-      ]
-    },
+    "signatures": {},
     "criteria": []
   },
   "verification": {

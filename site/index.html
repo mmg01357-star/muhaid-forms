@@ -327,26 +327,56 @@
   <script>
     (()=>{
       const root=document.documentElement,key='muhaidFormsTheme';
-      try{if(localStorage.getItem(key)==='dark')root.dataset.theme='dark'}catch(_){ }
+      const mq=window.matchMedia('(prefers-color-scheme: dark)');
+      const names={light:'نهاري',dark:'ليلي',system:'حسب النظام'};
+      const icons={light:'☀',dark:'☾',system:'◐'};
+      let choice='light';
+      try{const v=localStorage.getItem(key);if(v==='dark'||v==='light'||v==='system')choice=v;}catch(_){ }
+      const resolved=()=>choice==='system'?(mq.matches?'dark':'light'):choice;
+      const apply=()=>{root.dataset.theme=resolved();root.dataset.themeChoice=choice;};
+      apply();
       const meta=document.querySelector('meta[name="theme-color"]');
       const update=()=>{
-        const dark=root.dataset.theme==='dark',button=document.getElementById('themeToggle');
+        const dark=resolved()==='dark',button=document.getElementById('themeToggle'),menu=document.getElementById('themeMenu');
         if(meta)meta.content=dark?'#142431':'#ffffff';
         if(!button)return;
-        button.setAttribute('aria-checked',String(dark));
-        button.title=dark?'التبديل إلى الوضع النهاري':'التبديل إلى الوضع الليلي';
-        button.setAttribute('aria-label',dark?'الوضع الليلي؛ اضغط للتبديل إلى النهاري':'الوضع النهاري؛ اضغط للتبديل إلى الليلي');
+        button.setAttribute('aria-label',`سمة العرض: ${names[choice]}. اضغط للاختيار بين نهاري وليلي وحسب النظام`);
+        button.title='اختيار سمة العرض';
         const label=document.getElementById('themeLabel'),icon=document.getElementById('themeIcon');
-        if(label)label.textContent=dark?'ليلي':'نهاري';
-        if(icon)icon.textContent=dark?'☾':'☀';
+        if(label)label.textContent=names[choice];
+        if(icon)icon.textContent=icons[choice];
+        if(menu)menu.querySelectorAll('[data-theme-choice]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.themeChoice===choice)));
+      };
+      const setChoice=(v)=>{
+        if(!['light','dark','system'].includes(v))return;
+        choice=v;apply();
+        try{localStorage.setItem(key,v)}catch(_){ }
+        update();
       };
       document.addEventListener('DOMContentLoaded',()=>{
-        const button=document.getElementById('themeToggle');
-        if(button)button.addEventListener('click',()=>{
-          root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
-          try{localStorage.setItem(key,root.dataset.theme)}catch(_){ }
-          update();
-        });
+        const button=document.getElementById('themeToggle'),menu=document.getElementById('themeMenu');
+        if(button&&menu){
+          button.addEventListener('click',event=>{
+            event.stopPropagation();
+            const open=menu.hidden;
+            menu.hidden=!open;
+            button.setAttribute('aria-expanded',String(open));
+          });
+          menu.addEventListener('click',event=>{
+            const b=event.target.closest('[data-theme-choice]');
+            if(!b)return;
+            setChoice(b.dataset.themeChoice);
+            menu.hidden=true;button.setAttribute('aria-expanded','false');
+          });
+          document.addEventListener('click',event=>{
+            if(!menu.hidden&&!event.target.closest('#themeMenu')&&!event.target.closest('#themeToggle')){menu.hidden=true;button.setAttribute('aria-expanded','false');}
+          });
+          document.addEventListener('keydown',event=>{
+            if(event.key==='Escape'&&!menu.hidden){menu.hidden=true;button.setAttribute('aria-expanded','false');button.focus();}
+          });
+        }
+        const onMq=()=>{if(choice==='system'){apply();update();}};
+        if(mq.addEventListener)mq.addEventListener('change',onMq);else if(mq.addListener)mq.addListener(onMq);
         update();
       });
     })();
@@ -399,9 +429,247 @@
       .brand-name-row{gap:5px}
       .theme-toggle{min-width:53px;padding-inline:5px}
       .account-block{grid-template-columns:minmax(0,1fr) auto auto;gap:4px;padding:5px}
-      .account-block .admin-settings,.account-block .account-button:not(.admin-settings){padding-inline:7px;font-size:8px}
+      .account-block .admin-settings,.account-block .account-button:not(.admin-settings){padding-inline:3px;font-size:8px}
     }
   </style>
+  <style id="section-cards-preview">
+    /* PREVIEW ONLY (placed last in head so it wins over earlier layers): every form section is a white card with rounded corners, visible border and shadow preserved all around; its MAIN heading is a SMALL dark corner tab at the top-start corner (top-right in RTL) in rounded Kufi letters — not a full-width strip. INNER sub-section headings inside a card (criteria/measurement/dense groups and measurement column cards) are LIGHT full-width strips with dark readable text. CUT (owner clarification): the crossed-out plain .model-title strip above the first card is REMOVED entirely (display:none, container too). CSS only: no markup, data or PDF change. */
+    .model-title{display:none!important}
+    /* Cut container too: the .card.panel wrapping only .model-title (+ hidden #unresolvedBox) must not remain as an empty white strip above the first card. When an unresolved warning is actually shown, the card stays visible with just that warning. */
+    .card.panel:has(>.model-title):has(>#unresolvedBox[hidden]){display:none!important}
+    .form-block,.criteria-grid-group,.measurement-group,.measurement-column-group,.measurement-column-card,.dense-field-group,.signature-box{position:relative;border:1px solid #cfdde8;border-radius:14px;background:#fff;box-shadow:0 4px 14px #19394112;overflow:hidden}
+    .form-block{padding:0;margin-bottom:14px}
+    .form-block>h3{display:inline-block;width:auto!important;vertical-align:top;max-width:calc(100% - 2px);margin:0;padding:8px 14px 9px;background:linear-gradient(135deg,#16344d,#1d55a3);color:#fff;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:13px;line-height:1.7;border-bottom:0;border-start-start-radius:14px;border-end-end-radius:10px}
+    .criteria-grid-group>h4,.measurement-group>h4,.measurement-group h4,.measurement-column-group>h4,.measurement-column-group h4,.dense-field-group>h4,.dense-field-group h4{display:block;width:auto;margin:0;padding:9px 14px;background:#eef4fa;color:#16344d;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:12px;line-height:1.7;border-bottom:1px solid #cfdde8}
+    .measurement-column-card>h5{display:block;width:auto;margin:0;padding:8px 12px;background:#eef4fa;color:#16344d;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:11px;line-height:1.6;border-bottom:1px solid #cfdde8}
+    .form-block>.form-fields,.form-block>.hint,.form-block>.measurement-groups,.form-block>.measurement-column-groups,.form-block>.criteria-grid,.criteria-grid-group>.criteria-grid{margin:12px}
+    .form-block>fieldset,.form-block>.table-fields,.form-block>.measurement-add-control,.form-block>.table-add-control{margin-inline:12px;margin-bottom:12px}
+    .criteria-grid-group{margin-bottom:12px}
+    .criteria-grid-group{align-items:flex-start}
+    .criteria-grid-group>h4{align-self:stretch}
+    .criteria-grid-group>.criteria-group-fields{margin:12px;align-self:stretch}
+    .measurement-group,.measurement-column-group,.dense-field-group{margin-bottom:12px}
+    .dense-field-group{padding:0}
+    .dense-field-group>.dense-field-grid{margin:12px}
+    .measurement-column-card{margin-bottom:10px}
+    .measurement-column-card>.measurement-column-values{margin:10px 12px 12px}
+    .signature-box{padding:0;margin-top:14px}
+    /* Owner refinement 2026-12-28: the dark TAB (label) stays alone at the top-start corner; the "مسح" (clear) button moves to the OPPOSITE end of the same header row (end side in RTL) with clear spacing — not crowded next to the TAB title. CSS only: same button/function, no markup/data/PDF change. */
+    .signature-box .signature-top{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;padding:8px 12px 9px;margin:0}
+    .signature-box .signature-top label{display:inline-block;padding:8px 14px 9px;background:linear-gradient(135deg,#16344d,#1d55a3);border-start-start-radius:14px;border-end-end-radius:10px}
+    .signature-box .signature-top label{color:#fff;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:12px}
+    .signature-box .signature-hint,.signature-box .pad-wrap{margin-inline:12px;margin-top:10px}
+    .signature-box .pad-wrap{margin-bottom:12px}
+    .signature-box .signature-top .mini{flex:none;margin-inline-start:auto;background:#fff;color:var(--danger,#b42318);border-color:#e3c8c8}
+    :root[data-theme="dark"] .signature-box .signature-top .mini{background:var(--soft,#1d2b36);color:#ffb3b7;border-color:#4a3a3f}
+    :root[data-theme="dark"] .form-block,:root[data-theme="dark"] .criteria-grid-group,:root[data-theme="dark"] .measurement-group,:root[data-theme="dark"] .measurement-column-group,:root[data-theme="dark"] .measurement-column-card,:root[data-theme="dark"] .dense-field-group,:root[data-theme="dark"] .signature-box{background:var(--paper);border-color:var(--line)}
+    :root[data-theme="dark"] .form-block>h3,:root[data-theme="dark"] .signature-box .signature-top label{background:linear-gradient(135deg,#0d2236,#1d55a3);color:#fff}
+    :root[data-theme="dark"] .criteria-grid-group>h4,:root[data-theme="dark"] .measurement-group>h4,:root[data-theme="dark"] .measurement-group h4,:root[data-theme="dark"] .measurement-column-group>h4,:root[data-theme="dark"] .measurement-column-group h4,:root[data-theme="dark"] .dense-field-group>h4,:root[data-theme="dark"] .dense-field-group h4,:root[data-theme="dark"] .measurement-column-card>h5{background:#223540;color:#dce8ef;border-bottom-color:#3b4d58}
+    :root[data-theme="dark"] .signature-box .signature-top label{color:#fff}
+  </style>
+  <style id="unified-design-system-preview">
+    /* PREVIEW ONLY — unified design system (owner-approved build-all run 2026-12-28). Placed after the approved card layer so it wins on tokens/sizing while preserving the approved card look: white rounded cards, small dark corner tab for the main heading, light inner sub-headings, cut model-title strip. Scope: presentation only. No field names, stored data, form content or PDF layout changes (the already-tested per-form checkmark sizing and stations-p03 signature drawing in app.js/catalog stay as-is). Layers: tokens → base/type → header/container → fields/buttons/choices → tables/measurements → states → dark contrast → responsive. */
+    :root{
+      --bg:#f4f8fa;--paper:#ffffff;--soft:#f7fafc;--ink:#1d3446;--muted:#5b707c;--line:#d9e6ec;
+      --brand:#1d3446;--brand2:#148fe2;--accent:#08a99a;--accent-soft:#eef4fa;--entry:#005fcb;
+      --danger:#b42318;--danger-bg:#fff1f0;--warning:#8a6d1a;--warning-bg:#fff8e1;
+      --fs-12:12px;--fs-13:13px;--fs-15:15px;--fs-16:16px;--fs-20:20px;--fs-26:26px;
+      --r-field:10px;--r-card:14px;--r-pill:999px;--r-dialog:16px;
+      --shadow-card:0 4px 14px rgba(25,57,65,.07);--shadow-dialog:0 18px 58px rgba(29,52,70,.18);
+      --wrap:960px;--touch:44px;
+    }
+    :root[data-theme="dark"]{
+      --bg:#101a22;--paper:#18252f;--soft:#1d2b36;--ink:#e8f1f6;--muted:#b3c4cf;--line:#354550;
+      --brand:#dce8ef;--brand2:#55b8f2;--accent:#4dc8d8;--accent-soft:#233744;--entry:#86bdff;
+      --danger:#ffb3b7;--danger-bg:#38282b;--warning:#f0d89f;--warning-bg:#332d20;
+      --shadow-card:0 4px 14px rgba(0,0,0,.35);--shadow-dialog:0 18px 58px rgba(0,0,0,.55);
+    }
+    body{font-size:var(--fs-15);line-height:1.7}
+    .eyebrow,.auth-kicker{font-size:var(--fs-12);color:#0e6db3}
+    :root[data-theme="dark"] .eyebrow,:root[data-theme="dark"] .auth-kicker{color:#7cc4ff}
+    .intro h1{font-size:var(--fs-26)}
+    .intro p,.section-head p,.auth-prompt,.admin-heading p{font-size:var(--fs-13);color:var(--muted)}
+    .section-head h2,.model-title h2{font-size:var(--fs-16);color:var(--brand)}
+    .field label,.field-label,.dynamic-field label,.auth-field label{font-size:var(--fs-13);color:var(--ink)}
+    .hint,.signature-hint,.table-cell label,.archive-note,.archive-meta,.status-save,.footnote,.measurement-index,.row-summary-meta,.import-status{font-size:var(--fs-12);color:var(--muted)}
+    .eval-label,.measurement-description,.activity-choice{font-size:var(--fs-13)}
+    .brand-title{font-size:var(--fs-15)}
+    .brand-sub,.account-role{font-size:var(--fs-12);color:var(--muted);opacity:1}
+    .theme-toggle{min-height:var(--touch);font-size:var(--fs-12);border-radius:var(--r-field);position:relative}
+    .theme-toggle-caret{font-size:10px;line-height:1}
+    .brand-name-row{position:relative}
+    .theme-menu{position:absolute;top:calc(100% + 8px);inset-inline-start:0;z-index:120;min-width:168px;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:var(--shadow-dialog)}
+    .theme-menu[hidden]{display:none!important}
+    .theme-menu button{display:flex;align-items:center;gap:8px;width:100%;min-height:var(--touch);padding:8px 12px;border:0;border-radius:var(--r-field);background:transparent;color:var(--ink);font-size:var(--fs-13);font-weight:700;text-align:start;cursor:pointer}
+    .theme-menu button:hover{background:var(--accent-soft)}
+    .theme-menu button[aria-selected="true"]{background:var(--accent-soft);color:var(--brand)}
+    .topbar{position:sticky;top:0;z-index:90;padding-inline:max(16px,calc((100vw - var(--wrap))/2 + 16px))}
+    main,main:has(#formsScreen.active){max-width:var(--wrap)}
+    main{padding-inline:16px}
+    .card,.form-block,.criteria-grid-group,.measurement-group,.measurement-column-group,.measurement-column-card,.dense-field-group,.signature-box,.export-box,.manager,.archive-item,.table-row{border-radius:var(--r-card);box-shadow:var(--shadow-card)}
+    .field input,.field select,.dynamic-input,.dynamic-field input,.dynamic-field textarea,.table-cell input,.note-input,.archive-search,.auth-field input,.auth-field select,.admin-role-control select,.measurement-quantity input,.measurement-value-row input{min-height:var(--touch);border-radius:var(--r-field);font-size:var(--fs-15)}
+    .field textarea{min-height:76px}
+    .primary,.secondary,.download,.share,.mini,.install,.online,.account-block .account-button,.nav-row button,.export-actions button,.auth-links button,.archive-actions button,.admin-user-controls button{min-height:var(--touch);border-radius:var(--r-field)}
+    .mini{min-height:var(--touch);padding-inline:12px}
+    .about-trigger{min-height:var(--touch);border-radius:var(--r-pill)}
+    .eval-option{min-height:var(--touch)}
+    .activity-choice{min-height:48px}
+    .activity-choice input,.dynamic-field .dynamic-checkbox,.checkbox-field input[type="checkbox"]{width:22px;height:22px;min-height:22px;flex-basis:22px}
+    .eval-option input{flex-basis:22px;width:22px;height:22px}
+    .repeated-grid-header{background:var(--accent-soft);color:var(--ink);font-size:var(--fs-12)}
+    .repeated-grid-header>span,.repeated-grid-row>summary,.repeated-grid-row>.table-fields>.table-cell,.repeated-grid-row>.table-fields>.repeated-field-cell{border-color:var(--line)}
+    .measurement-grid-header{background:var(--accent-soft);color:var(--ink);font-size:var(--fs-12)}
+    .table-row summary,.manager summary,.archive>summary{min-height:var(--touch)}
+    .unresolved{background:var(--warning-bg);border-color:var(--warning);color:var(--warning)}
+    .ready{background:var(--accent-soft);border-color:var(--line);color:var(--ink)}
+    .auth-message{color:var(--muted)}
+    .auth-message[data-kind="error"],.admin-message[data-kind="error"]{color:var(--danger)}
+    .mini.red,.danger{color:var(--danger)}
+    .archive-empty,.admin-empty{color:var(--muted);background:var(--soft);border-color:var(--line)}
+    .toast{background:var(--brand2);color:#fff;border-radius:var(--r-field);font-size:var(--fs-13);min-height:var(--touch);display:flex;align-items:center}
+    :root[data-theme="dark"] .toast{background:#0879b8;color:#fff}
+    .about-dialog{border-radius:var(--r-dialog);box-shadow:var(--shadow-dialog);background:var(--paper)}
+    .about-description,.about-ai,.about-copyright,.about-credit span{color:var(--muted)}
+    .about-credit{background:var(--soft);border-inline-start-color:var(--accent)}
+    .about-version{background:var(--accent-soft);color:var(--brand);border-color:var(--line)}
+    .auth-screen{background:radial-gradient(circle at top right,rgba(20,143,226,.16) 0,transparent 34%),var(--bg)}
+    :root[data-theme="dark"] .auth-screen{background:radial-gradient(circle at top right,rgba(85,184,242,.14) 0,transparent 34%),var(--bg)}
+    :root[data-theme="dark"] body:not(.authenticated) .auth-screen{background:radial-gradient(circle at top right,rgba(85,184,242,.14) 0,transparent 34%),var(--bg)}
+    :root[data-theme="dark"] .field input,:root[data-theme="dark"] .field select,:root[data-theme="dark"] .field textarea,:root[data-theme="dark"] .dynamic-input,:root[data-theme="dark"] .dynamic-field input,:root[data-theme="dark"] .dynamic-field textarea,:root[data-theme="dark"] .table-cell input,:root[data-theme="dark"] .note-input,:root[data-theme="dark"] .archive-search,:root[data-theme="dark"] .measurement-value-row input,:root[data-theme="dark"] .measurement-quantity input,:root[data-theme="dark"] .auth-field input,:root[data-theme="dark"] .auth-field select{background:#1d2b36;color:var(--entry);border-color:#42525e}
+    :root[data-theme="dark"] .auth-message{color:var(--muted)}
+    :root[data-theme="dark"] .about-credit strong{color:var(--ink)}
+    :root[data-theme="dark"] .privacy{color:var(--ink)}
+    @media(max-width:720px){
+      .grid,.form-fields,.list-grid{grid-template-columns:1fr}
+      .repeated-grid-scroll{overflow:visible;border:0;border-radius:0;background:transparent}
+      .repeated-grid{width:100%;min-width:0}
+      .repeated-grid-header{display:none}
+      .table-row.repeated-grid-row{display:block;min-width:0;margin:0 0 12px;padding:12px;border:1px solid var(--line);border-radius:var(--r-card);background:var(--paper)}
+      .table-row.repeated-grid-row>.table-fields{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px;margin-top:12px}
+      .table-row.repeated-grid-row:not([open])>.table-fields{display:grid!important}
+      .repeated-grid-row .table-cell label,.repeated-grid-row .repeated-field-cell .dynamic-field label{position:static;display:block;width:auto;height:auto;padding:0;margin:0 0 4px;overflow:visible;clip:auto;white-space:normal;font-size:var(--fs-12);color:var(--ink)}
+      .dense-field-grid{grid-template-columns:1fr}
+      .measurement-grid-header{display:none}
+      .criteria-grid{grid-template-columns:1fr}
+      fieldset.activity-choice-list{grid-template-columns:1fr}
+    }
+  </style>
+  <style id="full-audit-fix-preview">
+    /* PREVIEW ONLY — full re-audit fix (owner: "التوحيد عندك فيه مشاكل راجع الكل", 2026-12-28). Placed LAST so it wins. Root cause found: the approved card TAB was defined only for .form-block>h3 and .signature-box .signature-top, so every other card heading kept the old plain style — .section-head h2 (البيانات الأساسية / البيانات العامة cards), .export-box h3 (حفظ وإنهاء), .manager summary (استيراد القوائم المحلية), .admin-heading h2 (إدارة المستخدمين). This layer gives ALL of them the same approved look: small dark corner TAB with light Kufi letters at the top-start corner, card padding cleared at the top so the TAB sits flush like form cards, body content inset. Also unifies the remaining off-system bits: admin user rows as cards, admin role selects / invite-link inputs / file-control labels to 44px touch + field radius, manager summary type size. CSS only: no markup, field names, stored data, signature behaviour or PDF change. */
+    /* --- البيانات الأساسية / البيانات العامة cards (.card.panel > .section-head) --- */
+    .card.panel:has(>.section-head){padding:0;overflow:hidden}
+    .card.panel:has(>.section-head)>.section-head{display:block;margin:0}
+    .card.panel:has(>.section-head)>.section-head>div{display:block}
+    .card.panel:has(>.section-head)>.section-head h2{display:inline-block;max-width:calc(100% - 2px);margin:0;padding:8px 14px 9px;background:linear-gradient(135deg,#16344d,#1d55a3);color:#fff;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:13px;line-height:1.7;border-start-start-radius:14px;border-end-end-radius:10px}
+    .card.panel:has(>.section-head)>.section-head p{display:block;margin:0;padding:10px 14px 0;color:var(--muted);font-size:var(--fs-12);line-height:1.7}
+    .card.panel:has(>.section-head)>.grid,.card.panel:has(>.section-head)>.signature-box,.card.panel:has(>.section-head)>.field,.card.panel:has(>.section-head)>.manager{margin-inline:12px}
+    .card.panel:has(>.section-head)>.grid{margin-top:12px}
+    .card.panel:has(>.section-head)>.signature-box{margin-bottom:12px}
+    .card.panel:has(>.section-head)>.field{margin-bottom:12px}
+    .card.panel:has(>.section-head)>.manager{margin-bottom:12px}
+    :root[data-theme="dark"] .card.panel:has(>.section-head)>.section-head h2{background:linear-gradient(135deg,#0d2236,#1d55a3)}
+    /* --- Admin panel heading TAB (إدارة المستخدمين والصلاحيات) --- */
+    .admin-panel:has(.admin-heading){padding:0;overflow:hidden}
+    .admin-panel .admin-heading{display:block;margin:0}
+    .admin-panel .admin-heading>div{display:block}
+    .admin-panel .admin-heading .eyebrow{display:inline-block;max-width:calc(100% - 2px);padding:8px 14px 9px;background:linear-gradient(135deg,#16344d,#1d55a3);color:#fff;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:12px;border-start-start-radius:14px;border-end-end-radius:10px}
+    .admin-panel .admin-heading h2{display:inline-block;margin:0;padding:8px 14px 9px;background:linear-gradient(135deg,#16344d,#1d55a3);color:#fff;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:13px;line-height:1.7;border-end-end-radius:10px}
+    .admin-panel .admin-heading p{display:block;margin:0;padding:10px 14px 0}
+    .admin-panel .admin-scope{margin:10px 14px 0}
+    .admin-panel>.privacy,.admin-panel>.admin-project-filter,.admin-panel>.admin-invite,.admin-panel>.invite-link-panel,.admin-panel>.admin-message,.admin-panel>.admin-users-header,.admin-panel>.admin-users-list,.admin-panel>.admin-limit-note,.admin-panel>.actions{margin-inline:14px}
+    .admin-panel>.actions{margin-bottom:14px}
+    :root[data-theme="dark"] .admin-panel .admin-heading .eyebrow,:root[data-theme="dark"] .admin-panel .admin-heading h2{background:linear-gradient(135deg,#0d2236,#1d55a3)}
+    :root[data-theme="dark"] .admin-panel .admin-heading .eyebrow,:root[data-theme="dark"] .admin-panel .admin-heading h2{color:#fff}
+    /* --- Export box TAB (حفظ وإنهاء) --- */
+    .export-box{padding:0;overflow:hidden}
+    .export-box>h3{display:inline-block;max-width:calc(100% - 2px);margin:0;padding:8px 14px 9px;background:linear-gradient(135deg,#16344d,#1d55a3);color:#fff;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:13px;line-height:1.7;border-start-start-radius:14px;border-end-end-radius:10px}
+    .export-box>p{margin:10px 14px 0}
+    .export-box>.export-actions{margin:12px 14px 14px}
+    .export-box>.ready{margin:0 14px 14px}
+    :root[data-theme="dark"] .export-box>h3{background:linear-gradient(135deg,#0d2236,#1d55a3);color:#fff}
+    /* --- Import manager TAB (استيراد القوائم المحلية) --- */
+    .manager>summary{display:inline-flex;max-width:calc(100% - 2px);padding:8px 14px 9px;background:linear-gradient(135deg,#16344d,#1d55a3);color:#fff;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:13px;line-height:1.7;border-start-start-radius:14px;border-end-end-radius:10px}
+    .manager>summary:after{color:#fff}
+    :root[data-theme="dark"] .manager>summary{background:linear-gradient(135deg,#0d2236,#1d55a3);color:#fff}
+    .manager-body{padding:12px 14px 14px}
+    /* --- Admin user rows as unified cards + 44px controls --- */
+    .admin-user-row{border-radius:var(--r-card);box-shadow:var(--shadow-card);background:var(--paper);border-color:var(--line)}
+    :root[data-theme="dark"] .admin-user-row{background:var(--paper);border-color:var(--line)}
+    .admin-role-control select{min-height:var(--touch);border-radius:var(--r-field);font-size:var(--fs-13)}
+    .admin-user-controls .mini{min-height:var(--touch)}
+    .invite-link-row input{min-height:var(--touch);border-radius:var(--r-field);font-size:var(--fs-12)}
+    .file-control .mini{display:inline-flex;align-items:center;justify-content:center;min-height:var(--touch);border-radius:var(--r-field)}
+    .admin-heading h2{font-size:var(--fs-16)}
+    .admin-users-header h3{font-size:var(--fs-15)}
+  </style>
+  <style id="clear-and-admin-heading-fix-preview">
+    /* PREVIEW ONLY — owner corrections 2026-12-28 ("مسح رجع تاني داخل ال TAB" + "إدارة المستخدمين والصلاحيات عنوان فرعي"). Placed LAST so it wins. (1) Every "مسح" clear button must sit OUTSIDE the dark signature TAB at the opposite end of the header row: re-asserted here for all signature pads (consultant / common contractor / PDC / per-form contractor / page signatures generated by app.js) with explicit isolation so no later layer or cached style can pull it back into the TAB. Same buttons, ids and handlers; CSS only. (2) "إدارة المستخدمين والصلاحيات" becomes a LIGHT subheading (light background, dark text — same approved inner-subheading style as inside التقييم والفحص), no longer a dark TAB; the eyebrow above it stays a small plain label. Admin user-row cards, 44px controls and contrast are preserved. */
+    .signature-box .signature-top{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%}
+    .signature-box .signature-top label{flex:none}
+    .signature-box .signature-top .mini{flex:none;margin-inline-start:auto;position:relative;z-index:1}
+    .admin-panel .admin-heading .eyebrow{display:block;width:fit-content;max-width:calc(100% - 28px);margin:0;padding:0;background:none;color:#0e6db3;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:var(--fs-12);line-height:1.7;border-radius:0}
+    .admin-panel .admin-heading h2{display:block;width:fit-content;max-width:calc(100% - 28px);margin:4px 0 0;padding:9px 14px;background:#eef4fa;color:#16344d;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:var(--fs-15);line-height:1.7;border:1px solid #cfdde8;border-start-start-radius:14px;border-end-end-radius:10px}
+    .admin-panel .admin-heading p{padding-top:10px}
+    :root[data-theme="dark"] .admin-panel .admin-heading .eyebrow{background:none;color:#7cc4ff}
+    :root[data-theme="dark"] .admin-panel .admin-heading h2{background:#223540;color:#dce8ef;border-color:#3b4d58}
+  </style>
+  <style id="overhead-title-preview">
+    /* PREVIEW ONLY — overhead main-title pattern (owner "وريني", 2026-12-28). Placed LAST so it wins. The main screen title sits ABOVE the card(s) as one overhead heading (large, dark, readable, unified tokens, contrast >=4.5:1 light+dark); in-card section headers stay the small dark corner TABs and inner sub-headings stay light. Exactly ONE main title per screen, moved — never duplicated: (1) Admin: the eyebrow "إدارة الحسابات" becomes the overhead main title above the admin card (markup moved out of .admin-heading); inside the card "إدارة المستخدمين والصلاحيات" stays the LIGHT subheading. (2) Forms screen: #formTitle + #formPageLabel + #editCommon move out of the hidden .model-title card to an overhead block above the first card; the now-empty card is hidden entirely (the crossed-out in-card strip does NOT return) while #unresolvedBox warnings still render in their own card when shown. (3) Basics/home: the shared #appIntro is already overhead; when the forms screen is active it is hidden (CSS only, app.js untouched) so the form title is the single overhead heading there. CSS/markup only: no field names, stored data, signature behaviour or PDF change; app.js stays byte-identical. */
+    .screen-title{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 2px 14px}
+    .screen-title-text{min-width:0}
+    .screen-title-eyebrow{font-size:var(--fs-12);font-weight:700;color:#0e6db3;line-height:1.7}
+    .screen-title-main{margin:2px 0 0;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-size:var(--fs-26);font-weight:700;line-height:1.45;color:var(--brand)}
+    .screen-title-sub{margin:2px 0 0;font-size:var(--fs-13);color:var(--muted);line-height:1.7}
+    .screen-title .mini{flex:none}
+    #formsScreen .model-title{display:none!important}
+    #formsScreen>.card.panel:has(>#unresolvedBox[hidden]){display:none!important}
+    #formsScreen>.card.panel:has(>#unresolvedBox:not([hidden])){padding:12px;margin-bottom:14px}
+    main:has(#formsScreen.active) #appIntro{display:none}
+    .admin-panel .admin-heading{padding-top:14px}
+    #adminScreen .screen-title-eyebrow{display:none}
+    :root[data-theme="dark"] .screen-title-eyebrow{color:#7cc4ff}
+    @media(max-width:720px){.screen-title-main{font-size:var(--fs-20)}}
+  </style>
+  <style id="chrome-fused-tab-preview">
+    /* PREVIEW ONLY — Chrome ACTIVE-tab fused geometry (owner rebuild 2026-12-28, rejecting the r11 polygon pill). Learned from the owner's Chrome screenshot: the active tab's bottom edge sits ON the toolbar line and its color continues into the toolbar; the two bottom corners are concave feet that flare outward and merge into the strip below with NO dividing line and NO outline around the tab. Here the card's top border line plays the toolbar line: each dark header segment is positioned so its bottom edge lands exactly on the card top edge (bottom:calc(100% - 1px) of its offset parent), its top edge is visibly shorter than its width at the junction, top corners are large smooth rounds, the right side runs straight down flush with the card's right edge, and the left side stays near-vertical then flares out in a short concave foot that merges into the card's lower top edge. The only interior boundary is the color change following that same foot curve. No pill, no diagonal slash, no horizontal dividing line. */
+    .form-block,.card.panel:has(>.section-head),.export-box,#archivePanel,.admin-panel{position:relative;overflow:visible;margin-top:52px;border-start-start-radius:0;border-start-end-radius:26px;border-end-start-radius:26px;border-end-end-radius:26px}
+    .signature-box,.manager{position:relative;overflow:visible;margin-top:54px;border-start-start-radius:0;border-start-end-radius:26px;border-end-start-radius:26px;border-end-end-radius:26px}
+    .form-block>h3,.card.panel:has(>.section-head)>.section-head h2,.export-box>h3,.manager>summary,.signature-box .signature-top label{position:absolute;bottom:calc(100% - 19px);inset-inline-start:0px;z-index:2;max-width:calc(100% + 2px);padding:14px 20px 15px;padding-left:54px;font-size:15px;line-height:1.6;clip-path:none}
+    .form-block>h3,.card.panel:has(>.section-head)>.section-head h2,.export-box>h3,.manager>summary,.signature-box .signature-top label{border-bottom-left-radius:0;border-bottom-right-radius:0;border-start-end-radius:0;border-end-start-radius:0;border-end-end-radius:0}
+    .form-block>h3{margin:0}
+    .card.panel:has(>.section-head)>.section-head{position:relative}
+    .card.panel:has(>.section-head)>.section-head>div{position:relative}
+    .card.panel:has(>.section-head)>.section-head h2{margin:0}
+    .card.panel:has(>.section-head)>.section-head p{padding-top:14px}
+    .form-block>.form-fields,.form-block>.hint,.form-block>.measurement-groups,.form-block>.table-fields,.form-block>fieldset,.form-block>.measurement-add-control{margin-top:14px}
+    .signature-box .signature-top{position:relative;align-items:flex-start}
+    .signature-box .signature-top .mini{position:relative;z-index:3}
+    .manager>summary{padding-left:54px}
+    .form-block>h3,.card.panel:has(>.section-head)>.section-head h2,.export-box>h3,.manager>summary,.signature-box .signature-top label{clip-path:none!important;border-radius:14px!important;padding:9px 18px 28px!important;padding-left:18px!important;box-shadow:0 1px 4px rgba(22,52,77,.12);z-index:-1;background:linear-gradient(180deg,#2a78bf,#1f6db3)}
+    :root[data-theme="dark"] .form-block>h3,:root[data-theme="dark"] .card.panel:has(>.section-head)>.section-head h2,:root[data-theme="dark"] .export-box>h3,:root[data-theme="dark"] .manager>summary,:root[data-theme="dark"] .signature-box .signature-top label{background:linear-gradient(180deg,#2478c2,#1a6db8)}
+    /* TURQUOISE NEWWORK (owner 2026-12-29) — #newWork only. */
+    #newWork,#newWork:hover{background:linear-gradient(180deg,#147a6b,#0f6b5c);border-color:#0f6b5c}
+    :root[data-theme="dark"] #newWork,:root[data-theme="dark"] #newWork:hover{background:linear-gradient(180deg,#147a6b,#0f6b5c);border-color:#0f6b5c}
+    .card.panel:has(>.section-head)>.section-head p{padding-top:34px!important}
+    .form-block>.form-fields,.form-block>.hint,.form-block>.measurement-groups,.form-block>.table-fields,.form-block>fieldset,.form-block>.measurement-add-control{margin-top:34px!important}
+    .export-box>p{margin-top:34px!important}
+    /* HIERARCHY GENERALIZATION (owner 2026-12-29) — main title = card TAB, subheading = light full-width BAND inside card. Screen overhead titles (home/model names) unchanged. */
+    #adminScreen .screen-title{display:none!important}
+    .admin-panel>#adminMainTabHost{position:absolute;bottom:calc(100% - 19px);inset-inline-start:0px;z-index:-1;max-width:calc(100% + 2px);margin:0;clip-path:none!important;border-radius:14px!important;padding:9px 18px 28px!important;padding-left:18px!important;box-shadow:0 1px 4px rgba(22,52,77,.12);background:linear-gradient(180deg,#2a78bf,#1f6db3);color:#fff;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:15px;line-height:1.6;text-align:center}
+    :root[data-theme="dark"] .admin-panel>#adminMainTabHost{background:linear-gradient(180deg,#2478c2,#1a6db8)}
+    .admin-panel .admin-heading{padding-top:34px!important}
+    .admin-panel .admin-heading h2{display:block!important;width:auto!important;max-width:none!important;margin:12px 12px 0!important;padding:9px 14px!important;background:#eef4fa!important;color:#16344d!important;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:12px!important;line-height:1.7;border:1px solid #cfdde8!important;border-radius:12px!important}
+    :root[data-theme="dark"] .admin-panel .admin-heading h2{background:#223540!important;color:#dce8ef!important;border-bottom-color:#3b4d58!important}
+    .admin-panel .admin-heading p{padding:10px 14px 0!important}
+    .admin-panel{overflow:visible!important}
+    /* SUB-BAND UNIFICATION v2 (owner 2026-12-29) — ONE shared inner-subheading band app-wide matching the approved form band: INSET strip with 12px margin inside the card (not flush), all four corners rounded 12px (incl. top), 1px border all around, padding 9px 14px, font 12px/700 lh1.7. Covers form groups (h4/h5), Admin first band. Field labels not targeted. */
+    .criteria-grid-group>h4,.measurement-group>h4,.measurement-group h4,.measurement-column-group>h4,.measurement-column-group h4,.dense-field-group>h4,.dense-field-group h4,.measurement-column-card>h5,.admin-panel .admin-heading h2{display:block!important;width:auto!important;max-width:none!important;margin:12px 12px 0!important;padding:9px 14px!important;background:#eef4fa!important;color:#16344d!important;font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700!important;font-size:12px!important;line-height:1.7!important;border:1px solid #cfdde8!important;border-radius:12px!important}
+    :root[data-theme="dark"] .criteria-grid-group>h4,:root[data-theme="dark"] .measurement-group>h4,:root[data-theme="dark"] .measurement-group h4,:root[data-theme="dark"] .measurement-column-group>h4,:root[data-theme="dark"] .measurement-column-group h4,:root[data-theme="dark"] .dense-field-group>h4,:root[data-theme="dark"] .dense-field-group h4,:root[data-theme="dark"] .measurement-column-card>h5,:root[data-theme="dark"] .admin-panel .admin-heading h2{background:#223540!important;color:#dce8ef!important;border-color:#3b4d58!important}
+</style>
+  <script id="overhead-title-sync-preview">
+    /* PREVIEW ONLY: keeps the overhead form title in sync with the original hidden #formTitle/#formPageLabel that app.js updates, and forwards the overhead "البيانات العامة" button to the original #editCommon handler. No app.js change. */
+    document.addEventListener('DOMContentLoaded',function(){var t=document.getElementById('formTitle'),p=document.getElementById('formPageLabel'),ot=document.getElementById('formTitleOverhead'),op=document.getElementById('formPageLabelOverhead'),ob=document.getElementById('editCommonOverhead'),b=document.getElementById('editCommon');if(!t||!ot)return;var sync=function(){ot.textContent=t.textContent;if(p&&op)op.textContent=p.textContent;};sync();new MutationObserver(sync).observe(t,{childList:true,characterData:true,subtree:true});if(p&&op)new MutationObserver(sync).observe(p,{childList:true,characterData:true,subtree:true});if(ob&&b)ob.addEventListener('click',function(){b.click();});});
+  </script>
 </head>
 <body>
   <section class="auth-screen" id="authScreen" aria-labelledby="authTitle">
@@ -418,7 +686,7 @@
     </div>
   </section>
   <header class="topbar">
-    <div class="brand"><div class="brand-mark"><img src="./assets/muhaid-forms-logo-192.png" alt="شعار Muhaid Forms"></div><div class="brand-copy"><div class="brand-name-row"><div class="brand-title">Muhaid Forms</div><button class="theme-toggle" type="button" id="themeToggle" role="switch" aria-checked="false" aria-label="الوضع النهاري؛ اضغط للتبديل إلى الليلي" title="التبديل إلى الوضع الليلي"><span class="theme-toggle-icon" id="themeIcon" aria-hidden="true">☀</span><span id="themeLabel">نهاري</span></button></div><div class="brand-sub">النماذج المعتمدة · مساحة المهندس</div></div></div>
+    <div class="brand"><div class="brand-mark"><img src="./assets/muhaid-forms-logo-192.png" alt="شعار Muhaid Forms"></div><div class="brand-copy"><div class="brand-name-row"><div class="brand-title">Muhaid Forms</div><button class="theme-toggle" type="button" id="themeToggle" aria-haspopup="listbox" aria-expanded="false" aria-label="سمة العرض: نهاري. اضغط للاختيار بين نهاري وليلي وحسب النظام" title="اختيار سمة العرض"><span class="theme-toggle-icon" id="themeIcon" aria-hidden="true">☀</span><span id="themeLabel">نهاري</span><span class="theme-toggle-caret" aria-hidden="true">▾</span></button><div class="theme-menu" id="themeMenu" role="listbox" aria-label="اختيار سمة العرض" hidden><button type="button" role="option" data-theme-choice="light" aria-selected="true">☀ نهاري</button><button type="button" role="option" data-theme-choice="dark" aria-selected="false">☾ ليلي</button><button type="button" role="option" data-theme-choice="system" aria-selected="false">◐ حسب النظام</button></div></div><div class="brand-sub">النماذج المعتمدة · مساحة المهندس</div></div></div>
     <div class="topbar-actions"><button class="install" type="button" id="installApp" aria-label="تثبيت أو تحديث Muhaid Forms">تثبيت / تحديث</button><div class="online" id="online"><span class="dot"></span><span id="onlineText">جارٍ تجهيز العمل دون اتصال</span></div><div class="account-block" id="accountBlock" hidden><span class="account-identity"><span class="account-email" id="accountEmail"></span><span class="account-role" id="accountRole"></span></span><button class="account-button admin-settings" id="adminNavButton" type="button" aria-label="الإعدادات وإدارة المستخدمين" title="الإعدادات وإدارة المستخدمين" hidden><span class="settings-gear" aria-hidden="true">⚙</span><span>الإعدادات</span></button><button class="account-button" id="signOutButton" type="button">خروج</button></div></div>
   </header>
   <main>
@@ -471,6 +739,7 @@
     </section>
 
     <section class="screen" id="formsScreen">
+      <div class="screen-title"><div class="screen-title-text"><h2 class="screen-title-main" id="formTitleOverhead">النماذج</h2><p class="screen-title-sub" id="formPageLabelOverhead"></p></div><button class="mini" type="button" id="editCommonOverhead">البيانات العامة</button></div>
       <div class="progress"><span id="progressLabel">النماذج</span><div class="track" role="progressbar" aria-label="التقدم في النماذج" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1"><span id="progressBar"></span></div></div>
       <div class="card panel">
         <div class="model-title"><div><h2 id="formTitle">جارٍ تحميل الفهرس…</h2><p id="formPageLabel"></p></div><button class="mini" type="button" id="editCommon">البيانات العامة</button></div>
@@ -487,8 +756,8 @@
       <div class="actions"><button class="secondary" type="button" id="backToBasics">رجوع</button><span class="status-save" id="formSaveStatus">المسودة محفوظة محليًا.</span></div>
     </section>
 
-    <section class="screen" id="adminScreen" aria-labelledby="adminTitle"><div class="card panel admin-panel">
-      <div class="admin-heading"><div><div class="eyebrow">إدارة الحسابات</div><h2 id="adminTitle">إدارة المستخدمين والصلاحيات</h2><p>نعم، أضف المستخدمين من هذه الشاشة: اختر المشروع، أدخل البريد وحدد الدور، ثم أنشئ رابط دعوة أو استعادة وشاركه يدويًا. المسؤول العام يدير صلاحيات الحسابات على المشاريع؛ الرياض هو مشروع بداية التشغيل.</p></div><span class="admin-scope" id="adminScope">مشروع: الرياض</span></div>
+    <section class="screen" id="adminScreen" aria-labelledby="adminTitle"><div class="screen-title"><div class="screen-title-text"><div class="screen-title-eyebrow">إدارة الحسابات</div><h2 class="screen-title-main" id="adminMainTab">إدارة الحسابات</h2></div></div><div class="card panel admin-panel"><h2 id="adminMainTabHost">إدارة الحسابات</h2>
+      <div class="admin-heading"><div><h2 id="adminTitle">إدارة المستخدمين والصلاحيات</h2><p>نعم، أضف المستخدمين من هذه الشاشة: اختر المشروع، أدخل البريد وحدد الدور، ثم أنشئ رابط دعوة أو استعادة وشاركه يدويًا. المسؤول العام يدير صلاحيات الحسابات على المشاريع؛ الرياض هو مشروع بداية التشغيل.</p></div><span class="admin-scope" id="adminScope">مشروع: الرياض</span></div>
       <div class="privacy">نحفظ البريد كمعرّف دخول فقط. الصلاحيات المخزنة: المشروع، الدور، وحالة الحساب. لا نجمع الاسم أو الهوية أو الجوال أو الصورة أو التوقيع لإدارة المستخدمين.</div>
       <div class="auth-field admin-project-filter"><label for="adminProjectSelect">المشروع أو النطاق</label><select id="adminProjectSelect"><option value="riyadh">الرياض</option></select></div>
       <form class="admin-invite" id="inviteUserForm"><div class="auth-field"><label for="inviteEmail">البريد الإلكتروني للمستخدم</label><input id="inviteEmail" type="email" autocomplete="off" required maxlength="254" placeholder="name@example.com"></div><div class="auth-field"><label for="inviteRole">الدور في المشروع</label><select id="inviteRole"><option value="user" selected>مستخدم</option><option value="admin">مسؤول مشروع</option></select></div><button class="primary" id="inviteUserButton" type="submit">إنشاء رابط دعوة/استعادة</button></form>
