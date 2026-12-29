@@ -27,7 +27,7 @@ jobs:
           grep -Fq "const APP_VERSION='v1.0.68',APP_RELEASE_DATE='2026-12-22';" site/app.js
           grep -Fq 'UPDATE_INSTALL_TIMEOUT_MS=120000' site/app.js
           grep -Fq 'تعذر تثبيت التحديث' site/app.js
-          grep -Fq 'muhaid-forms-groups-v68-bilingual-activity-selection-r1' site/sw.js
+          grep -Fq 'muhaid-forms-groups-v68-bilingual-activity-selection-r50-preview-subband-corners' site/sw.js
           node --check site/app.js
           node --check site/sw.js
       - uses: actions/configure-pages@v5
