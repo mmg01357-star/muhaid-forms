@@ -670,6 +670,29 @@
     /* PREVIEW ONLY: keeps the overhead form title in sync with the original hidden #formTitle/#formPageLabel that app.js updates, and forwards the overhead "البيانات العامة" button to the original #editCommon handler. No app.js change. */
     document.addEventListener('DOMContentLoaded',function(){var t=document.getElementById('formTitle'),p=document.getElementById('formPageLabel'),ot=document.getElementById('formTitleOverhead'),op=document.getElementById('formPageLabelOverhead'),ob=document.getElementById('editCommonOverhead'),b=document.getElementById('editCommon');if(!t||!ot)return;var sync=function(){ot.textContent=t.textContent;if(p&&op)op.textContent=p.textContent;};sync();new MutationObserver(sync).observe(t,{childList:true,characterData:true,subtree:true});if(p&&op)new MutationObserver(sync).observe(p,{childList:true,characterData:true,subtree:true});if(ob&&b)ob.addEventListener('click',function(){b.click();});});
   </script>
+
+  <style id="appearance-fixes-20261229">
+    /* PREVIEW ONLY — appearance fixes run 45 (owner approved 2026-12-29): uniform spacing under cards,
+       fixed 8px nav-button gap, inner padding for edge-hugging hints, repeated-grid containment.
+       CSS only: no functions, ids, fields or PDF behavior changed. */
+    #formsScreen .nav-row{justify-content:flex-start !important;gap:8px !important;margin:16px 0 0 !important;width:fit-content !important;max-width:100% !important}
+    #formsScreen .nav-row button{flex:0 0 auto !important}
+    #basicScreen .actions{margin:16px 0 0 !important;gap:8px !important}
+    #basicScreen .reset-actions{margin:16px 0 0 !important}
+    #formsScreen .actions{margin:16px 0 0 !important;gap:8px !important}
+    #formsScreen .export-box{margin-top:16px !important}
+    #formsScreen .card.panel{margin-top:16px !important}
+    #basicScreen .card.panel{margin-top:16px !important}
+    #basicScreen .section-head p{padding:14px 14px 0 !important}
+    #basicScreen .card.panel>.section-head>div>p{padding:14px 14px 0 !important}
+    .repeated-grid{width:100% !important;min-width:0 !important}
+    .repeated-grid-scroll{overflow-x:hidden !important}
+    .repeated-grid-header{grid-template-columns:var(--summary-width) repeat(var(--grid-count,3),minmax(0,1fr)) !important}
+    .repeated-grid-row>.table-fields{grid-template-columns:repeat(var(--grid-count,3),minmax(0,1fr)) !important}
+    @media(max-width:650px){
+      #formsScreen .nav-row button{flex:1 1 0 !important}
+    }
+  </style>
 </head>
 <body>
   <section class="auth-screen" id="authScreen" aria-labelledby="authTitle">
