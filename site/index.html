@@ -814,6 +814,53 @@
       #basicScreen .card.panel,#formsScreen .card.panel,#formsScreen .form-block,#formsScreen .export-box,#formsScreen .signature-box,#adminScreen .card.panel,#archivePanel{margin-inline:0 !important}
     }
   </style>
+  <style id="header-tidy-20261230">
+    /* PREVIEW ONLY — HEADER TIDY-UP (owner, 2026-12-30: "ممكن نظبط الهيدر ده وننسقة ارتفاعات
+       مختلفة واحجام مختلفة وعروض واطوال مختلفة .. ممكن ننسق احسن من كدا ؟" / "وريني معاينة"):
+       the topbar controls carried six different heights (install 38px, online ~36px, account
+       buttons 36px, settings 36px, theme toggle 36px, account pill itself ~48px tall) and mixed
+       border styles (pill vs flat boxes) so the row read as mismatched. Now every control in the
+       header shares ONE height (40px desktop / 38px mobile), ONE corner radius (10px), one
+       border weight and one vertical alignment line; the account identity (email + role) sits as a
+       clean two-line block inside its own pill, sized to the same 40px height, with settings and
+       sign-out as equal-height buttons beside it. The brand block (44px logo, title, theme
+       toggle, sub-line) keeps its size and gains a clean baseline: toggle sits on the title line.
+       No markup/ids/text changes; sticky topbar, themes and mobile layout are kept. The header
+       bottom gradient accent and the cards/page/tabs are untouched. CSS only. */
+    .topbar{align-items:center !important}
+    .brand-name-row{align-items:center !important;flex-wrap:nowrap !important}
+    .brand-sub{margin-top:0 !important}
+    .topbar-actions{align-items:center !important;gap:8px !important;flex-wrap:nowrap !important}
+    .install,.online,.theme-toggle,.account-block .account-button{height:40px !important;min-height:40px !important;border-radius:10px !important;font-size:11px !important;line-height:1 !important}
+    .install{padding:0 14px !important}
+    .online{padding:0 14px !important;border-radius:10px !important;gap:8px !important}
+    .theme-toggle{padding:0 10px !important;gap:6px !important}
+    .account-block{height:40px !important;min-height:40px !important;align-items:center !important;gap:8px !important;padding:0 6px 0 8px !important;border-radius:10px !important;flex-wrap:nowrap !important}
+    .account-block .account-button{padding:0 12px !important}
+    .account-block .admin-settings{min-height:40px !important;height:40px !important}
+    .account-identity{max-width:210px !important;line-height:1.45 !important;align-content:center !important}
+    .account-email{font-size:11px !important}
+    .account-role{font-size:10px !important;margin-top:0 !important}
+    @media(max-width:720px){
+      .install,.online,.theme-toggle,.account-block .account-button,.account-block .admin-settings{height:38px !important;min-height:38px !important;font-size:11px !important}
+      .account-block{height:38px !important;min-height:38px !important;padding:0 4px 0 6px !important}
+    }
+    /* PREVIEW ONLY — ONE LEVEL + ROOMIER ACCOUNT PILL (owner, 2026-12-30: "ممكن تشيل كلمة
+       النماذج المعتمدة - مساحة المهندس .. عشان ال level يبقا واحد .. ال container الاخير اللي
+       فيه 3 مكونات ممكن تكبره عشان يحتوي المكونات وميبقوش ملتصقين ؟"): (1) the brand sub-line
+       «النماذج المعتمدة · مساحة المهندس» is hidden entirely, so logo + Muhaid Forms title +
+       theme toggle sit on ONE level aligned with the 40px control row. (2) The last container
+       (account pill: identity + الإعدادات + خروج) grows from inside: taller (48px), more inner
+       padding (12px sides) and wider gaps between its three components (12px) so nothing touches
+       the pill edges or each other; its buttons stay equal-height and centered. CSS only. */
+    .brand-sub{display:none !important}
+    .account-block{height:48px !important;min-height:48px !important;gap:12px !important;padding:0 12px !important}
+    .account-block .account-button,.account-block .admin-settings{height:36px !important;min-height:36px !important}
+    @media(max-width:720px){
+      .account-block{height:44px !important;min-height:44px !important;gap:10px !important;padding:0 8px !important}
+      .account-block .account-button,.account-block .admin-settings{height:34px !important;min-height:34px !important}
+    }
+  </style>
 </head>
 <body>
   <section class="auth-screen" id="authScreen" aria-labelledby="authTitle">
