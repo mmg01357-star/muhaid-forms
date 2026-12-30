@@ -777,6 +777,22 @@
     .admin-panel>#adminMainTabHost{clip-path:inset(0 0 calc(100% - 42px) 0) !important}
     /* signature boxes nested inside a basics card follow their parent card — no second inset */
     #basicScreen .card.panel .signature-box{margin-inline:0 !important}
+    /* PREVIEW ONLY — THIRD LAYER (INNER CARDS) SMALLER (owner, 2026-12-30: "الطبقة الثالثة
+       العلوية ممكن نصغرها شويه برضه بنفس النسبة ؟" / "لا أحيانا بيبقا فيه كارت فوق كارت فوق
+       الصفحة صح ؟"): inside a big white card (which sits on the 960px white page), some screens
+       nest a second white card — the consultant/contractor signature boxes inside the basics
+       cards and the criteria-grid-group sections inside form blocks. Today those inner cards run
+       flush to the big card's edges (measured 924px inside the 926px big card, ~1px inset), so
+       there is no visible layering. Give the inner-card pattern the same moderate step used for
+       the big cards: a 12px side margin each side (924px → ~900px, ~12px gap from the big card's
+       border on each side) so the inner card's border/shadow read against the big card below it.
+       This rule intentionally comes AFTER the nested-signature margin-inline:0 rule above so it
+       wins for nested signature boxes. The inner tab (signature-box .signature-top label) stays
+       flush to the inner card's own right edge — it is positioned relative to the inner card —
+       and its lower-part clip is unchanged. Sub-bands (h4/h5), fields, tables, eval rows and
+       pad-wraps are NOT touched. Big card (926px, edge = button edge), 960px page sheet and
+       mobile (≤720px) unchanged. CSS only. */
+    #basicScreen .card.panel .signature-box,#formsScreen .card.panel .signature-box,#formsScreen .form-block .criteria-grid-group,#formsScreen .card.panel .criteria-grid-group,#basicScreen .card.panel .criteria-grid-group,#adminScreen .card.panel .criteria-grid-group{margin-inline:12px !important}
     /* PREVIEW ONLY — VISIBLE PAGE LAYER (owner, 2026-12-29: "الكروت دي مش علي صفحة بيضاء؟"):
        the 960px container itself becomes a visible white sheet. The OUTER body background goes a
        step deeper (still light in light mode: #dfe8ef blue-grey; dark mode: #0a141d), and main
