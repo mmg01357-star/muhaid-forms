@@ -745,6 +745,15 @@
        contrast against the white sheet still read clearly, but the card no longer looks shrunk.
        Page width (960px) and the visible-page layer are unchanged. CSS only. */
     #basicScreen .card.panel,#formsScreen .card.panel,#formsScreen .form-block,#formsScreen .export-box,#formsScreen .signature-box,#adminScreen .card.panel,#archivePanel{margin-inline:40px !important}
+    /* PREVIEW ONLY — CARD EDGE = BUTTON EDGE (owner, 2026-12-30: "ممكن نكبر شويه بحيث يتساوي
+       مع حد الازرار وريني معاينة"): measured on both screens the buttons outside the cards
+       (أمر عمل جديد / حفظ / السابق / التالي / رجوع) end flush at the 928px content edges
+       (right edge 1166px @1405 basics, 1423px @1920 p07) while the 40px-inset cards ended 40px
+       short of them (1126px / 1383px). Zeroing the card side margin grows the cards back to the
+       full 928px content width so the card's left/right edges align exactly with the button
+       edges. The 960px white page sheet, its border/shadow, the tab shape and the tab
+       lower-part clip are all unchanged. CSS only. */
+    #basicScreen .card.panel,#formsScreen .card.panel,#formsScreen .form-block,#formsScreen .export-box,#formsScreen .signature-box,#adminScreen .card.panel,#archivePanel{margin-inline:0 !important}
     /* PREVIEW ONLY — TAB VISIBILITY FIX (owner, 2026-12-29: "وانت شايل راس الكارت التاب مقصود
        ولا كنت بتوريني معاينة بس"): the tab is NOT removed — it is an approved element painted
        BEHIND its card (z-index:-1, position:absolute, bottom:calc(100% - 19px)) so its lower part
