@@ -723,6 +723,72 @@
     /* --- formsScreen top progress strip: keep it clear of the first card tab below it --- */
     #formsScreen .progress{margin-bottom:2px !important}
   </style>
+  <style id="card-width-20261229">
+    /* PREVIEW ONLY — CORRECTED card width (owner, 2026-12-29): the PAGE/container width must NOT
+       change (it stays --wrap:960px exactly as before r55 — topbar, screen titles, progress strip,
+       nav rows and buttons outside cards keep their full width). Only the WHITE CARDS shrink:
+       every top-level card (.card.panel incl. basics/admin/archive, .form-block, .export-box,
+       .signature-box) is narrowed by a symmetric 80px margin on each side inside the 960px page
+       (928px → 768px, i.e. 96px from each main border edge incl. its 16px padding) and centered,
+       so page-background clearly shows around the card and its shadow / 3D contrast reads — the
+       owner found the first 32px step (864px) visually indistinguishable from the page edge at
+       1920px, so the inset was raised to 80px. The light-blue TAB stays flush with the narrowed
+       card's own right edge (it is positioned relative to the card). Nested cards
+       (.criteria-grid-group, .manager, .archive-item, .table-row, measurement groups) are NOT
+       touched. Mobile (≤720px) keeps its fluid full-width cards with the existing side padding.
+       CSS only: no markup, ids, fields, data or PDF change. */
+    #basicScreen .card.panel,#formsScreen .card.panel,#formsScreen .form-block,#formsScreen .export-box,#formsScreen .signature-box,#adminScreen .card.panel,#archivePanel{margin-inline:80px !important}
+    /* PREVIEW ONLY — moderate card inset (owner, 2026-12-29: "بس متصغرش اوي كدا احنا عايزين
+       تصغير يوضح ان فيه فرق بس ... يوضح التباين"): the 80px inset (768px card) was too much.
+       Inset is now 40px per side inside the unchanged 960px visible white page → card ≈848px
+       (928px content box − 2×40px). The difference from the page edges, the card shadow and the
+       contrast against the white sheet still read clearly, but the card no longer looks shrunk.
+       Page width (960px) and the visible-page layer are unchanged. CSS only. */
+    #basicScreen .card.panel,#formsScreen .card.panel,#formsScreen .form-block,#formsScreen .export-box,#formsScreen .signature-box,#adminScreen .card.panel,#archivePanel{margin-inline:40px !important}
+    /* PREVIEW ONLY — TAB VISIBILITY FIX (owner, 2026-12-29: "وانت شايل راس الكارت التاب مقصود
+       ولا كنت بتوريني معاينة بس"): the tab is NOT removed — it is an approved element painted
+       BEHIND its card (z-index:-1, position:absolute, bottom:calc(100% - 19px)) so its lower part
+       hides behind the card. When main became an opaque white sheet (visible-page layer), the
+       protruding part of the tab painted behind main's background and disappeared in screenshots.
+       Isolating each card creates a stacking context so the tab (still z-index:-1) paints above
+       the page sheet but below the card body — exactly the approved geometry: tab visible above
+       the card edge against the white page, lower rounded part still tucked behind the card.
+       No tab shape, color, size or position change. CSS only. */
+    #basicScreen .card.panel,#formsScreen .card.panel,#formsScreen .form-block,#formsScreen .export-box,#formsScreen .signature-box,#adminScreen .card.panel,#archivePanel{isolation:isolate !important}
+    /* PREVIEW ONLY — TAB LOWER-PART CLIP FIX (owner, 2026-12-30: "هو ده الشكل اللي متفقين عليه
+       تاني عك ؟"): with isolation, the tab's lower rounded part painted ABOVE the card body and
+       showed inside the card — NOT the approved shape (live r53: tab above the card, flush to its
+       right edge, top corners rounded, lower part hidden BEHIND the card so its lower corners
+       never appear inside the card). Clip each tab to the strip ABOVE its card's top edge only:
+       inset(0 0 calc(100% - 42px) 0) keeps the top 42px (the part protruding above the card,
+       title fully visible) and clips away everything below the card's top edge, so the lower
+       rounded corners are gone. Tab position/size/colors/gradient/shadow unchanged; the card's
+       own border stays drawn over the junction. CSS only. */
+    .form-block>h3,.card.panel:has(>.section-head)>.section-head h2,.export-box>h3,.manager>summary,.signature-box .signature-top label{clip-path:inset(0 0 calc(100% - 42px) 0) !important}
+    .admin-panel>#adminMainTabHost{clip-path:inset(0 0 calc(100% - 42px) 0) !important}
+    /* signature boxes nested inside a basics card follow their parent card — no second inset */
+    #basicScreen .card.panel .signature-box{margin-inline:0 !important}
+    /* PREVIEW ONLY — VISIBLE PAGE LAYER (owner, 2026-12-29: "الكروت دي مش علي صفحة بيضاء؟"):
+       the 960px container itself becomes a visible white sheet. The OUTER body background goes a
+       step deeper (still light in light mode: #dfe8ef blue-grey; dark mode: #0a141d), and main
+       gets an explicit white background (light: #ffffff; dark: #16222d, a step lighter than the
+       outer ground), a hairline border and a soft shadow, so the page's left/right edges are
+       VISIBLE in a plain screenshot with no guide lines. Page WIDTH is unchanged (--wrap:960px);
+       cards keep their 80px inset and their own border/shadow against the white sheet; the
+       topbar (full-width band above the sheet) and all full-width elements inside main are
+       unchanged. Mobile (≤720px): the sheet fills the viewport, so the border/shadow are dropped
+       and the outer ground only shows if any — no layout change. CSS only. */
+    body{background:#dfe8ef !important}
+    main{background:#ffffff !important;border-inline:1px solid #c3d3e0 !important;box-shadow:0 0 24px rgba(22,52,77,.16) !important}
+    :root[data-theme="dark"] body{background:#0a141d !important}
+    :root[data-theme="dark"] main{background:#16222d !important;border-inline-color:#2c3f4f !important;box-shadow:0 0 24px rgba(0,0,0,.5) !important}
+    @media(max-width:720px){
+      main{border-inline:0 !important;box-shadow:none !important}
+    }
+    @media(max-width:720px){
+      #basicScreen .card.panel,#formsScreen .card.panel,#formsScreen .form-block,#formsScreen .export-box,#formsScreen .signature-box,#adminScreen .card.panel,#archivePanel{margin-inline:0 !important}
+    }
+  </style>
 </head>
 <body>
   <section class="auth-screen" id="authScreen" aria-labelledby="authTitle">
@@ -866,6 +932,49 @@
           if(nt!==EVAL && nt!==MERGED) continue;
           blocks[i].style.display='none';
           nh.textContent=MERGED;
+        }
+      }
+      function arm(){
+        var area=document.getElementById('formArea');
+        if(!area) return false;
+        apply();
+        new MutationObserver(apply).observe(area,{childList:true,subtree:false});
+        return true;
+      }
+      if(document.readyState==='loading'){
+        document.addEventListener('DOMContentLoaded',function(){ if(!arm()){ var t=setInterval(function(){ if(arm()) clearInterval(t); },150); } });
+      } else if(!arm()){
+        var t2=setInterval(function(){ if(arm()) clearInterval(t2); },150);
+      }
+    })();
+  </script>
+  <script id="remove-empty-placeholder-preview">
+    /* PREVIEW ONLY (owner, 2026-12-29): delete entirely every placeholder-only card — a .form-block whose
+       direct <h3> tab is followed by a single .hint reading «لم تُحدد خلايا إدخال مؤكدة…» and which contains
+       0 inputs/textarea/select and 0 buttons (tables with no confirmed cells, per app.js createTable).
+       Confirmed occurrences: «قائمة البنود والتقييم والملاحظات» on original p01 of all five collections
+       (ops, overhead, excavation, meters, stations); «قائمة فحص تركيب العداد» meters p06;
+       «البيان / نعم / لا / ملاحظات» meters p10. The following cards (e.g. «التقييم والفحص») stay untouched.
+       EXCLUDED: «جدول متابعة مخالفات الموقع» — handled by the r53 merge above (kept intact, title rewriting).
+       Display-only: no app.js/catalog/PDF change; no ids/fields/handlers touched. Re-runs on every
+       #formArea render via MutationObserver. */
+    (function(){
+      var EXCLUDED='جدول متابعة مخالفات الموقع';
+      function apply(){
+        var area=document.getElementById('formArea');
+        if(!area) return;
+        var blocks=area.querySelectorAll('.form-block');
+        for(var i=0;i<blocks.length;i++){
+          var h=blocks[i].querySelector(':scope > h3');
+          if(!h) continue;
+          var title=(h.textContent||'').trim();
+          if(title===EXCLUDED) continue;
+          if(blocks[i].querySelectorAll('input,textarea,select').length>0) continue;
+          if(blocks[i].querySelectorAll('button').length>0) continue;
+          var hint=blocks[i].querySelector(':scope > .hint');
+          if(!hint) continue;
+          if((hint.textContent||'').indexOf('لم تُحدد خلايا إدخال مؤكدة')===-1) continue;
+          blocks[i].style.display='none';
         }
       }
       function arm(){
